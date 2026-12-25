@@ -130,7 +130,8 @@
       "Win ratio 1.48 (95% CI 1.06–2.13, P=0.02), driven by quality of life",
       "TR reduced to moderate-or-less in ~90% at 30 days, sustained at 1 year",
       ">98% free from major adverse events at 30 days",
-      "No significant reduction in death or HF hospitalization"
+      "No apparent difference in death/tricuspid surgery or HF hospitalization at 1 year",
+      "At 2 years, recurrent HF hospitalization was lower with TEER (0.19 vs 0.26 per patient-year; HR 0.72, P=0.02); mortality was similar (17.9% vs 17.1%)"
     ],
     "why_matters": "Practice-changing: basis for FDA approval of TriClip (April 2024).",
     "pearls": [
@@ -195,7 +196,7 @@
         "pmid": "39903153"
       },
       {
-        "label": "Transcatheter EdgetoEdge Repair inPatients With",
+        "label": "Transcatheter Edge-to-Edge Repair in Patients With Complex Tricuspid Valve Anatomy",
         "citation": "Adams DH, et al. JACC Cardiovasc Interv. 2024.",
         "doi": "10.1016/j.jcin.2024.08.035",
         "pmid": "39663056"
@@ -229,7 +230,7 @@
     "risk_group": "High surgical risk",
     "sample_size": "300",
     "enrollment": "2021–2023",
-    "follow_up": "1 year",
+    "follow_up": "1 year primary (median 30.8 months extended)",
     "trial_type": "Randomized, open-label",
     "valve": "Tricuspid",
     "disease": "Secondary tricuspid regurgitation",
@@ -245,12 +246,13 @@
     "key_results": [
       "At 1 year, the primary composite improved in 74.1% with T-TEER plus medical therapy vs 40.6% with medical therapy alone; secondary hierarchical win ratio 2.06 (95% CI 1.38–3.08).",
       "Technical success 97.3%; in-hospital mortality 0.6%",
-      "Most patients required 2 devices"
+      "Most patients required 2 devices",
+      "Extended follow-up (median 30.8 months): lower risk of HF hospitalization, tricuspid surgery, or CV death (HR 0.56, 95% CI 0.36–0.88); CV death or tricuspid surgery did not differ significantly"
     ],
     "why_matters": "Sponsor-independent confirmation of TRILUMINATE Pivotal's QoL/functional benefit.",
     "pearls": [
       "Government-funded trial — reduces industry-sponsorship concerns.",
-      "Reinforces that the benefit is symptomatic/functional."
+      "The 1-year benefit was driven by patient-reported outcomes; fewer HF hospitalizations emerged with longer follow-up."
     ],
     "limitations": [
       "Open-label",
@@ -277,13 +279,87 @@
         "pmid": "41258847"
       },
       {
-        "label": "Multicentric randomized evaluation of a",
+        "label": "Multicentric randomized evaluation of a tricuspid valve percutaneous repair system (clip for the tricuspid valve) in the treatment of severe secondary tricuspid regurgitation Tri.Fr Design paper",
         "citation": "Donal E, et al. Eur Heart J Cardiovasc Imaging. 2022.",
         "doi": "10.1093/ehjci/jeab255",
         "pmid": "34871375"
+      },
+      {
+        "label": "Extended follow-up (median 30.8 months)",
+        "citation": "Donal E, et al. Circulation. 2026.",
+        "doi": "10.1161/CIRCULATIONAHA.126.080397",
+        "pmid": "43074159"
       }
     ],
     "registry_results_posted": false
+  },
+  {
+    "acronym": "TRIC-I-HF",
+    "full_name": "Tricuspid Intervention in Heart Failure Trial",
+    "nct": "NCT04634266",
+    "category": "Tricuspid TEER",
+    "tags": [
+      "Randomized",
+      "Heart failure",
+      "vs medical therapy"
+    ],
+    "status": "published",
+    "signal": "positive",
+    "practice_changing": false,
+    "landmark": true,
+    "evidence_stars": 4,
+    "quick_summary": "In symptomatic severe TR with heightened heart-failure risk, transcatheter repair plus medical therapy improved a 1-year hierarchical composite and lowered death or heart-failure hospitalization through 3 years.",
+    "takeaway": "Randomized evidence that tricuspid repair can lower death or heart-failure hospitalization, not only improve symptoms, in higher-risk patients.",
+    "device": "CE-marked transcatheter tricuspid repair systems",
+    "intervention": "Transcatheter tricuspid repair + medical therapy",
+    "comparator": "Medical therapy alone",
+    "population": "Symptomatic severe TR with increased risk of heart-failure events (mean age 80)",
+    "risk_group": "Intermediate or greater",
+    "sample_size": "360 (237 repair; 123 medical therapy)",
+    "enrollment": "Started 2022",
+    "follow_up": "1 year and through 3 years",
+    "trial_type": "Randomized 2:1, open-label",
+    "valve": "Tricuspid",
+    "disease": "Severe tricuspid regurgitation",
+    "procedure": "Transcatheter tricuspid repair",
+    "inclusion": [
+      "Symptomatic severe TR on stable medical therapy",
+      "Recent HF hospitalization, cardiorenal syndrome, or cardiohepatic syndrome",
+      "NYHA class II–IVa",
+      "Suitable anatomy"
+    ],
+    "primary_endpoint": "First: hierarchical composite of death, HF hospitalization, and quality-of-life improvement at 1 year (win ratio). Second: death or HF hospitalization through 3 years.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Win ratio 2.42 (95% CI 1.76–3.33, P<0.001) at 1 year",
+      "Death or HF hospitalization through 3 years: HR 0.40 (95% CI 0.29–0.55, P<0.001)",
+      "Event-free through 3 years: 52.4% (repair) vs 21.0% (medical therapy)",
+      "Major adverse events within 30 days in 5.9% of the repair group"
+    ],
+    "why_matters": "Earlier randomized tricuspid trials showed mainly symptomatic benefit at 1 year; this trial shows a difference in clinical events.",
+    "pearls": [
+      "Enrolled patients selected for higher heart-failure risk, which may partly explain the larger event difference than in TRILUMINATE Pivotal."
+    ],
+    "limitations": [
+      "Open-label",
+      "The abstract does not separate death from HF hospitalization in the 3-year endpoint"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Started: March 2022",
+      "Published: NEJM 2026"
+    ],
+    "authors": "Hausleiter J, Stocker TJ, Geisler T, et al.",
+    "journal": "New England Journal of Medicine",
+    "year": "2026",
+    "doi": "10.1056/NEJMoa2606934",
+    "pmid": "42670975",
+    "caveat": "The registration allows CE-marked repair techniques including annuloplasty, so this is not a single-device TEER trial.",
+    "key_papers": [],
+    "registry_results_posted": false,
+    "related_ncts": []
   },
   {
     "acronym": "bRIGHT",
@@ -354,13 +430,13 @@
         "pmid": "37207923"
       },
       {
-        "label": "Characterization of Tricuspid Valve Anatomy",
+        "label": "Characterization of Tricuspid Valve Anatomy and Coaptation Gap in Subjects Receiving Tricuspid Transcatheter Edge-To-Edge Repair: Observations From the bRIGHT TriClip Study",
         "citation": "Donal E, et al. J Am Soc Echocardiogr. 2024.",
         "doi": "10.1016/j.echo.2023.12.002",
         "pmid": "38072288"
       },
       {
-        "label": "Outcomes of tricuspid transcatheter edgetoedge",
+        "label": "Outcomes of tricuspid transcatheter edge-to-edge repair in subjects with endocardial leads",
         "citation": "Goebel B, et al. EuroIntervention. 2025.",
         "doi": "10.4244/eij-d-23-01033",
         "pmid": "40028727"
@@ -421,7 +497,7 @@
     "fda_impact": "Precursor to CLASP II TR pivotal.",
     "timeline": [
       "Enrollment: 2019–2021",
-      "Published: JACC 2021 / JACC Cardiovasc Interv"
+      "30-day: JACC 2021; 1-year: JACC 2023"
     ],
     "authors": "Kodali SK, Hahn RT, Davidson CJ, et al.",
     "journal": "Journal of the American College of Cardiology",
@@ -462,18 +538,18 @@
     "comparator": "GDMT alone",
     "population": "Severe symptomatic TR",
     "risk_group": "High surgical risk",
-    "sample_size": "1,270 estimated",
-    "enrollment": "ongoing",
+    "sample_size": "450 randomized (2:1); 1,270 estimated across the registration",
+    "enrollment": "Started 2019; enrollment complete",
     "follow_up": "1 year+",
     "trial_type": "Randomized",
     "valve": "Tricuspid",
     "disease": "Tricuspid regurgitation",
     "procedure": "TEER",
     "inclusion": [],
-    "primary_endpoint": "Safety/effectiveness vs medical therapy.",
+    "primary_endpoint": "6-month hierarchical composite of death, RVAD or transplant, tricuspid surgery/intervention, HF hospitalization, and KCCQ improvement.",
     "secondary_endpoints": [],
     "key_results": [
-      "Pending — trial ongoing"
+      "Pending — enrollment complete; primary results not yet published"
     ],
     "why_matters": "Would establish PASCAL as an approved T-TEER option.",
     "pearls": [
@@ -486,7 +562,9 @@
     "guideline_esc": "Pending.",
     "fda_impact": "Potential PASCAL tricuspid approval.",
     "timeline": [
-      "Status: ongoing"
+      "Started: December 2019",
+      "Design paper: Am Heart J 2027 (online 2026)",
+      "Status: active, not recruiting"
     ],
     "authors": "",
     "journal": "",
@@ -494,7 +572,14 @@
     "doi": "",
     "pmid": "",
     "caveat": "",
-    "key_papers": [],
+    "key_papers": [
+      {
+        "label": "Trial design",
+        "citation": "Ailawadi G, et al. Am Heart J. 2027.",
+        "doi": "10.1016/j.ahj.2026.107627",
+        "pmid": "42855029"
+      }
+    ],
     "registry_results_posted": false
   },
   {
@@ -515,15 +600,15 @@
     "landmark": true,
     "evidence_stars": 0,
     "quick_summary": "The first randomized TTVR trial: EVOQUE plus medical therapy was superior to medical therapy on a hierarchical composite (win ratio ~2.0), with near-complete TR elimination — basis for the first FDA-approved tricuspid replacement.",
-    "takeaway": "EVOQUE is the first FDA-approved tricuspid replacement, with the strongest win ratio in the field.",
+    "takeaway": "EVOQUE is the first FDA-approved transcatheter tricuspid replacement; benefit is driven mainly by symptoms and quality of life.",
     "device": "Edwards EVOQUE",
     "intervention": "TTVR + GDMT",
     "comparator": "Optimal medical therapy",
     "population": "Severe or torrential TR, symptomatic",
     "risk_group": "High surgical risk",
-    "sample_size": "400 (392 randomized)",
+    "sample_size": "400 randomized (2:1)",
     "enrollment": "2021–2023",
-    "follow_up": "6 months primary; 1 year",
+    "follow_up": "1 year (6-month analysis of the first 150 patients)",
     "trial_type": "Randomized, open-label",
     "valve": "Tricuspid",
     "disease": "Tricuspid regurgitation",
@@ -539,11 +624,11 @@
     "key_results": [
       "Win ratio 2.02 (95% CI 1.56–2.62, P<0.001) favoring EVOQUE",
       "~95–99% achieved TR ≤mild",
-      "More new pacemakers and bleeding with EVOQUE"
+      "More severe bleeding (15.4% vs 5.3%) and new pacemakers (17.4% vs 2.3%) with EVOQUE"
     ],
     "why_matters": "Basis for the first FDA-approved transcatheter tricuspid replacement (Feb 2024).",
     "pearls": [
-      "Largest treatment effect in tricuspid trials — but weigh pacemaker/anticoagulation trade-offs.",
+      "Weigh the symptomatic benefit against pacemaker and bleeding risk; win ratios should not be compared across trials with different endpoints.",
       "Approved without an FDA advisory panel, on a prespecified 6-month analysis of the first 150 patients."
     ],
     "limitations": [
@@ -587,7 +672,7 @@
         "pmid": "40878717"
       },
       {
-        "label": "TRISCEND II Novel Randomized Trial",
+        "label": "TRISCEND II: Novel Randomized Trial Design for Transcatheter Tricuspid Valve Replacement",
         "citation": "Grayburn PA, et al. Am J Cardiol. 2024.",
         "doi": "10.1016/j.amjcard.2024.06.009",
         "pmid": "38897265"
@@ -605,7 +690,7 @@
         "pmid": "42120016"
       },
       {
-        "label": "Clinical Characteristics and Outcomes of",
+        "label": "Clinical Characteristics and Outcomes of Patients Undergoing Transcatheter Tricuspid Valve Replacement Stratified by TRISCEND II Trial Eligibility",
         "citation": "Razmjou S, et al. J Soc Cardiovasc Angiogr Interv. 2026.",
         "doi": "10.1016/j.jscai.2026.104385",
         "pmid": "42111092"
@@ -664,7 +749,7 @@
       "Early series and iterations ongoing"
     ],
     "authors": "Pan X, et al.",
-    "journal": "JACC. Cardiovascular interventions",
+    "journal": "JACC: Cardiovascular Interventions",
     "year": "2025",
     "doi": "10.1016/j.jcin.2024.12.030",
     "pmid": "40208152",
@@ -1120,7 +1205,7 @@
         "pmid": "32241534"
       },
       {
-        "label": "Impact of baseline tricuspid regurgitation",
+        "label": "Impact of baseline tricuspid regurgitation on long-term clinical outcomes and survival after interventional edge-to-edge repair for mitral regurgitation",
         "citation": "Schueler R, et al. Clin Res Cardiol. 2017.",
         "doi": "10.1007/s00392-016-1062-1",
         "pmid": "27999930"
@@ -1212,43 +1297,43 @@
         "pmid": "31954676"
       },
       {
-        "label": "Mitral regurgitation evolution after transcatheter",
+        "label": "Mitral regurgitation evolution after transcatheter tricuspid valve interventions-a sub-analysis of the TriValve registry",
         "citation": "Cannata F, et al. Eur Heart J Cardiovasc Imaging. 2024.",
         "doi": "10.1093/ehjci/jeae227",
         "pmid": "39189600"
       },
       {
-        "label": "Effects of tricuspid transcatheter edgetoedge",
+        "label": "Effects of tricuspid transcatheter edge-to-edge repair on tricuspid annulus diameter - Data from the TriValve registry",
         "citation": "Russo G, et al. Int J Cardiol. 2024.",
         "doi": "10.1016/j.ijcard.2024.131934",
         "pmid": "38437953"
       },
       {
-        "label": "Transcatheter Tricuspid Valve Intervention in",
+        "label": "Transcatheter Tricuspid Valve Intervention in Patients With Right Ventricular Dysfunction or Pulmonary Hypertension: Insights From the TriValve Registry",
         "citation": "Muntané-Carol G, et al. Circ Cardiovasc Interv. 2021.",
         "doi": "10.1161/circinterventions.120.009685",
         "pmid": "33541097"
       },
       {
-        "label": "Incidence Predictors and Outcomes of",
+        "label": "Incidence, Predictors and Outcomes of Bleeding Following Transcatheter Tricuspid Valve Repair: The TriValve Registry",
         "citation": "Dykun I, et al. JACC Cardiovasc Interv. 2026.",
         "doi": "10.1016/j.jcin.2026.01.288",
         "pmid": "41881647"
       },
       {
-        "label": "Right VentricularPulmonary Arterial Coupling and",
+        "label": "Right Ventricular-Pulmonary Arterial Coupling and Afterload Reserve in Patients Undergoing Transcatheter Tricuspid Valve Repair",
         "citation": "Brener MI, et al. J Am Coll Cardiol. 2022.",
         "doi": "10.1016/j.jacc.2021.11.031",
         "pmid": "35115101"
       },
       {
-        "label": "Impact of Massive or Torrential",
+        "label": "Impact of Massive or Torrential Tricuspid Regurgitation in Patients Undergoing Transcatheter Tricuspid Valve Intervention",
         "citation": "Miura M, et al. JACC Cardiovasc Interv. 2020.",
         "doi": "10.1016/j.jcin.2020.05.011",
         "pmid": "32912460"
       },
       {
-        "label": "TRIVALVE Score A Risk Score",
+        "label": "TRIVALVE Score: A Risk Score for Mortality/Hospitalization Prediction in Patients Undergoing Transcatheter Tricuspid Valve Intervention",
         "citation": "Russo G, et al. JACC Cardiovasc Interv. 2024.",
         "doi": "10.1016/j.jcin.2024.08.009",
         "pmid": "39322365"
@@ -1309,7 +1394,7 @@
     "fda_impact": "Real-world (European) evidence.",
     "timeline": [
       "30-day: JACC Cardiovasc Interv 2022",
-      "1-year: JACC 2025"
+      "Residual-TR analysis: Eur J Heart Fail 2024"
     ],
     "authors": "Stolz L, et al.",
     "journal": "European Journal of Heart Failure",
@@ -1324,13 +1409,13 @@
         "pmid": "35798479"
       },
       {
-        "label": "Invasive Hemodynamics and Risk Stratification",
+        "label": "Invasive Hemodynamics and Risk Stratification in T-TEER: Moving Beyond ESC Thresholds - EuroTR Registry Insights",
         "citation": "Masiero G, et al. Circ Cardiovasc Interv. 2026.",
         "doi": "10.1161/circinterventions.125.015964",
         "pmid": "41235431"
       },
       {
-        "label": "Prognostic Value of NTproBNP in",
+        "label": "Prognostic Value of NT-proBNP in Patients Undergoing Tricuspid Valve Transcatheter Edge-to-Edge Repair: The EuroTR Registry",
         "citation": "von Stein J, et al. JACC Cardiovasc Interv. 2026.",
         "doi": "10.1016/j.jcin.2026.02.013",
         "pmid": "41777168"

@@ -21,6 +21,6 @@ Edit the JSON source files in the repository to update trial records. Review the
 
 ## Editorial review
 
-See [DATA_AUDIT.md](DATA_AUDIT.md) for the latest source audit, corrected records, and remaining review limits. New papers and registry IDs proposed by the discovery scripts require human review when the study identity or cohort is ambiguous. Negative and terminated studies remain visible in the catalog.
+See [DATA_AUDIT.md](DATA_AUDIT.md) for the latest source audit, corrected records, and remaining review limits. New papers and registry IDs proposed by the discovery scripts require human review when the study identity or cohort is ambiguous. Negative and terminated studies remain visible in the catalog. The monthly discovery run's summary also lists registered trials with recent papers that have no card yet.
 
 The site intentionally includes selected major trials, not every registered valve study. Source records and results can change; verify clinical decisions against the original publication, registry, and current guidelines.

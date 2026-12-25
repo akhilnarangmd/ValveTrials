@@ -66,6 +66,13 @@ def validate() -> list[str]:
                     errors.append(f"{where}: malformed related registration {related!r}")
                 if related == nct:
                     errors.append(f"{where}: related registration repeats primary registration")
+            timeline = " ".join(row.get("timeline", [])).lower()
+            if row.get("status") in {"results_posted", "terminated", "withdrawn"} and "status: ongoing" in timeline:
+                errors.append(f"{where}: timeline says ongoing but status is {row['status']!r}")
+            if row.get("status") != "ongoing" and "Not yet reporting" in row.get("limitations", []):
+                errors.append(f"{where}: 'Not yet reporting' on a card that is not ongoing")
+            if any(p.get("label", "").endswith("…") for p in row.get("key_papers", []) if isinstance(p, dict)):
+                errors.append(f"{where}: truncated follow-up label")
             if any("DRAFT" in str(row.get(k, "")).upper() for k in ("acronym", "quick_summary", "takeaway")):
                 errors.append(f"{where}: draft placeholder in public data")
             paper_ids = []
