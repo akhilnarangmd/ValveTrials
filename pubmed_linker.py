@@ -406,16 +406,25 @@ class PubMedClient:
         return [e.text for e in root.findall(".//IdList/Id")]
     def efetch(self, pmids: List[str]) -> List[Candidate]:
         import xml.etree.ElementTree as ET
-        if not pmids:
-            return []
-        xml = self._get("efetch.fcgi", {"db": "pubmed", "id": ",".join(pmids), "retmode": "xml"})
-        root = ET.fromstring(xml)
+        out = []
+        for start in range(0, len(pmids), 100):          # keep request URLs short
+            xml = self._get("efetch.fcgi", {"db": "pubmed", "retmode": "xml",
+                                            "id": ",".join(pmids[start:start + 100])})
+            out += self.parse_articles(ET.fromstring(xml))
+        return out
+
+    @staticmethod
+    def parse_articles(root) -> List[Candidate]:
+        """Turn a PubmedArticleSet element into Candidates (no network)."""
+        def text(el):                    # keeps text inside <i>, <sup>, ... tags
+            return "".join(el.itertext()).strip() if el is not None else ""
+
         out = []
         for art in root.findall(".//PubmedArticle"):
             c = Candidate()
             c.pmid = (art.findtext(".//PMID") or "").strip()
-            c.title = (art.findtext(".//ArticleTitle") or "").strip()
-            c.abstract = " ".join(t.text or "" for t in art.findall(".//AbstractText")).strip()
+            c.title = text(art.find(".//ArticleTitle"))
+            c.abstract = " ".join(text(t) for t in art.findall(".//AbstractText")).strip()
             c.journal = (art.findtext(".//Journal/Title") or "").strip()
             c.year = (art.findtext(".//JournalIssue/PubDate/Year")
                       or art.findtext(".//JournalIssue/PubDate/MedlineDate") or "").strip()
@@ -431,7 +440,9 @@ class PubMedClient:
                 if _norm(db.findtext("DataBankName")) in ("clinicaltrials.gov", "clinicaltrials"):
                     c.nct_accessions += [ (x.text or "").strip()
                                           for x in db.findall(".//AccessionNumber") ]
-            for aid in art.findall(".//ArticleIdList/ArticleId"):
+            # Direct path only: ReferenceList entries carry their own ArticleIdList, and a
+            # descendant search would return a cited paper's DOI instead of this one's.
+            for aid in art.findall("./PubmedData/ArticleIdList/ArticleId"):
                 if aid.get("IdType") == "doi":
                     c.doi = (aid.text or "").strip()
             out.append(c)
@@ -572,8 +583,19 @@ def _selftest() -> int:
     conflict_ok = conflict["score"] == 0 and conflict["nct_conflict"]
     ok += conflict_ok
     print(f"[{'PASS' if conflict_ok else 'FAIL'}] declared NCT conflict blocks a match")
-    print(f"{ok}/{len(cases) + 1} cases passed")
-    return 0 if ok == len(cases) + 1 else 1
+    # Regression: a paper's own DOI, not the DOI of the last work in its reference list.
+    import xml.etree.ElementTree as ET
+    parsed = PubMedClient.parse_articles(ET.fromstring(
+        "<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>1</PMID><Article>"
+        "<ArticleTitle>The <i>TEST</i> trial</ArticleTitle></Article></MedlineCitation>"
+        "<PubmedData><ArticleIdList><ArticleId IdType='doi'>10.1/own</ArticleId></ArticleIdList>"
+        "<ReferenceList><Reference><ArticleIdList><ArticleId IdType='doi'>10.1/cited</ArticleId>"
+        "</ArticleIdList></Reference></ReferenceList></PubmedData></PubmedArticle></PubmedArticleSet>"))[0]
+    parse_ok = parsed.doi == "10.1/own" and parsed.title == "The TEST trial"
+    ok += parse_ok
+    print(f"[{'PASS' if parse_ok else 'FAIL'}] own DOI and full title parsed from PubMed XML")
+    print(f"{ok}/{len(cases) + 2} cases passed")
+    return 0 if ok == len(cases) + 2 else 1
 def _cli():
     import argparse
     ap = argparse.ArgumentParser(description="Link trials to PubMed papers with confidence.")

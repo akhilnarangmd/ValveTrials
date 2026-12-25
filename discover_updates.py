@@ -71,8 +71,8 @@ def derive_label(cand: "Candidate") -> str:
         m = re.search(pat, t)
         if m:
             return fn(m)
-    words = re.sub(r"[^a-zA-Z0-9 ]", "", cand.title or "").split()
-    return " ".join(words[:5]) if words else "Follow-up"
+    # The label is the only text a reader sees until they expand the row: use the full title.
+    return re.sub(r"\s+", " ", cand.title or "").strip().rstrip(".") or "Follow-up"
 
 
 def format_citation(cand: "Candidate") -> str:

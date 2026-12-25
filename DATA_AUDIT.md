@@ -1,8 +1,23 @@
-# ValveTrials source audit — 11 October 2026
+# ValveTrials source audit
 
-The catalogue now has **102 cards**: 81 published, 3 results posted, 16 ongoing, 1 terminated, 1 withdrawn.
+## Update — 24 December 2026
 
-## Verification performed
+The catalogue now has **107 cards**: 87 published, 3 results posted, 16 ongoing, 1 terminated.
+
+- Compared every stored PubMed ID with PubMed (DOI, first author, year), every linked ClinicalTrials.gov registration with its current status, and card results with the primary-paper abstracts. This was an abstract-level check, not full-text adjudication.
+- Added PROGRESS, SEASON-AR, RHEIA, COMPARE-TAVI 1, and TRIC-I-HF.
+- ReChord now points to its own registration (NCT02803957, active). It had been linked to MITRACHORD (NCT02829749), a different trial that was withdrawn, so the October "withdrawn" status was wrong.
+- Corrected the reversed proportionate/disproportionate MR explanation on the COAPT and MITRA-FR cards.
+- J-Valve EFS is now published. HARPOON TRACER now reports its published results.
+- Added later outcomes that change interpretation: PARTNER 2A at 10 years, TRILUMINATE Pivotal at 2 years, and extended TRI-FR follow-up.
+- Replaced truncated follow-up labels with full paper titles.
+- Not reviewed: the guideline and FDA fields (`guideline_acc`, `guideline_esc`, `fda_impact`). The site does not display them, and many predate the 2025 ESC/EACTS guideline.
+
+## Audit — 11 October 2026
+
+The catalogue then had **102 cards**: 81 published, 3 results posted, 16 ongoing, 1 terminated, 1 withdrawn.
+
+### Verification performed
 
 - Resolved **411/411 unique PubMed IDs** through NCBI E-utilities and compared stored DOI, first author, and publication year with PubMed metadata.
 - Resolved **87/87 distinct ClinicalTrials.gov registrations** through its v2 API; the UK TAVI ISRCTN identifier was checked against its [registration](https://www.isrctn.com/ISRCTN57819173) and [paper](https://pubmed.ncbi.nlm.nih.gov/35579641/).
@@ -10,7 +25,7 @@ The catalogue now has **102 cards**: 81 published, 3 results posted, 16 ongoing,
 - Compared ongoing and results-posted sample sizes and posting dates with the registry; checked named cohorts against primary papers where a publication appeared to cover a different population.
 - Marked 43 cards with posted ClinicalTrials.gov results independently of whether a peer-reviewed paper exists.
 
-## Important corrections
+### Important corrections
 
 - Hydra CE now credits [Aidietis et al.](https://pubmed.ncbi.nlm.nih.gov/34991828/) as first author.
 - VANTAGE now links its [2025 peer-reviewed paper](https://pubmed.ncbi.nlm.nih.gov/40892604/) and labels the separate [ClinicalTrials.gov results](https://clinicaltrials.gov/study/NCT04788888?tab=results) as posted in 2026. The registered population is native aortic stenosis, with no valve-in-valve arm shown.
@@ -20,7 +35,7 @@ The catalogue now has **102 cards**: 81 published, 3 results posted, 16 ongoing,
 - Removed the unsourced Navitor Global programme card and papers clearly assigned to the wrong PARTNER, CoreValve, REPRISE, and CLASP cohorts. Repeated cohorts that remain have explicit overlap notes.
 - A final abstract-level number check corrected the REPRISE III safety percentages, TRI-FR composite percentages, and the interpretation of the NOTION-2 three-year and SOLVE-TAVI one-year follow-ups.
 
-## Interpretation limits
+### Interpretation limits
 
 A resolved PMID or DOI confirms bibliographic identity; it does not establish that every clinical sentence is correct. The primary papers, registries, and selected follow-ups were reviewed where discrepancies were found, but all 102 cards have **not** undergone independent full-text, line-by-line clinical adjudication. In particular, guideline claims, regulatory language, and pooled analyses need specialist editorial review before anyone relies on them for care decisions. Planned enrollment is marked as estimated or planned; published subgroup denominators are identified separately.
 
@@ -37,6 +52,7 @@ A resolved PMID or DOI confirms bibliographic identity; it does not establish th
 | UK TAVI | Aortic | published | [ISRCTN57819173](https://www.isrctn.com/ISRCTN57819173) | [PMID 35579641](https://pubmed.ncbi.nlm.nih.gov/35579641/) | 3 |
 | PARTNER 3 | Aortic | published | [NCT02675114](https://clinicaltrials.gov/study/NCT02675114) | [PMID 30883058](https://pubmed.ncbi.nlm.nih.gov/30883058/) | 10 |
 | Evolut Low Risk | Aortic | published | [NCT02701283](https://clinicaltrials.gov/study/NCT02701283) | [PMID 30883053](https://pubmed.ncbi.nlm.nih.gov/30883053/) | 12 |
+| RHEIA | Aortic | published | [NCT04160130](https://clinicaltrials.gov/study/NCT04160130) | [PMID 40171878](https://pubmed.ncbi.nlm.nih.gov/40171878/) | 0 |
 | NOTION | Aortic | published | [NCT01057173](https://clinicaltrials.gov/study/NCT01057173) | [PMID 30704298](https://pubmed.ncbi.nlm.nih.gov/30704298/) | 10 |
 | NOTION-2 | Aortic | published | [NCT02825134](https://clinicaltrials.gov/study/NCT02825134) | [PMID 38747246](https://pubmed.ncbi.nlm.nih.gov/38747246/) | 2 |
 | DEDICATE-DZHK6 | Aortic | published | [NCT03112980](https://clinicaltrials.gov/study/NCT03112980) | [PMID 38588025](https://pubmed.ncbi.nlm.nih.gov/38588025/) | 2 |
@@ -47,14 +63,16 @@ A resolved PMID or DOI confirms bibliographic identity; it does not establish th
 | SCOPE II | Aortic | published | [NCT03192813](https://clinicaltrials.gov/study/NCT03192813) | [PMID 33054367](https://pubmed.ncbi.nlm.nih.gov/33054367/) | 0 |
 | SOLVE-TAVI | Aortic | published | [NCT02737150](https://clinicaltrials.gov/study/NCT02737150) | [PMID 32049283](https://pubmed.ncbi.nlm.nih.gov/32049283/) | 5 |
 | SMART | Aortic | published | [NCT04722250](https://clinicaltrials.gov/study/NCT04722250) | [PMID 38587261](https://pubmed.ncbi.nlm.nih.gov/38587261/) | 2 |
-| LANDMARK | Aortic | published | [NCT04275726](https://clinicaltrials.gov/study/NCT04275726) | [PMID 38795719](https://pubmed.ncbi.nlm.nih.gov/38795719/) | 5 |
+| LANDMARK | Aortic | published | [NCT04275726](https://clinicaltrials.gov/study/NCT04275726) | [PMID 38795719](https://pubmed.ncbi.nlm.nih.gov/38795719/) | 7 |
+| COMPARE-TAVI 1 | Aortic | published | [NCT04443023](https://clinicaltrials.gov/study/NCT04443023) | [PMID 40187364](https://pubmed.ncbi.nlm.nih.gov/40187364/) | 0 |
 | ACURATE IDE | Aortic | published | [NCT03735667](https://clinicaltrials.gov/study/NCT03735667) | [PMID 40412426](https://pubmed.ncbi.nlm.nih.gov/40412426/) | 2 |
 | REPRISE I | Aortic | published | [NCT01383720](https://clinicaltrials.gov/study/NCT01383720) | [PMID 24169077](https://pubmed.ncbi.nlm.nih.gov/24169077/) | 1 |
 | REPRISE II | Aortic | published | [NCT01627691](https://clinicaltrials.gov/study/NCT01627691) | [PMID 26892084](https://pubmed.ncbi.nlm.nih.gov/26892084/) | 3 |
-| EARLY TAVR | Aortic | published | [NCT03042104](https://clinicaltrials.gov/study/NCT03042104) | [PMID 39466903](https://pubmed.ncbi.nlm.nih.gov/39466903/) | 5 |
+| EARLY TAVR | Aortic | published | [NCT03042104](https://clinicaltrials.gov/study/NCT03042104) | [PMID 39466903](https://pubmed.ncbi.nlm.nih.gov/39466903/) | 7 |
 | EVOLVED | Aortic | published | [NCT03094143](https://clinicaltrials.gov/study/NCT03094143) | [PMID 39466640](https://pubmed.ncbi.nlm.nih.gov/39466640/) | 2 |
 | AVATAR | Aortic | published | [NCT02436655](https://clinicaltrials.gov/study/NCT02436655) | [PMID 34779220](https://pubmed.ncbi.nlm.nih.gov/34779220/) | 2 |
 | TAVR UNLOAD | Aortic | published | [NCT02661451](https://clinicaltrials.gov/study/NCT02661451) | [PMID 39480381](https://pubmed.ncbi.nlm.nih.gov/39480381/) | 1 |
+| PROGRESS | Aortic | published | [NCT04889872](https://clinicaltrials.gov/study/NCT04889872) | [PMID 42970708](https://pubmed.ncbi.nlm.nih.gov/42970708/) | 0 |
 | PARTNER 2 ViV | Aortic | published | [NCT01314313](https://clinicaltrials.gov/study/NCT01314313) | [PMID 28473128](https://pubmed.ncbi.nlm.nih.gov/28473128/) | 3 |
 | REDO-TAVR | Aortic | published | — | [PMID 32327098](https://pubmed.ncbi.nlm.nih.gov/32327098/) | 1 |
 | VIVID | Aortic | published | — | [PMID 25005653](https://pubmed.ncbi.nlm.nih.gov/25005653/) | 3 |
@@ -62,13 +80,14 @@ A resolved PMID or DOI confirms bibliographic identity; it does not establish th
 | Evolut Bicuspid | Aortic | published | [NCT03635424](https://clinicaltrials.gov/study/NCT03635424) | [PMID 33031491](https://pubmed.ncbi.nlm.nih.gov/33031491/) | 3 |
 | LRT Bicuspid | Aortic | published | [NCT02628899](https://clinicaltrials.gov/study/NCT02628899) | [PMID 32381181](https://pubmed.ncbi.nlm.nih.gov/32381181/) | 8 |
 | ALIGN-AR | Aortic | published | [NCT04415047](https://clinicaltrials.gov/study/NCT04415047) | [PMID 38552656](https://pubmed.ncbi.nlm.nih.gov/38552656/) | 1 |
+| SEASON-AR | Aortic | published | [NCT04864145](https://clinicaltrials.gov/study/NCT04864145) | [PMID 42965504](https://pubmed.ncbi.nlm.nih.gov/42965504/) | 0 |
 | J-Valve JOURNEY | Aortic | ongoing | [NCT06455787](https://clinicaltrials.gov/study/NCT06455787) | — | 0 |
-| J-Valve EFS | Aortic | ongoing | [NCT06034028](https://clinicaltrials.gov/study/NCT06034028) | — | 0 |
+| J-Valve EFS | Aortic | published | [NCT06034028](https://clinicaltrials.gov/study/NCT06034028) | [PMID 42769951](https://pubmed.ncbi.nlm.nih.gov/42769951/) | 0 |
 | Trilogy vs SAVR (US IDE) | Aortic | ongoing | [NCT06608823](https://clinicaltrials.gov/study/NCT06608823) | — | 0 |
 | Hydra CE | Aortic | published | [NCT02434263](https://clinicaltrials.gov/study/NCT02434263) | [PMID 34991828](https://pubmed.ncbi.nlm.nih.gov/34991828/) | 2 |
 | VANTAGE | Aortic | published | [NCT04788888](https://clinicaltrials.gov/study/NCT04788888) | [PMID 40892604](https://pubmed.ncbi.nlm.nih.gov/40892604/) | 0 |
 | ENVISION IDE | Aortic | ongoing | [NCT05932615](https://clinicaltrials.gov/study/NCT05932615) | — | 0 |
-| DurAVR PARADIGM | Aortic | ongoing | [NCT05712161](https://clinicaltrials.gov/study/NCT05712161) | — | 0 |
+| DurAVR PARADIGM | Aortic | ongoing | [NCT05712161](https://clinicaltrials.gov/study/NCT05712161) | — | 1 |
 | Cardioband CE | Mitral | published | [NCT01841554](https://clinicaltrials.gov/study/NCT01841554) | [PMID 30124798](https://pubmed.ncbi.nlm.nih.gov/30124798/) | 1 |
 | ACTIVE | Mitral | terminated | [NCT03016975](https://clinicaltrials.gov/study/NCT03016975) | — | 0 |
 | Mitralign | Mitral | published | [NCT01852149](https://clinicaltrials.gov/study/NCT01852149) | [PMID 27339489](https://pubmed.ncbi.nlm.nih.gov/27339489/) | 0 |
@@ -86,7 +105,7 @@ A resolved PMID or DOI confirms bibliographic identity; it does not establish th
 | CLASP IIF | Mitral | ongoing | [NCT03706833](https://clinicaltrials.gov/study/NCT03706833) | — | 0 |
 | TACT (NeoChord) | Mitral | published | [NCT01777815](https://clinicaltrials.gov/study/NCT01777815) | [PMID 24076529](https://pubmed.ncbi.nlm.nih.gov/24076529/) | 2 |
 | NeoChord Registry | Mitral | results posted | [NCT01784055](https://clinicaltrials.gov/study/NCT01784055) | — | 0 |
-| ReChord | Mitral | withdrawn | [NCT02829749](https://clinicaltrials.gov/study/NCT02829749) | — | 0 |
+| ReChord | Mitral | ongoing | [NCT02803957](https://clinicaltrials.gov/study/NCT02803957) | — | 0 |
 | HARPOON TRACER | Mitral | published | [NCT02768870](https://clinicaltrials.gov/study/NCT02768870) | [PMID 29102688](https://pubmed.ncbi.nlm.nih.gov/29102688/) | 1 |
 | RESTORE (Harpoon) | Mitral | ongoing | [NCT04375332](https://clinicaltrials.gov/study/NCT04375332) | — | 0 |
 | Tendyne Feasibility | Mitral | published | [NCT02321514](https://clinicaltrials.gov/study/NCT02321514) | [PMID 28040318](https://pubmed.ncbi.nlm.nih.gov/28040318/) | 2 |
@@ -98,7 +117,7 @@ A resolved PMID or DOI confirms bibliographic identity; it does not establish th
 | APOLLO | Mitral | ongoing | [NCT03242642](https://clinicaltrials.gov/study/NCT03242642) | — | 0 |
 | APOLLO-EU | Mitral | ongoing | [NCT05496998](https://clinicaltrials.gov/study/NCT05496998) | — | 0 |
 | SAPIEN M3 FIH | Mitral | published | — | [PMID 30898198](https://pubmed.ncbi.nlm.nih.gov/30898198/) | 0 |
-| ENCIRCLE | Mitral | published | [NCT04153292](https://clinicaltrials.gov/study/NCT04153292) | [PMID 41167201](https://pubmed.ncbi.nlm.nih.gov/41167201/) | 0 |
+| ENCIRCLE | Mitral | published | [NCT04153292](https://clinicaltrials.gov/study/NCT04153292) | [PMID 41167201](https://pubmed.ncbi.nlm.nih.gov/41167201/) | 1 |
 | HighLife TSMVR | Mitral | published | [NCT04029363](https://clinicaltrials.gov/study/NCT04029363) | [PMID 37999708](https://pubmed.ncbi.nlm.nih.gov/37999708/) | 1 |
 | Tiara EFS | Mitral | results posted | [NCT02276547](https://clinicaltrials.gov/study/NCT02276547) | — | 0 |
 | Cephea FIH | Mitral | published | [NCT03988946](https://clinicaltrials.gov/study/NCT03988946) | [PMID 31510775](https://pubmed.ncbi.nlm.nih.gov/31510775/) | 0 |
@@ -114,10 +133,11 @@ A resolved PMID or DOI confirms bibliographic identity; it does not establish th
 | PARTNER II S3i | Aortic | published | [NCT03222128](https://clinicaltrials.gov/study/NCT03222128) | [PMID 27053442](https://pubmed.ncbi.nlm.nih.gov/27053442/) | 11 |
 | TRILUMINATE | Tricuspid | published | [NCT03227757](https://clinicaltrials.gov/study/NCT03227757) | [PMID 31708188](https://pubmed.ncbi.nlm.nih.gov/31708188/) | 3 |
 | TRILUMINATE Pivotal | Tricuspid | published | [NCT03904147](https://clinicaltrials.gov/study/NCT03904147) | [PMID 36876753](https://pubmed.ncbi.nlm.nih.gov/36876753/) | 7 |
-| TRI-FR | Tricuspid | published | [NCT04646811](https://clinicaltrials.gov/study/NCT04646811) | [PMID 39602173](https://pubmed.ncbi.nlm.nih.gov/39602173/) | 2 |
+| TRI-FR | Tricuspid | published | [NCT04646811](https://clinicaltrials.gov/study/NCT04646811) | [PMID 39602173](https://pubmed.ncbi.nlm.nih.gov/39602173/) | 3 |
+| TRIC-I-HF | Tricuspid | published | [NCT04634266](https://clinicaltrials.gov/study/NCT04634266) | [PMID 42670975](https://pubmed.ncbi.nlm.nih.gov/42670975/) | 0 |
 | bRIGHT | Tricuspid | published | [NCT04483089](https://clinicaltrials.gov/study/NCT04483089) | [PMID 38759905](https://pubmed.ncbi.nlm.nih.gov/38759905/) | 3 |
 | CLASP TR EFS | Tricuspid | published | [NCT03745313](https://clinicaltrials.gov/study/NCT03745313) | [PMID 37137586](https://pubmed.ncbi.nlm.nih.gov/37137586/) | 1 |
-| CLASP II TR | Tricuspid | ongoing | [NCT04097145](https://clinicaltrials.gov/study/NCT04097145) | — | 0 |
+| CLASP II TR | Tricuspid | ongoing | [NCT04097145](https://clinicaltrials.gov/study/NCT04097145) | — | 1 |
 | TRISCEND II | Tricuspid | published | [NCT04482062](https://clinicaltrials.gov/study/NCT04482062) | [PMID 39475399](https://pubmed.ncbi.nlm.nih.gov/39475399/) | 7 |
 | LuX-Valve | Tricuspid | published | [NCT04436653](https://clinicaltrials.gov/study/NCT04436653) | [PMID 40208152](https://pubmed.ncbi.nlm.nih.gov/40208152/) | 2 |
 | TRI-REPAIR | Tricuspid | published | [NCT02981953](https://clinicaltrials.gov/study/NCT02981953) | [PMID 30999993](https://pubmed.ncbi.nlm.nih.gov/30999993/) | 4 |

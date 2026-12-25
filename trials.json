@@ -61,7 +61,7 @@
     "timeline": [
       "Enrollment: 2007–2009",
       "Published: NEJM 2010",
-      "5-year follow-up: 2012"
+      "5-year follow-up: Lancet 2015"
     ],
     "authors": "Leon MB, Smith CR, et al.",
     "journal": "New England Journal of Medicine",
@@ -71,109 +71,109 @@
     "caveat": "PARTNER 1B and 1A share umbrella registration NCT00530894 but enrolled distinct randomized cohorts: inoperable (1B) versus high surgical risk (1A).",
     "key_papers": [
       {
-        "label": "Risk stratification in patients with pulmonary hypertension undergoing transcath…",
+        "label": "Risk stratification in patients with pulmonary hypertension undergoing transcatheter aortic valve replacement",
         "citation": "Lindman BR, et al. Heart. 2015.",
         "doi": "10.1136/heartjnl-2015-308001",
         "pmid": "26264371"
       },
       {
-        "label": "Chronic pacing and adverse outcomes after transcatheter aortic valve implantatio…",
+        "label": "Chronic pacing and adverse outcomes after transcatheter aortic valve implantation",
         "citation": "Dizon JM, et al. Heart. 2015.",
         "doi": "10.1136/heartjnl-2015-307666",
         "pmid": "26261157"
       },
       {
-        "label": "Outcomes in Nonagenarians Undergoing Transcatheter Aortic Valve Replacement in t…",
+        "label": "Outcomes in Nonagenarians Undergoing Transcatheter Aortic Valve Replacement in the PARTNER-I Trial",
         "citation": "Thourani VH, et al. Ann Thorac Surg. 2015.",
         "doi": "10.1016/j.athoracsur.2015.05.021",
         "pmid": "26242213"
       },
       {
-        "label": "Relation of frailty to outcomes after transcatheter aortic valve replacement (fr…",
+        "label": "Relation of frailty to outcomes after transcatheter aortic valve replacement (from the PARTNER trial)",
         "citation": "Green P, et al. Am J Cardiol. 2015.",
         "doi": "10.1016/j.amjcard.2015.03.061",
         "pmid": "25963221"
       },
       {
-        "label": "5-year outcomes of transcatheter aortic valve replacement compared with standard…",
+        "label": "5-year outcomes of transcatheter aortic valve replacement compared with standard treatment for patients with inoperable aortic stenosis (PARTNER 1): a randomised controlled trial",
         "citation": "Kapadia SR, et al. Lancet. 2015.",
         "doi": "10.1016/S0140-6736(15)60290-2",
         "pmid": "25788231"
       },
       {
-        "label": "Outcomes of inoperable symptomatic aortic stenosis patients not undergoing aorti…",
+        "label": "Outcomes of inoperable symptomatic aortic stenosis patients not undergoing aortic valve replacement: insight into the impact of balloon aortic valvuloplasty from the PARTNER trial (Placement of AoRtic TraNscathetER Valve trial)",
         "citation": "Kapadia S, et al. JACC Cardiovasc Interv. 2015.",
         "doi": "10.1016/j.jcin.2014.08.015",
         "pmid": "25700756"
       },
       {
-        "label": "Transcatheter aortic valve replacement and standard therapy in inoperable patien…",
+        "label": "Transcatheter aortic valve replacement and standard therapy in inoperable patients with aortic stenosis and low EF",
         "citation": "Passeri JJ, et al. Heart. 2015.",
         "doi": "10.1136/heartjnl-2014-306737",
         "pmid": "25586156"
       },
       {
-        "label": "Incidence, predictors, and prognostic impact of late bleeding complications afte…",
+        "label": "Incidence, predictors, and prognostic impact of late bleeding complications after transcatheter aortic valve replacement",
         "citation": "Généreux P, et al. J Am Coll Cardiol. 2014.",
         "doi": "10.1016/j.jacc.2014.08.052",
         "pmid": "25524339"
       },
       {
-        "label": "Outcomes after transfemoral transcatheter aortic valve replacement: a comparison…",
+        "label": "Outcomes after transfemoral transcatheter aortic valve replacement: a comparison of the randomized PARTNER (Placement of AoRTic TraNscathetER Valves) trial with the NRCA (Nonrandomized Continued Access) registry",
         "citation": "Fearon WF, et al. JACC Cardiovasc Interv. 2014.",
         "doi": "10.1016/j.jcin.2014.05.033",
         "pmid": "25459036"
       },
       {
-        "label": "Hemodynamic outcomes of transcatheter aortic valve replacement and medical manag…",
+        "label": "Hemodynamic outcomes of transcatheter aortic valve replacement and medical management in severe, inoperable aortic stenosis: a longitudinal echocardiographic study of cohort B of the PARTNER trial",
         "citation": "Douglas PS, et al. J Am Soc Echocardiogr. 2015.",
         "doi": "10.1016/j.echo.2014.10.009",
         "pmid": "25455544"
       },
       {
-        "label": "Costs of periprocedural complications in patients treated with transcatheter aor…",
+        "label": "Costs of periprocedural complications in patients treated with transcatheter aortic valve replacement: results from the Placement of Aortic Transcatheter Valve trial",
         "citation": "Arnold SV, et al. Circ Cardiovasc Interv. 2014.",
         "doi": "10.1161/CIRCINTERVENTIONS.114.001395",
         "pmid": "25336467"
       },
       {
-        "label": "Long-term outcomes of inoperable patients with aortic stenosis randomly assigned…",
+        "label": "Long-term outcomes of inoperable patients with aortic stenosis randomly assigned to transcatheter aortic valve replacement or standard therapy",
         "citation": "Kapadia SR, et al. Circulation. 2014.",
         "doi": "10.1161/CIRCULATIONAHA.114.009834",
         "pmid": "25205802"
       },
       {
-        "label": "Comprehensive analysis of mortality among patients undergoing TAVR: results of t…",
+        "label": "Comprehensive analysis of mortality among patients undergoing TAVR: results of the PARTNER trial",
         "citation": "Svensson LG, et al. J Am Coll Cardiol. 2014.",
         "doi": "10.1016/j.jacc.2013.08.1666",
         "pmid": "25011720"
       },
       {
-        "label": "Predictors of poor outcomes after transcatheter aortic valve replacement: result…",
+        "label": "Predictors of poor outcomes after transcatheter aortic valve replacement: results from the PARTNER (Placement of Aortic Transcatheter Valve) trial",
         "citation": "Arnold SV, et al. Circulation. 2014.",
         "doi": "10.1161/CIRCULATIONAHA.113.007477",
         "pmid": "24958751"
       },
       {
-        "label": "The relative performance characteristics of the logistic European System for Car…",
+        "label": "The relative performance characteristics of the logistic European System for Cardiac Operative Risk Evaluation score and the Society of Thoracic Surgeons score in the Placement of Aortic Transcatheter Valves trial",
         "citation": "Beohar N, et al. J Thorac Cardiovasc Surg. 2014.",
         "doi": "10.1016/j.jtcvs.2014.04.006",
         "pmid": "24820191"
       },
       {
-        "label": "Rehospitalization Events After Aortic Valve Replacement: Insights From the PARTN…",
+        "label": "Rehospitalization Events After Aortic Valve Replacement: Insights From the PARTNER Trial",
         "citation": "Huded CP, et al. Circ Cardiovasc Interv. 2022.",
         "doi": "10.1161/CIRCINTERVENTIONS.122.012195",
         "pmid": "36538580"
       },
       {
-        "label": "Blood Pressure and Arterial Load After Transcatheter Aortic Valve Replacement fo…",
+        "label": "Blood Pressure and Arterial Load After Transcatheter Aortic Valve Replacement for Aortic Stenosis",
         "citation": "Lindman BR, et al. Circ Cardiovasc Imaging. 2017.",
         "doi": "10.1161/CIRCIMAGING.116.006308",
         "pmid": "28701528"
       },
       {
-        "label": "NeutrophiltoLymphocyte Ratios in Patients Undergoing",
+        "label": "Neutrophil-to-Lymphocyte Ratios in Patients Undergoing Aortic Valve Replacement: The PARTNER Trials and Registries",
         "citation": "Shahim B, et al. J Am Heart Assoc. 2022.",
         "doi": "10.1161/JAHA.121.024091",
         "pmid": "35656983"
@@ -185,13 +185,13 @@
         "pmid": "31690104"
       },
       {
-        "label": "Insights Into Timing Risk Factors",
+        "label": "Insights Into Timing, Risk Factors, and Outcomes of Stroke and Transient Ischemic Attack After Transcatheter Aortic Valve Replacement in the PARTNER Trial (Placement of Aortic Transcatheter Valves)",
         "citation": "Kapadia S, et al. Circ Cardiovasc Interv. 2016.",
         "doi": "10.1161/circinterventions.115.002981",
         "pmid": "27601428"
       },
       {
-        "label": "Evaluation of Flow After Transcatheter",
+        "label": "Evaluation of Flow After Transcatheter Aortic Valve Replacement in Patients With Low-Flow Aortic Stenosis: A Secondary Analysis of the PARTNER Randomized Clinical Trial",
         "citation": "Anjan VY, et al. JAMA Cardiol. 2016.",
         "doi": "10.1001/jamacardio.2016.0759",
         "pmid": "27437665"
@@ -203,7 +203,7 @@
         "pmid": "26903039"
       },
       {
-        "label": "Atrial Fibrillation Is Associated With",
+        "label": "Atrial Fibrillation Is Associated With Increased Mortality in Patients Undergoing Transcatheter Aortic Valve Replacement: Insights From the Placement of Aortic Transcatheter Valve (PARTNER) Trial",
         "citation": "Biviano AB, et al. Circ Cardiovasc Interv. 2016.",
         "doi": "10.1161/circinterventions.115.002766",
         "pmid": "26733582"
@@ -283,175 +283,175 @@
     "caveat": "PARTNER 1A and 1B share umbrella registration NCT00530894 but enrolled distinct randomized cohorts: high surgical risk (1A) versus inoperable (1B).",
     "key_papers": [
       {
-        "label": "Longitudinal Hemodynamics of Transcatheter and Surgical Aortic Valves in the PAR…",
+        "label": "Longitudinal Hemodynamics of Transcatheter and Surgical Aortic Valves in the PARTNER Trial",
         "citation": "Douglas PS, et al. JAMA Cardiol. 2017.",
         "doi": "10.1001/jamacardio.2017.3306",
         "pmid": "28973520"
       },
       {
-        "label": "Insights Into Timing, Risk Factors, and Outcomes of Stroke and Transient Ischemi…",
+        "label": "Insights Into Timing, Risk Factors, and Outcomes of Stroke and Transient Ischemic Attack After Transcatheter Aortic Valve Replacement in the PARTNER Trial (Placement of Aortic Transcatheter Valves)",
         "citation": "Kapadia S, et al. Circ Cardiovasc Interv. 2016.",
         "doi": "10.1161/CIRCINTERVENTIONS.115.002981",
         "pmid": "27601428"
       },
       {
-        "label": "Atrial Fibrillation Is Associated With Increased Mortality in Patients Undergoin…",
+        "label": "Atrial Fibrillation Is Associated With Increased Mortality in Patients Undergoing Transcatheter Aortic Valve Replacement: Insights From the Placement of Aortic Transcatheter Valve (PARTNER) Trial",
         "citation": "Biviano AB, et al. Circ Cardiovasc Interv. 2016.",
         "doi": "10.1161/CIRCINTERVENTIONS.115.002766",
         "pmid": "26733582"
       },
       {
-        "label": "Chronic pacing and adverse outcomes after transcatheter aortic valve implantatio…",
+        "label": "Chronic pacing and adverse outcomes after transcatheter aortic valve implantation",
         "citation": "Dizon JM, et al. Heart. 2015.",
         "doi": "10.1136/heartjnl-2015-307666",
         "pmid": "26261157"
       },
       {
-        "label": "Appropriate patient selection or health care rationing? Lessons from surgical ao…",
+        "label": "Appropriate patient selection or health care rationing? Lessons from surgical aortic valve replacement in the Placement of Aortic Transcatheter Valves I trial",
         "citation": "Szeto WY, et al. J Thorac Cardiovasc Surg. 2015.",
         "doi": "10.1016/j.jtcvs.2015.05.073",
         "pmid": "26238287"
       },
       {
-        "label": "Propensity-matched comparisons of clinical outcomes after transapical or transfe…",
+        "label": "Propensity-matched comparisons of clinical outcomes after transapical or transfemoral transcatheter aortic valve replacement: a placement of aortic transcatheter valves (PARTNER)-I trial substudy",
         "citation": "Blackstone EH, et al. Circulation. 2015.",
         "doi": "10.1161/CIRCULATIONAHA.114.012525",
         "pmid": "25832034"
       },
       {
-        "label": "5-year outcomes of transcatheter aortic valve replacement or surgical aortic val…",
+        "label": "5-year outcomes of transcatheter aortic valve replacement or surgical aortic valve replacement for high surgical risk patients with aortic stenosis (PARTNER 1): a randomised controlled trial",
         "citation": "Mack MJ, et al. Lancet. 2015.",
         "doi": "10.1016/S0140-6736(15)60308-7",
         "pmid": "25788234"
       },
       {
-        "label": "Outcomes after transfemoral transcatheter aortic valve replacement: a comparison…",
+        "label": "Outcomes after transfemoral transcatheter aortic valve replacement: a comparison of the randomized PARTNER (Placement of AoRTic TraNscathetER Valves) trial with the NRCA (Nonrandomized Continued Access) registry",
         "citation": "Fearon WF, et al. JACC Cardiovasc Interv. 2014.",
         "doi": "10.1016/j.jcin.2014.05.033",
         "pmid": "25459036"
       },
       {
-        "label": "Incidence and sequelae of prosthesis-patient mismatch in transcatheter versus su…",
+        "label": "Incidence and sequelae of prosthesis-patient mismatch in transcatheter versus surgical valve replacement in high-risk patients with severe aortic stenosis: a PARTNER trial cohort--a analysis",
         "citation": "Pibarot P, et al. J Am Coll Cardiol. 2014.",
         "doi": "10.1016/j.jacc.2014.06.1195",
         "pmid": "25257633"
       },
       {
-        "label": "Comprehensive analysis of mortality among patients undergoing TAVR: results of t…",
+        "label": "Comprehensive analysis of mortality among patients undergoing TAVR: results of the PARTNER trial",
         "citation": "Svensson LG, et al. J Am Coll Cardiol. 2014.",
         "doi": "10.1016/j.jacc.2013.08.1666",
         "pmid": "25011720"
       },
       {
-        "label": "The relative performance characteristics of the logistic European System for Car…",
+        "label": "The relative performance characteristics of the logistic European System for Cardiac Operative Risk Evaluation score and the Society of Thoracic Surgeons score in the Placement of Aortic Transcatheter Valves trial",
         "citation": "Beohar N, et al. J Thorac Cardiovasc Surg. 2014.",
         "doi": "10.1016/j.jtcvs.2014.04.006",
         "pmid": "24820191"
       },
       {
-        "label": "Sex-related differences in outcomes after transcatheter or surgical aortic valve…",
+        "label": "Sex-related differences in outcomes after transcatheter or surgical aortic valve replacement in patients with severe aortic stenosis: Insights from the PARTNER Trial (Placement of Aortic Transcatheter Valve)",
         "citation": "Williams M, et al. J Am Coll Cardiol. 2014.",
         "doi": "10.1016/j.jacc.2014.01.036",
         "pmid": "24561149"
       },
       {
-        "label": "Bleeding complications after surgical aortic valve replacement compared with tra…",
+        "label": "Bleeding complications after surgical aortic valve replacement compared with transcatheter aortic valve replacement: insights from the PARTNER I Trial (Placement of Aortic Transcatheter Valve)",
         "citation": "Généreux P, et al. J Am Coll Cardiol. 2014.",
         "doi": "10.1016/j.jacc.2013.10.058",
         "pmid": "24291283"
       },
       {
-        "label": "Temporal Trends in Quality of Life Outcomes After Transapical Transcatheter Aort…",
+        "label": "Temporal Trends in Quality of Life Outcomes After Transapical Transcatheter Aortic Valve Replacement: A Placement of AoRTic TraNscathetER Valve (PARTNER) Trial Substudy",
         "citation": "Gada H, et al. Circ Cardiovasc Qual Outcomes. 2015.",
         "doi": "10.1161/CIRCOUTCOMES.114.001335",
         "pmid": "26058718"
       },
       {
-        "label": "Rehospitalization Events After Aortic Valve Replacement: Insights From the PARTN…",
+        "label": "Rehospitalization Events After Aortic Valve Replacement: Insights From the PARTNER Trial",
         "citation": "Huded CP, et al. Circ Cardiovasc Interv. 2022.",
         "doi": "10.1161/CIRCINTERVENTIONS.122.012195",
         "pmid": "36538580"
       },
       {
-        "label": "Blood Pressure and Arterial Load After Transcatheter Aortic Valve Replacement fo…",
+        "label": "Blood Pressure and Arterial Load After Transcatheter Aortic Valve Replacement for Aortic Stenosis",
         "citation": "Lindman BR, et al. Circ Cardiovasc Imaging. 2017.",
         "doi": "10.1161/CIRCIMAGING.116.006308",
         "pmid": "28701528"
       },
       {
-        "label": "Incidence, predictors, and prognostic impact of late bleeding complications afte…",
+        "label": "Incidence, predictors, and prognostic impact of late bleeding complications after transcatheter aortic valve replacement",
         "citation": "Généreux P, et al. J Am Coll Cardiol. 2014.",
         "doi": "10.1016/j.jacc.2014.08.052",
         "pmid": "25524339"
       },
       {
-        "label": "Costs of periprocedural complications in patients treated with transcatheter aor…",
+        "label": "Costs of periprocedural complications in patients treated with transcatheter aortic valve replacement: results from the Placement of Aortic Transcatheter Valve trial",
         "citation": "Arnold SV, et al. Circ Cardiovasc Interv. 2014.",
         "doi": "10.1161/CIRCINTERVENTIONS.114.001395",
         "pmid": "25336467"
       },
       {
-        "label": "Predictors of poor outcomes after transcatheter aortic valve replacement: result…",
+        "label": "Predictors of poor outcomes after transcatheter aortic valve replacement: results from the PARTNER (Placement of Aortic Transcatheter Valve) trial",
         "citation": "Arnold SV, et al. Circulation. 2014.",
         "doi": "10.1161/CIRCULATIONAHA.113.007477",
         "pmid": "24958751"
       },
       {
-        "label": "Impact of aortic annulus size on valve hemodynamics and clinical outcomes after…",
+        "label": "Impact of aortic annulus size on valve hemodynamics and clinical outcomes after transcatheter and surgical aortic valve replacement: insights from the PARTNER Trial",
         "citation": "Rodés-Cabau J, et al. Circ Cardiovasc Interv. 2014.",
         "doi": "10.1161/CIRCINTERVENTIONS.114.001681",
         "pmid": "25270901"
       },
       {
-        "label": "Relation of frailty to outcomes after transcatheter aortic valve replacement (fr…",
+        "label": "Relation of frailty to outcomes after transcatheter aortic valve replacement (from the PARTNER trial)",
         "citation": "Green P, et al. Am J Cardiol. 2015.",
         "doi": "10.1016/j.amjcard.2015.03.061",
         "pmid": "25963221"
       },
       {
-        "label": "Prosthetic Valve Endocarditis After TAVR and SAVR: Insights From the PARTNER Tri…",
+        "label": "Prosthetic Valve Endocarditis After TAVR and SAVR: Insights From the PARTNER Trials",
         "citation": "Summers MR, et al. Circulation. 2019.",
         "doi": "10.1161/CIRCULATIONAHA.119.041399",
         "pmid": "31690104"
       },
       {
-        "label": "Stroke After Surgical Versus Transfemoral Transcatheter Aortic Valve Replacement…",
+        "label": "Stroke After Surgical Versus Transfemoral Transcatheter Aortic Valve Replacement in the PARTNER Trial",
         "citation": "Kapadia SR, et al. J Am Coll Cardiol. 2018.",
         "doi": "10.1016/j.jacc.2018.08.2172",
         "pmid": "30442284"
       },
       {
-        "label": "Evaluation of Flow After Transcatheter Aortic Valve Replacement in Patients With…",
+        "label": "Evaluation of Flow After Transcatheter Aortic Valve Replacement in Patients With Low-Flow Aortic Stenosis: A Secondary Analysis of the PARTNER Randomized Clinical Trial",
         "citation": "Anjan VY, et al. JAMA Cardiol. 2016.",
         "doi": "10.1001/jamacardio.2016.0759",
         "pmid": "27437665"
       },
       {
-        "label": "Sex-Specific Differences at Presentation and Outcomes Among Patients Undergoing…",
+        "label": "Sex-Specific Differences at Presentation and Outcomes Among Patients Undergoing Transcatheter Aortic Valve Replacement: A Cohort Study",
         "citation": "Kodali S, et al. Ann Intern Med. 2016.",
         "doi": "10.7326/M15-0121",
         "pmid": "26903039"
       },
       {
-        "label": "Transapical Transcatheter Aortic Valve Replacement Is Associated With Increased…",
+        "label": "Transapical Transcatheter Aortic Valve Replacement Is Associated With Increased Cardiac Mortality in Patients With Left Ventricular Dysfunction: Insights From the PARTNER I Trial",
         "citation": "Elmariah S, et al. JACC Cardiovasc Interv. 2017.",
         "doi": "10.1016/j.jcin.2017.09.023",
         "pmid": "29217004"
       },
       {
-        "label": "NeutrophiltoLymphocyte Ratios in Patients Undergoing",
+        "label": "Neutrophil-to-Lymphocyte Ratios in Patients Undergoing Aortic Valve Replacement: The PARTNER Trials and Registries",
         "citation": "Shahim B, et al. J Am Heart Assoc. 2022.",
         "doi": "10.1161/JAHA.121.024091",
         "pmid": "35656983"
       },
       {
-        "label": "Risk stratification in patients with",
+        "label": "Risk stratification in patients with pulmonary hypertension undergoing transcatheter aortic valve replacement",
         "citation": "Lindman BR, et al. Heart. 2015.",
         "doi": "10.1136/heartjnl-2015-308001",
         "pmid": "26264371"
       },
       {
-        "label": "Outcomes in Nonagenarians Undergoing Transcatheter",
+        "label": "Outcomes in Nonagenarians Undergoing Transcatheter Aortic Valve Replacement in the PARTNER-I Trial",
         "citation": "Thourani VH, et al. Ann Thorac Surg. 2015.",
         "doi": "10.1016/j.athoracsur.2015.05.021",
         "pmid": "26242213"
@@ -529,67 +529,67 @@
     "caveat": "Shares umbrella registration NCT01240902 with the separate CoreValve high-risk surgical-comparison cohort; these are distinct study populations.",
     "key_papers": [
       {
-        "label": "Five-Year Clinical and Quality of Life Outcomes From the CoreValve US Pivotal Ex…",
+        "label": "Five-Year Clinical and Quality of Life Outcomes From the CoreValve US Pivotal Extreme Risk Trial",
         "citation": "Arnold SV, et al. Circ Cardiovasc Interv. 2021.",
         "doi": "10.1161/CIRCINTERVENTIONS.120.010258",
         "pmid": "34092091"
       },
       {
-        "label": "Impact of Stroke Volume Index and Left Ventricular Ejection Fraction on Mortalit…",
+        "label": "Impact of Stroke Volume Index and Left Ventricular Ejection Fraction on Mortality After Aortic Valve Replacement",
         "citation": "Ito S, et al. Mayo Clin Proc. 2020.",
         "doi": "10.1016/j.mayocp.2019.10.031",
         "pmid": "31902431"
       },
       {
-        "label": "Long-Term Health Benefit of Transcatheter Aortic Valve Replacement in Patients W…",
+        "label": "Long-Term Health Benefit of Transcatheter Aortic Valve Replacement in Patients With Chronic Lung Disease",
         "citation": "Crestanello JA, et al. JACC Cardiovasc Interv. 2017.",
         "doi": "10.1016/j.jcin.2017.07.025",
         "pmid": "29102579"
       },
       {
-        "label": "Safety and Efficacy of Self-Expanding TAVR in Patients With Aortoventricular Ang…",
+        "label": "Safety and Efficacy of Self-Expanding TAVR in Patients With Aortoventricular Angulation",
         "citation": "Popma JJ, et al. JACC Cardiovasc Imaging. 2016.",
         "doi": "10.1016/j.jcmg.2016.06.002",
         "pmid": "27491485"
       },
       {
-        "label": "Predicting Early and Late Mortality After Transcatheter Aortic Valve Replacement…",
+        "label": "Predicting Early and Late Mortality After Transcatheter Aortic Valve Replacement",
         "citation": "Hermiller JB Jr, et al. J Am Coll Cardiol. 2016.",
         "doi": "10.1016/j.jacc.2016.04.057",
         "pmid": "27443429"
       },
       {
-        "label": "Relationship of Annular Sizing Using Multidetector Computed Tomographic Imaging…",
+        "label": "Relationship of Annular Sizing Using Multidetector Computed Tomographic Imaging and Clinical Outcomes After Self-Expanding CoreValve Transcatheter Aortic Valve Replacement",
         "citation": "Popma JJ, et al. Circ Cardiovasc Interv. 2016.",
         "doi": "10.1161/CIRCINTERVENTIONS.115.003282",
         "pmid": "27369803"
       },
       {
-        "label": "Regression of Paravalvular Aortic Regurgitation and Remodeling of Self-Expanding…",
+        "label": "Regression of Paravalvular Aortic Regurgitation and Remodeling of Self-Expanding Transcatheter Aortic Valve: An Observation From the CoreValve U.S. Pivotal Trial",
         "citation": "Oh JK, et al. JACC Cardiovasc Imaging. 2015.",
         "doi": "10.1016/j.jcmg.2015.07.012",
         "pmid": "26508386"
       },
       {
-        "label": "2-Year Outcomes After Iliofemoral Self-Expanding Transcatheter Aortic Valve Repl…",
+        "label": "2-Year Outcomes After Iliofemoral Self-Expanding Transcatheter Aortic Valve Replacement in Patients With Severe Aortic Stenosis Deemed Extreme Risk for Surgery",
         "citation": "Yakubov SJ, et al. J Am Coll Cardiol. 2015.",
         "doi": "10.1016/j.jacc.2015.07.042",
         "pmid": "26383718"
       },
       {
-        "label": "Health status after transcatheter aortic valve replacement in patients at extrem…",
+        "label": "Health status after transcatheter aortic valve replacement in patients at extreme surgical risk: results from the CoreValve U.S. trial",
         "citation": "Osnabrugge RL, et al. JACC Cardiovasc Interv. 2015.",
         "doi": "10.1016/j.jcin.2014.08.016",
         "pmid": "25700755"
       },
       {
-        "label": "Self-expanding transcatheter aortic valve replacement using alternative access s…",
+        "label": "Self-expanding transcatheter aortic valve replacement using alternative access sites in symptomatic patients with severe aortic stenosis deemed extreme risk of surgery",
         "citation": "Reardon MJ, et al. J Thorac Cardiovasc Surg. 2014.",
         "doi": "10.1016/j.jtcvs.2014.07.020",
         "pmid": "25152474"
       },
       {
-        "label": "Early Recovery of Left Ventricular",
+        "label": "Early Recovery of Left Ventricular Systolic Function After CoreValve Transcatheter Aortic Valve Replacement",
         "citation": "Dauerman HL, et al. Circ Cardiovasc Interv. 2016.",
         "doi": "10.1161/circinterventions.115.003425",
         "pmid": "27296201"
@@ -669,109 +669,109 @@
     "caveat": "Shares umbrella registration NCT01240902 with the separate CoreValve extreme-risk single-arm cohort; these are distinct study populations.",
     "key_papers": [
       {
-        "label": "Structural Valve Deterioration After Self-Expanding Transcatheter or Surgical Ao…",
+        "label": "Structural Valve Deterioration After Self-Expanding Transcatheter or Surgical Aortic Valve Implantation in Patients at Intermediate or High Risk",
         "citation": "O'Hair D, et al. JAMA Cardiol. 2023.",
         "doi": "10.1001/jamacardio.2022.4627",
         "pmid": "36515976"
       },
       {
-        "label": "Incidence and Outcomes of Infective Endocarditis After Transcatheter or Surgical…",
+        "label": "Incidence and Outcomes of Infective Endocarditis After Transcatheter or Surgical Aortic Valve Replacement",
         "citation": "Lanz J, et al. J Am Heart Assoc. 2021.",
         "doi": "10.1161/JAHA.120.020368",
         "pmid": "34581194"
       },
       {
-        "label": "Five-Year Health Status After Self-expanding Transcatheter or Surgical Aortic Va…",
+        "label": "Five-Year Health Status After Self-expanding Transcatheter or Surgical Aortic Valve Replacement in High-risk Patients With Severe Aortic Stenosis",
         "citation": "Arnold SV, et al. JAMA Cardiol. 2021.",
         "doi": "10.1001/jamacardio.2020.4397",
         "pmid": "32997095"
       },
       {
-        "label": "Impact of Stroke Volume Index and Left Ventricular Ejection Fraction on Mortalit…",
+        "label": "Impact of Stroke Volume Index and Left Ventricular Ejection Fraction on Mortality After Aortic Valve Replacement",
         "citation": "Ito S, et al. Mayo Clin Proc. 2020.",
         "doi": "10.1016/j.mayocp.2019.10.031",
         "pmid": "31902431"
       },
       {
-        "label": "5-Year Outcomes of Self-Expanding Transcatheter Versus Surgical Aortic Valve Rep…",
+        "label": "5-Year Outcomes of Self-Expanding Transcatheter Versus Surgical Aortic Valve Replacement in High-Risk Patients",
         "citation": "Gleason TG, et al. J Am Coll Cardiol. 2018.",
         "doi": "10.1016/j.jacc.2018.08.2146",
         "pmid": "30249462"
       },
       {
-        "label": "Effect of Baseline Aortic Regurgitation on Mortality in Patients Treated With Tr…",
+        "label": "Effect of Baseline Aortic Regurgitation on Mortality in Patients Treated With Transcatheter or Surgical Aortic Valve Replacement (from the CoreValve US Pivotal Trial)",
         "citation": "Grayburn PA, et al. Am J Cardiol. 2018.",
         "doi": "10.1016/j.amjcard.2018.07.018",
         "pmid": "30172363"
       },
       {
-        "label": "Outcomes in the Randomized CoreValve US Pivotal High Risk Trial in Patients With…",
+        "label": "Outcomes in the Randomized CoreValve US Pivotal High Risk Trial in Patients With a Society of Thoracic Surgeons Risk Score of 7% or Less",
         "citation": "Reardon MJ, et al. JAMA Cardiol. 2016.",
         "doi": "10.1001/jamacardio.2016.2257",
         "pmid": "27541162"
       },
       {
-        "label": "Safety and Efficacy of Self-Expanding TAVR in Patients With Aortoventricular Ang…",
+        "label": "Safety and Efficacy of Self-Expanding TAVR in Patients With Aortoventricular Angulation",
         "citation": "Popma JJ, et al. JACC Cardiovasc Imaging. 2016.",
         "doi": "10.1016/j.jcmg.2016.06.002",
         "pmid": "27491485"
       },
       {
-        "label": "Predicting Early and Late Mortality After Transcatheter Aortic Valve Replacement…",
+        "label": "Predicting Early and Late Mortality After Transcatheter Aortic Valve Replacement",
         "citation": "Hermiller JB Jr, et al. J Am Coll Cardiol. 2016.",
         "doi": "10.1016/j.jacc.2016.04.057",
         "pmid": "27443429"
       },
       {
-        "label": "Relationship of Annular Sizing Using Multidetector Computed Tomographic Imaging…",
+        "label": "Relationship of Annular Sizing Using Multidetector Computed Tomographic Imaging and Clinical Outcomes After Self-Expanding CoreValve Transcatheter Aortic Valve Replacement",
         "citation": "Popma JJ, et al. Circ Cardiovasc Interv. 2016.",
         "doi": "10.1161/CIRCINTERVENTIONS.115.003282",
         "pmid": "27369803"
       },
       {
-        "label": "Self-Expanding Transcatheter Aortic Valve Replacement Versus Surgical Valve Repl…",
+        "label": "Self-Expanding Transcatheter Aortic Valve Replacement Versus Surgical Valve Replacement in Patients at High Risk for Surgery: A Study of Echocardiographic Change and Risk Prediction",
         "citation": "Little SH, et al. Circ Cardiovasc Interv. 2016.",
         "doi": "10.1161/CIRCINTERVENTIONS.115.003426",
         "pmid": "27313280"
       },
       {
-        "label": "Early Recovery of Left Ventricular Systolic Function After CoreValve Transcathet…",
+        "label": "Early Recovery of Left Ventricular Systolic Function After CoreValve Transcatheter Aortic Valve Replacement",
         "citation": "Dauerman HL, et al. Circ Cardiovasc Interv. 2016.",
         "doi": "10.1161/CIRCINTERVENTIONS.115.003425",
         "pmid": "27296201"
       },
       {
-        "label": "3-Year Outcomes in High-Risk Patients Who Underwent Surgical or Transcatheter Ao…",
+        "label": "3-Year Outcomes in High-Risk Patients Who Underwent Surgical or Transcatheter Aortic Valve Replacement",
         "citation": "Deeb GM, et al. J Am Coll Cardiol. 2016.",
         "doi": "10.1016/j.jacc.2016.03.506",
         "pmid": "27050187"
       },
       {
-        "label": "Cost-Effectiveness of Transcatheter Aortic Valve Replacement With a Self-Expandi…",
+        "label": "Cost-Effectiveness of Transcatheter Aortic Valve Replacement With a Self-Expanding Prosthesis Versus Surgical Aortic Valve Replacement",
         "citation": "Reynolds MR, et al. J Am Coll Cardiol. 2016.",
         "doi": "10.1016/j.jacc.2015.10.046",
         "pmid": "26764063"
       },
       {
-        "label": "Regression of Paravalvular Aortic Regurgitation and Remodeling of Self-Expanding…",
+        "label": "Regression of Paravalvular Aortic Regurgitation and Remodeling of Self-Expanding Transcatheter Aortic Valve: An Observation From the CoreValve U.S. Pivotal Trial",
         "citation": "Oh JK, et al. JACC Cardiovasc Imaging. 2015.",
         "doi": "10.1016/j.jcmg.2015.07.012",
         "pmid": "26508386"
       },
       {
-        "label": "Health Status After Transcatheter or Surgical Aortic Valve Replacement in Patien…",
+        "label": "Health Status After Transcatheter or Surgical Aortic Valve Replacement in Patients With Severe Aortic Stenosis at Increased Surgical Risk: Results From the CoreValve US Pivotal Trial",
         "citation": "Arnold SV, et al. JACC Cardiovasc Interv. 2015.",
         "doi": "10.1016/j.jcin.2015.04.018",
         "pmid": "26292584"
       },
       {
-        "label": "2-Year Outcomes in Patients Undergoing Surgical or Self-Expanding Transcatheter…",
+        "label": "2-Year Outcomes in Patients Undergoing Surgical or Self-Expanding Transcatheter Aortic Valve Replacement",
         "citation": "Reardon MJ, et al. J Am Coll Cardiol. 2015.",
         "doi": "10.1016/j.jacc.2015.05.017",
         "pmid": "26055947"
       },
       {
-        "label": "Transcatheter or Surgical Aortic Valve",
+        "label": "Transcatheter or Surgical Aortic Valve Replacement in Patients With Prior Coronary Artery Bypass Grafting",
         "citation": "Conte JV, et al. Ann Thorac Surg. 2016.",
         "doi": "10.1016/j.athoracsur.2015.06.067",
         "pmid": "26433523"
@@ -803,7 +803,7 @@
     "risk_group": "Intermediate surgical risk (STS 4–8)",
     "sample_size": "2032",
     "enrollment": "2011–2013",
-    "follow_up": "2 years (5-year reported)",
+    "follow_up": "2 years primary (5- and 10-year reported)",
     "trial_type": "Randomized, noninferiority",
     "valve": "Aortic",
     "disease": "Severe aortic stenosis",
@@ -823,7 +823,9 @@
     "key_results": [
       "Primary composite 19.3% (TAVR) vs 21.1% (SAVR); noninferior (P=0.001)",
       "Transfemoral cohort favoured TAVR",
-      "More vascular complications / PVL with TAVR; more bleeding & AKI with surgery"
+      "More vascular complications and PVL with TAVR; more bleeding and AKI with surgery",
+      "10-year mortality 86.1% (TAVR) vs 82.8% (SAVR); HR 1.13 (95% CI 1.02–1.25). Similar with transfemoral access (83.9% vs 82.1%) but higher with transthoracic access (93.2% vs 85.1%)",
+      "10-year valve reintervention 6.3% (TAVR) vs 1.6% (SAVR), P<0.001"
     ],
     "why_matters": "Extended the evidence base below high risk and reframed access route as a key determinant of benefit.",
     "pearls": [
@@ -840,7 +842,8 @@
     "timeline": [
       "Enrollment: 2011–2013",
       "Published: NEJM 2016 (ACC.16)",
-      "5-year: NEJM 2020"
+      "5-year: NEJM 2020",
+      "10-year: JACC 2026"
     ],
     "authors": "Leon MB, Smith CR, et al.",
     "journal": "New England Journal of Medicine",
@@ -850,25 +853,25 @@
     "caveat": "The PARTNER II S3i registry used a propensity-matched comparison with the PARTNER 2A surgical arm. It was not another randomized arm of this trial.",
     "key_papers": [
       {
-        "label": "10-Year Randomized Outcomes of Transcatheter or Surgical Aortic Valve Replacemen…",
+        "label": "10-Year Randomized Outcomes of Transcatheter or Surgical Aortic Valve Replacement in Intermediate-Risk Aortic Stenosis",
         "citation": "Thourani VH, et al. J Am Coll Cardiol. 2026.",
         "doi": "10.1016/j.jacc.2026.03.169",
         "pmid": "42300821"
       },
       {
-        "label": "Incidence and Clinical Significance of Worsening Tricuspid Regurgitation Followi…",
+        "label": "Incidence and Clinical Significance of Worsening Tricuspid Regurgitation Following Surgical or Transcatheter Aortic Valve Replacement: Analysis From the PARTNER IIA Trial",
         "citation": "Cremer PC, et al. Circ Cardiovasc Interv. 2021.",
         "doi": "10.1161/CIRCINTERVENTIONS.120.010437",
         "pmid": "34266311"
       },
       {
-        "label": "Atrial Fibrillation Is Associated With Mortality in Intermediate Surgical Risk P…",
+        "label": "Atrial Fibrillation Is Associated With Mortality in Intermediate Surgical Risk Patients With Severe Aortic Stenosis: Analyses From the PARTNER 2A and PARTNER S3i Trials",
         "citation": "Brener MI, et al. J Am Heart Assoc. 2021.",
         "doi": "10.1161/JAHA.120.019584",
         "pmid": "33754803"
       },
       {
-        "label": "Structural Deterioration of Transcatheter Versus Surgical Aortic Valve Bioprosth…",
+        "label": "Structural Deterioration of Transcatheter Versus Surgical Aortic Valve Bioprostheses in the PARTNER-2 Trial",
         "citation": "Pibarot P, et al. J Am Coll Cardiol. 2020.",
         "doi": "10.1016/j.jacc.2020.08.049",
         "pmid": "33059828"
@@ -880,43 +883,43 @@
         "pmid": "31995682"
       },
       {
-        "label": "Low and elevated B-type natriuretic peptide levels are associated with increased…",
+        "label": "Low and elevated B-type natriuretic peptide levels are associated with increased mortality in patients with preserved ejection fraction undergoing transcatheter aortic valve replacement: an analysis of the PARTNER II trial and registry",
         "citation": "Chen S, et al. Eur Heart J. 2020.",
         "doi": "10.1093/eurheartj/ehz892",
         "pmid": "31883339"
       },
       {
-        "label": "Prosthetic Valve Endocarditis After TAVR and SAVR: Insights From the PARTNER Tri…",
+        "label": "Prosthetic Valve Endocarditis After TAVR and SAVR: Insights From the PARTNER Trials",
         "citation": "Summers MR, et al. Circulation. 2019.",
         "doi": "10.1161/CIRCULATIONAHA.119.041399",
         "pmid": "31690104"
       },
       {
-        "label": "Effect of Baseline Left Ventricular Ejection Fraction on 2-Year Outcomes After T…",
+        "label": "Effect of Baseline Left Ventricular Ejection Fraction on 2-Year Outcomes After Transcatheter Aortic Valve Replacement: Analysis of the PARTNER 2 Trials",
         "citation": "Furer A, et al. Circ Heart Fail. 2019.",
         "doi": "10.1161/CIRCHEARTFAILURE.118.005809",
         "pmid": "31525069"
       },
       {
-        "label": "Anticoagulation After Surgical or Transcatheter Bioprosthetic Aortic Valve Repla…",
+        "label": "Anticoagulation After Surgical or Transcatheter Bioprosthetic Aortic Valve Replacement",
         "citation": "Chakravarty T, et al. J Am Coll Cardiol. 2019.",
         "doi": "10.1016/j.jacc.2019.06.058",
         "pmid": "31466616"
       },
       {
-        "label": "Cost-Effectiveness of Transcatheter Versus Surgical Aortic Valve Replacement in…",
+        "label": "Cost-Effectiveness of Transcatheter Versus Surgical Aortic Valve Replacement in Patients With Severe Aortic Stenosis at Intermediate Risk",
         "citation": "Baron SJ, et al. Circulation. 2019.",
         "doi": "10.1161/CIRCULATIONAHA.118.035236",
         "pmid": "30586747"
       },
       {
-        "label": "Health Status Benefits of Transcatheter vs Surgical Aortic Valve Replacement in…",
+        "label": "Health Status Benefits of Transcatheter vs Surgical Aortic Valve Replacement in Patients With Severe Aortic Stenosis at Intermediate Surgical Risk: Results From the PARTNER 2 Randomized Clinical Trial",
         "citation": "Baron SJ, et al. JAMA Cardiol. 2017.",
         "doi": "10.1001/jamacardio.2017.2039",
         "pmid": "28658491"
       },
       {
-        "label": "Transcatheter Versus Surgical AorticValve Replacement",
+        "label": "Transcatheter Versus Surgical Aortic Valve Replacement in Patients With Prior Cardiac Surgery in the Randomized PARTNER 2A Trial",
         "citation": "Chen S, et al. JACC Cardiovasc Interv. 2018.",
         "doi": "10.1016/j.jcin.2018.08.006",
         "pmid": "30409278"
@@ -995,37 +998,37 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Quality of Life 5 Years Following Transfemoral TAVR or SAVR in Intermediate Risk…",
+        "label": "Quality of Life 5 Years Following Transfemoral TAVR or SAVR in Intermediate Risk Patients",
         "citation": "Kleiman NS, et al. JACC Cardiovasc Interv. 2024.",
         "doi": "10.1016/j.jcin.2024.02.014",
         "pmid": "38658126"
       },
       {
-        "label": "Functional Status After Transcatheter and Surgical Aortic Valve Replacement: 2-Y…",
+        "label": "Functional Status After Transcatheter and Surgical Aortic Valve Replacement: 2-Year Analysis From the SURTAVI Trial",
         "citation": "Tuttle MK, et al. JACC Cardiovasc Interv. 2022.",
         "doi": "10.1016/j.jcin.2022.01.284",
         "pmid": "35393106"
       },
       {
-        "label": "The Impact of Transfusions on Mortality After Transcatheter or Surgical Aortic V…",
+        "label": "The Impact of Transfusions on Mortality After Transcatheter or Surgical Aortic Valve Replacement",
         "citation": "Mumtaz M, et al. Ann Thorac Surg. 2021.",
         "doi": "10.1016/j.athoracsur.2020.09.031",
         "pmid": "33217396"
       },
       {
-        "label": "Propensity-Matched Comparison of Evolut-R Transcatheter Aortic Valve Implantatio…",
+        "label": "Propensity-Matched Comparison of Evolut-R Transcatheter Aortic Valve Implantation With Surgery in Intermediate-Risk Patients (from the SURTAVI Trial)",
         "citation": "Yakubov SJ, et al. Am J Cardiol. 2020.",
         "doi": "10.1016/j.amjcard.2020.06.051",
         "pmid": "32723555"
       },
       {
-        "label": "Clinical outcomes of TAVI or SAVR in men and women with aortic stenosis at inter…",
+        "label": "Clinical outcomes of TAVI or SAVR in men and women with aortic stenosis at intermediate operative risk: a post hoc analysis of the randomised SURTAVI trial",
         "citation": "Van Mieghem NM, et al. EuroIntervention. 2020.",
         "doi": "10.4244/EIJ-D-20-00303",
         "pmid": "32715995"
       },
       {
-        "label": "Neurological Complications After Transcatheter Versus Surgical Aortic Valve Repl…",
+        "label": "Neurological Complications After Transcatheter Versus Surgical Aortic Valve Replacement in Intermediate-Risk Patients",
         "citation": "Durko AP, et al. J Am Coll Cardiol. 2018.",
         "doi": "10.1016/j.jacc.2018.07.093",
         "pmid": "30360820"
@@ -1037,13 +1040,13 @@
         "pmid": "36001335"
       },
       {
-        "label": "Impact of Repositioning on Outcomes Following Transcatheter Aortic Valve Replace…",
+        "label": "Impact of Repositioning on Outcomes Following Transcatheter Aortic Valve Replacement With a Self-Expandable Valve",
         "citation": "Attizzani GF, et al. JACC Cardiovasc Interv. 2020.",
         "doi": "10.1016/j.jcin.2020.04.028",
         "pmid": "32763073"
       },
       {
-        "label": "Comparison of Outcomes After Transcatheter",
+        "label": "Comparison of Outcomes After Transcatheter vs Surgical Aortic Valve Replacement Among Patients at Intermediate Operative Risk With a History of Coronary Artery Bypass Graft Surgery: A Post Hoc Analysis of the SURTAVI Randomized Clinical Trial",
         "citation": "Reardon MJ, et al. JAMA Cardiol. 2019.",
         "doi": "10.1001/jamacardio.2019.1856",
         "pmid": "31215985"
@@ -1067,13 +1070,13 @@
         "pmid": "23702009"
       },
       {
-        "label": "Examining the typical hemodynamic performance",
+        "label": "Examining the typical hemodynamic performance of nearly 3000 modern surgical aortic bioprostheses",
         "citation": "Klautz RJM, et al. Eur J Cardiothorac Surg. 2024.",
         "doi": "10.1093/ejcts/ezae122",
         "pmid": "38710669"
       },
       {
-        "label": "Oneyear outcomes of patients with",
+        "label": "One-year outcomes of patients with severe aortic stenosis and an STS PROM of less than three percent in the SURTAVI trial",
         "citation": "Serruys PW, et al. EuroIntervention. 2018.",
         "doi": "10.4244/eij-d-18-00460",
         "pmid": "29992904"
@@ -1153,7 +1156,7 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Preprocedural pacing bias among transcatheter",
+        "label": "Pre-procedural pacing bias among transcatheter aortic valves with higher post-procedure pacing rates: evidence from the UK TAVI Registry",
         "citation": "Hilling-Smith R, et al. Heart Vessels. 2021.",
         "doi": "10.1007/s00380-020-01703-z",
         "pmid": "32951086"
@@ -1165,7 +1168,7 @@
         "pmid": "36924015"
       },
       {
-        "label": "The UK TAVI trial an",
+        "label": "The UK TAVI trial: an independent, pragmatic study extending the evidence for the treatment of symptomatic severe aortic stenosis",
         "citation": "Vergallo R, et al. Eur Heart J. 2022.",
         "doi": "10.1093/eurheartj/ehac345",
         "pmid": "35751527"
@@ -1247,13 +1250,13 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Transcatheter or Surgical Aortic-Valve Replacement in Low-Risk Patients at 7 Yea…",
+        "label": "Transcatheter or Surgical Aortic-Valve Replacement in Low-Risk Patients at 7 Years",
         "citation": "Leon MB, et al. N Engl J Med. 2026.",
         "doi": "10.1056/NEJMoa2509766",
         "pmid": "41144631"
       },
       {
-        "label": "5-Year Echocardiographic Results of Transcatheter Versus Surgical Aortic Valve R…",
+        "label": "5-Year Echocardiographic Results of Transcatheter Versus Surgical Aortic Valve Replacement in Low-Risk Patients",
         "citation": "Hahn RT, et al. JACC Cardiovasc Imaging. 2025.",
         "doi": "10.1016/j.jcmg.2025.01.015",
         "pmid": "40243974"
@@ -1265,19 +1268,19 @@
         "pmid": "37874020"
       },
       {
-        "label": "Impact of Predilation During Transcatheter Aortic Valve Replacement: Insights Fr…",
+        "label": "Impact of Predilation During Transcatheter Aortic Valve Replacement: Insights From the PARTNER 3 Trial",
         "citation": "Ternacle J, et al. Circ Cardiovasc Interv. 2021.",
         "doi": "10.1161/CIRCINTERVENTIONS.120.010336",
         "pmid": "34139864"
       },
       {
-        "label": "Outcomes 2 Years After Transcatheter Aortic Valve Replacement in Patients at Low…",
+        "label": "Outcomes 2 Years After Transcatheter Aortic Valve Replacement in Patients at Low Surgical Risk",
         "citation": "Leon MB, et al. J Am Coll Cardiol. 2021.",
         "doi": "10.1016/j.jacc.2020.12.052",
         "pmid": "33663731"
       },
       {
-        "label": "Echocardiographic Results of Transcatheter Versus Surgical Aortic Valve Replacem…",
+        "label": "Echocardiographic Results of Transcatheter Versus Surgical Aortic Valve Replacement in Low-Risk Patients: The PARTNER 3 Trial",
         "citation": "Pibarot P, et al. Circulation. 2020.",
         "doi": "10.1161/CIRCULATIONAHA.119.044574",
         "pmid": "32272848"
@@ -1289,19 +1292,19 @@
         "pmid": "42340728"
       },
       {
-        "label": "Impact of Aortic Annulus Size on Outcomes ",
+        "label": "Impact of Aortic Annulus Size on Outcomes After Aortic Valve Replacement: The PARTNER 3 Trial",
         "citation": "Madhavan MV, et al. JACC Cardiovasc Interv. 2026.",
         "doi": "10.1016/j.jcin.2026.05.023",
         "pmid": "42508852"
       },
       {
-        "label": "Economic Outcomes of Transcatheter Versus",
+        "label": "Economic Outcomes of Transcatheter Versus Surgical Aortic Valve Replacement in Patients with Severe Aortic Stenosis and Low Surgical Risk: Results from the PARTNER 3 Trial",
         "citation": "Galper BZ, et al. Circulation. 2023.",
         "doi": "10.1161/circulationaha.122.062481",
         "pmid": "37154049"
       },
       {
-        "label": "Five Year Outcomes in LowRisk",
+        "label": "Five- Year Outcomes in Low-Risk Patients Undergoing Surgery in the PARTNER 3 Trial",
         "citation": "Thourani VH, et al. Ann Thorac Surg. 2025.",
         "doi": "10.1016/j.athoracsur.2024.11.025",
         "pmid": "39694217"
@@ -1381,43 +1384,43 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Six-Year Outcomes After Transcatheter vs Surgical Aortic Valve Replacement in Lo…",
+        "label": "Six-Year Outcomes After Transcatheter vs Surgical Aortic Valve Replacement in Low-Risk Patients With Aortic Stenosis",
         "citation": "Forrest JK, et al. J Am Coll Cardiol. 2026.",
         "doi": "10.1016/j.jacc.2026.02.5063",
         "pmid": "41697183"
       },
       {
-        "label": "5-Year Outcomes After Transcatheter or Surgical Aortic Valve Replacement in Low-…",
+        "label": "5-Year Outcomes After Transcatheter or Surgical Aortic Valve Replacement in Low-Risk Patients With Aortic Stenosis",
         "citation": "Forrest JK, et al. J Am Coll Cardiol. 2025.",
         "doi": "10.1016/j.jacc.2025.03.004",
         "pmid": "40158212"
       },
       {
-        "label": "Three-Year Outcomes Following TAVR in Younger (<75 Years) Low-Surgical-Risk Seve…",
+        "label": "Three-Year Outcomes Following TAVR in Younger (<75 Years) Low-Surgical-Risk Severe Aortic Stenosis Patients",
         "citation": "Modine T, et al. Circ Cardiovasc Interv. 2024.",
         "doi": "10.1161/CIRCINTERVENTIONS.124.014018",
         "pmid": "39421943"
       },
       {
-        "label": "Feasibility of redo-TAVI in self-expanding Evolut valves: a CT analysis from the…",
+        "label": "Feasibility of redo-TAVI in self-expanding Evolut valves: a CT analysis from the Evolut Low Risk Trial substudy",
         "citation": "Grubb KJ, et al. EuroIntervention. 2023.",
         "doi": "10.4244/EIJ-D-22-01125",
         "pmid": "37067193"
       },
       {
-        "label": "3-Year Outcomes After Transcatheter or Surgical Aortic Valve Replacement in Low-…",
+        "label": "3-Year Outcomes After Transcatheter or Surgical Aortic Valve Replacement in Low-Risk Patients With Aortic Stenosis",
         "citation": "Forrest JK, et al. J Am Coll Cardiol. 2023.",
         "doi": "10.1016/j.jacc.2023.02.017",
         "pmid": "36882136"
       },
       {
-        "label": "Mechanisms of Death in Low-Risk Patients After Transcatheter or Surgical Aortic…",
+        "label": "Mechanisms of Death in Low-Risk Patients After Transcatheter or Surgical Aortic Valve Replacement",
         "citation": "Ramlawi B, et al. Cardiovasc Revasc Med. 2022.",
         "doi": "10.1016/j.carrev.2022.03.027",
         "pmid": "35398007"
       },
       {
-        "label": "2-Year Outcomes After Transcatheter Versus Surgical Aortic Valve Replacement in…",
+        "label": "2-Year Outcomes After Transcatheter Versus Surgical Aortic Valve Replacement in Low-Risk Patients",
         "citation": "Forrest JK, et al. J Am Coll Cardiol. 2022.",
         "doi": "10.1016/j.jacc.2021.11.062",
         "pmid": "35241222"
@@ -1435,7 +1438,7 @@
         "pmid": "39181441"
       },
       {
-        "label": "Use of Claims to Assess Outcomes and Treatment Effects in the Evolut Low Risk Tr…",
+        "label": "Use of Claims to Assess Outcomes and Treatment Effects in the Evolut Low Risk Trial",
         "citation": "Butala NM, et al. Circ Cardiovasc Interv. 2025.",
         "doi": "10.1161/CIRCINTERVENTIONS.124.014592",
         "pmid": "39836743"
@@ -1447,13 +1450,79 @@
         "pmid": "34581194"
       },
       {
-        "label": "Examining the typical hemodynamic performance",
+        "label": "Examining the typical hemodynamic performance of nearly 3000 modern surgical aortic bioprostheses",
         "citation": "Klautz RJM, et al. Eur J Cardiothorac Surg. 2024.",
         "doi": "10.1093/ejcts/ezae122",
         "pmid": "38710669"
       }
     ],
     "registry_results_posted": true
+  },
+  {
+    "acronym": "RHEIA",
+    "full_name": "Randomized Research in Women All Comers With Aortic Stenosis",
+    "nct": "NCT04160130",
+    "category": "Low-Risk AS",
+    "tags": [
+      "Women",
+      "Balloon-expandable",
+      "vs SAVR"
+    ],
+    "status": "published",
+    "signal": "positive",
+    "practice_changing": false,
+    "landmark": false,
+    "evidence_stars": 4,
+    "quick_summary": "In women with severe AS, balloon-expandable TAVI lowered the 1-year composite of death, stroke, or rehospitalization compared with surgery, driven by fewer rehospitalizations.",
+    "takeaway": "Randomized TAVI-versus-surgery evidence specific to women; the difference was mainly rehospitalization.",
+    "device": "Edwards SAPIEN 3 family",
+    "intervention": "Transfemoral TAVI",
+    "comparator": "Surgical AVR",
+    "population": "Women with severe symptomatic AS (mean age 73, mean STS 2.1%)",
+    "risk_group": "Predominantly low",
+    "sample_size": "443 randomized (420 as treated)",
+    "enrollment": "Started 2019",
+    "follow_up": "1 year",
+    "trial_type": "Randomized, noninferiority then superiority",
+    "valve": "Aortic",
+    "disease": "Severe aortic stenosis",
+    "procedure": "TAVI",
+    "inclusion": [
+      "Women aged ≥18",
+      "Severe AS",
+      "Symptoms or an abnormal exercise test"
+    ],
+    "primary_endpoint": "Death, stroke, or valve-, procedure-, or heart-failure-related rehospitalization at 1 year.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Primary endpoint 8.9% (TAVI) vs 15.6% (surgery); noninferior (P<0.001) and superior (P=0.034)",
+      "Rehospitalization 5.8% vs 11.4%",
+      "Death 0.9% vs 2.0%; stroke 3.3% vs 3.0%"
+    ],
+    "why_matters": "Women have more surgical complications and are under-represented in the pivotal TAVI trials.",
+    "pearls": [
+      "Complements SMART, which compared valve types in small annuli, a mostly female population."
+    ],
+    "limitations": [
+      "Open-label; rehospitalization drives the composite",
+      "1-year follow-up; durability not addressed"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Started: November 2019",
+      "Published: Eur Heart J 2025"
+    ],
+    "authors": "Tchetche D, Pibarot P, Bax JJ, et al.",
+    "journal": "European Heart Journal",
+    "year": "2025",
+    "doi": "10.1093/eurheartj/ehaf133",
+    "pmid": "40171878",
+    "caveat": "",
+    "key_papers": [],
+    "registry_results_posted": false,
+    "related_ncts": []
   },
   {
     "acronym": "NOTION",
@@ -1516,48 +1585,49 @@
     "fda_impact": "Not a direct U.S. regulatory trial.",
     "timeline": [
       "Enrollment: 2009–2013",
-      "Published: JACC 2015",
-      "10-year: Circulation 2024"
+      "1-year primary results: JACC 2015",
+      "5-year: Circulation 2019",
+      "10-year: Eur Heart J 2024"
     ],
     "authors": "Thyregod HGH, et al.",
-    "journal": "Circulation (long-term)",
+    "journal": "Circulation",
     "year": "2019",
     "doi": "10.1161/CIRCULATIONAHA.118.036606",
     "pmid": "30704298",
-    "caveat": "",
+    "caveat": "The linked publication is the 5-year report. The 1-year primary results (JACC 2015) are listed under follow-ups.",
     "key_papers": [
       {
-        "label": "Eight-year outcomes for patients with aortic valve stenosis at low surgical risk…",
+        "label": "Eight-year outcomes for patients with aortic valve stenosis at low surgical risk randomized to transcatheter vs. surgical aortic valve replacement",
         "citation": "Jørgensen TH, et al. Eur Heart J. 2021.",
         "doi": "10.1093/eurheartj/ehab375",
         "pmid": "34179981"
       },
       {
-        "label": "Durability of Transcatheter and Surgical Bioprosthetic Aortic Valves in Patients…",
+        "label": "Durability of Transcatheter and Surgical Bioprosthetic Aortic Valves in Patients at Lower Surgical Risk",
         "citation": "Søndergaard L, et al. J Am Coll Cardiol. 2019.",
         "doi": "10.1016/j.jacc.2018.10.083",
         "pmid": "30732707"
       },
       {
-        "label": "Measures of right ventricular function after transcatheter versus surgical aorti…",
+        "label": "Measures of right ventricular function after transcatheter versus surgical aortic valve replacement",
         "citation": "Grønlykke L, et al. Interact Cardiovasc Thorac Surg. 2017.",
         "doi": "10.1093/icvts/ivw350",
         "pmid": "27811168"
       },
       {
-        "label": "Two-Year Outcomes in Patients With Severe Aortic Valve Stenosis Randomized to Tr…",
+        "label": "Two-Year Outcomes in Patients With Severe Aortic Valve Stenosis Randomized to Transcatheter Versus Surgical Aortic Valve Replacement: The All-Comers Nordic Aortic Valve Intervention Randomized Clinical Trial",
         "citation": "Søndergaard L, et al. Circ Cardiovasc Interv. 2016.",
         "doi": "10.1161/CIRCINTERVENTIONS.115.003665",
         "pmid": "27296202"
       },
       {
-        "label": "Transcatheter Versus Surgical Aortic Valve Replacement in Patients With Severe A…",
+        "label": "Transcatheter Versus Surgical Aortic Valve Replacement in Patients With Severe Aortic Valve Stenosis: 1-Year Results From the All-Comers NOTION Randomized Clinical Trial",
         "citation": "Thyregod HG, et al. J Am Coll Cardiol. 2015.",
         "doi": "10.1016/j.jacc.2015.03.014",
         "pmid": "25787196"
       },
       {
-        "label": "The Nordic aortic valve intervention (NOTION) trial comparing transcatheter vers…",
+        "label": "The Nordic aortic valve intervention (NOTION) trial comparing transcatheter versus surgical valve implantation: study protocol for a randomised controlled trial",
         "citation": "Thyregod HG, et al. Trials. 2013.",
         "doi": "10.1186/1745-6215-14-11",
         "pmid": "23302232"
@@ -1569,7 +1639,7 @@
         "pmid": "38321820"
       },
       {
-        "label": "Differences in left ventricular remodelling",
+        "label": "Differences in left ventricular remodelling in patients with aortic stenosis treated with transcatheter aortic valve replacement with corevalve prostheses compared to surgery with porcine or bovine biological prostheses",
         "citation": "Ngo A, et al. Eur Heart J Cardiovasc Imaging. 2018.",
         "doi": "10.1093/ehjci/jew321",
         "pmid": "28158582"
@@ -1581,7 +1651,7 @@
         "pmid": "31422922"
       },
       {
-        "label": "No clinical effect of prosthesispatient",
+        "label": "No clinical effect of prosthesis-patient mismatch after transcatheter versus surgical aortic valve replacement in intermediate- and low-risk patients with severe aortic valve stenosis at mid-term follow-up: an analysis from the NOTION trial",
         "citation": "Thyregod HG, et al. Eur J Cardiothorac Surg. 2016.",
         "doi": "10.1093/ejcts/ezw095",
         "pmid": "27005980"
@@ -1662,13 +1732,13 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Three-Year Follow-Up of the NOTION-2 Trial: TAVR Versus SAVR to Treat Younger Lo…",
+        "label": "Three-Year Follow-Up of the NOTION-2 Trial: TAVR Versus SAVR to Treat Younger Low-Risk Patients With Tricuspid or Bicuspid Aortic Stenosis",
         "citation": "Jørgensen TH, et al. Circulation. 2025.",
         "doi": "10.1161/CIRCULATIONAHA.125.076678",
         "pmid": "40884768"
       },
       {
-        "label": "Transcatheter or surgical aortic valve",
+        "label": "Transcatheter or surgical aortic valve replacement in patients with severe aortic stenosis aged 70 years or younger: A NOTION-2 substudy",
         "citation": "Jørgensen TH, et al. Am Heart J. 2025.",
         "doi": "10.1016/j.ahj.2025.02.003",
         "pmid": "39952377"
@@ -1754,7 +1824,7 @@
         "pmid": "40900118"
       },
       {
-        "label": "Transcatheter aortic valve implantation versus",
+        "label": "Transcatheter aortic valve implantation versus surgical aortic valve replacement in patients at low to intermediate surgical risk: rationale and design of the randomised DEDICATE Trial",
         "citation": "Seiffert M, et al. EuroIntervention. 2023.",
         "doi": "10.4244/eij-d-23-00232",
         "pmid": "37655862"
@@ -1833,19 +1903,19 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "5-Year Outcomes After TAVR With Balloon-Expandable Versus Self-Expanding Valves:…",
+        "label": "5-Year Outcomes After TAVR With Balloon-Expandable Versus Self-Expanding Valves: Results From the CHOICE Randomized Clinical Trial",
         "citation": "Abdel-Wahab M, et al. JACC Cardiovasc Interv. 2020.",
         "doi": "10.1016/j.jcin.2019.12.026",
         "pmid": "32305398"
       },
       {
-        "label": "1-Year Outcomes After Transcatheter Aortic Valve Replacement With Balloon-Expand…",
+        "label": "1-Year Outcomes After Transcatheter Aortic Valve Replacement With Balloon-Expandable Versus Self-Expandable Valves: Results From the CHOICE Randomized Clinical Trial",
         "citation": "Abdel-Wahab M, et al. J Am Coll Cardiol. 2015.",
         "doi": "10.1016/j.jacc.2015.06.026",
         "pmid": "26271061"
       },
       {
-        "label": "Bioprosthetic Valve Performance AfterTranscatheter Aortic",
+        "label": "Bioprosthetic Valve Performance After Transcatheter Aortic Valve Replacement With Self-Expanding Versus Balloon-Expandable Valves in Large Versus Small Aortic Valve Annuli: Insights From the CHOICE Trial and the CHOICE-Extend Registry",
         "citation": "Abdelghani M, et al. JACC Cardiovasc Interv. 2018.",
         "doi": "10.1016/j.jcin.2018.07.050",
         "pmid": "30503595"
@@ -1922,13 +1992,13 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Longterm Outcomes of Transcatheter Aortic",
+        "label": "Long-term Outcomes of Transcatheter Aortic Valve Replacement With the Lotus Valve vs CoreValve/EvolutR: A Secondary Analysis of the REPRISE III Randomized Clinical Trial",
         "citation": "Rizik DG, et al. JAMA Netw Open. 2022.",
         "doi": "10.1001/jamanetworkopen.2022.38792",
         "pmid": "36301543"
       },
       {
-        "label": "TwoYear Outcomes After Transcatheter Aortic",
+        "label": "Two-Year Outcomes After Transcatheter Aortic Valve Replacement With Mechanical vs Self-expanding Valves: The REPRISE III Randomized Clinical Trial",
         "citation": "Reardon MJ, et al. JAMA Cardiol. 2019.",
         "doi": "10.1001/jamacardio.2019.0091",
         "pmid": "30810703"
@@ -1946,19 +2016,19 @@
         "pmid": "31640455"
       },
       {
-        "label": "Secondary analysis of REPRISE III",
+        "label": "Secondary analysis of REPRISE III trial: The Lotus valve's persistence after withdrawal",
         "citation": "Kotit S, et al. Glob Cardiol Sci Pract. 2023.",
         "doi": "10.21542/gcsp.2023.30",
         "pmid": "38404629"
       },
       {
-        "label": "Clinical Implications of Physical Function",
+        "label": "Clinical Implications of Physical Function and Resilience in Patients Undergoing Transcatheter Aortic Valve Replacement",
         "citation": "Goel K, et al. J Am Heart Assoc. 2020.",
         "doi": "10.1161/JAHA.120.017075",
         "pmid": "32856530"
       },
       {
-        "label": "Transcatheter aortic valve replacement with",
+        "label": "Transcatheter aortic valve replacement with the Lotus valve system",
         "citation": "Barker CM, et al. Future Cardiol. 2018.",
         "doi": "10.2217/fca-2018-0044",
         "pmid": "30141342"
@@ -2046,13 +2116,13 @@
         "pmid": "41133305"
       },
       {
-        "label": "Prosthesispatient mismatch with intraannular selfexpanding",
+        "label": "Prosthesis-patient mismatch with intra-annular self-expanding valves: an analysis of the PORTICO IDE trial",
         "citation": "Fontana GP, et al. EuroIntervention. 2026.",
         "doi": "10.4244/eij-d-26-00158",
         "pmid": "42405628"
       },
       {
-        "label": "Safety Profile of an IntraAnnular",
+        "label": "Safety Profile of an Intra-Annular Self-Expanding Transcatheter Aortic Valve and Next-Generation Low-Profile Delivery System",
         "citation": "Fontana GP, et al. JACC Cardiovasc Interv. 2020.",
         "doi": "10.1016/j.jcin.2020.06.041",
         "pmid": "33153563"
@@ -2128,25 +2198,25 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Relationship between baseline patient-reported health status and patient-centere…",
+        "label": "Relationship between baseline patient-reported health status and patient-centered outcomes after transcatheter aortic valve replacement",
         "citation": "Tomii D, et al. Am Heart J. 2026.",
         "doi": "10.1016/j.ahj.2026.107495",
         "pmid": "42203165"
       },
       {
-        "label": "Obstructive Coronary Artery Disease and Health Status in Transcatheter Aortic Va…",
+        "label": "Obstructive Coronary Artery Disease and Health Status in Transcatheter Aortic Valve Replacement: A Post Hoc Analysis of the SCOPE I Randomized Clinical Trial",
         "citation": "Tomii D, et al. JAMA Netw Open. 2025.",
         "doi": "10.1001/jamanetworkopen.2025.47111",
         "pmid": "41364435"
       },
       {
-        "label": "Final 3-Year Outcomes of a Randomized Trial Comparing a Self-Expanding to a Ball…",
+        "label": "Final 3-Year Outcomes of a Randomized Trial Comparing a Self-Expanding to a Balloon-Expandable Transcatheter Aortic Valve",
         "citation": "Lanz J, et al. Circ Cardiovasc Interv. 2023.",
         "doi": "10.1161/CIRCINTERVENTIONS.123.012873",
         "pmid": "37417229"
       },
       {
-        "label": "One-Year Outcomes of a Randomized Trial Comparing a Self-Expanding With a Balloo…",
+        "label": "One-Year Outcomes of a Randomized Trial Comparing a Self-Expanding With a Balloon-Expandable Transcatheter Aortic Valve",
         "citation": "Kim WK, et al. Circulation. 2021.",
         "doi": "10.1161/CIRCULATIONAHA.120.052251",
         "pmid": "33750210"
@@ -2291,35 +2361,35 @@
     "fda_impact": "Not regulatory.",
     "timeline": [
       "Enrollment: 2016–2018",
-      "Published: EHJ / Circulation 2020"
+      "Valve-strategy results: EHJ 2020; anaesthesia results: Circulation 2020"
     ],
     "authors": "Thiele H, et al.",
-    "journal": "European Heart Journal / Circulation",
+    "journal": "European Heart Journal",
     "year": "2020",
     "doi": "10.1093/eurheartj/ehaa036",
     "pmid": "32049283",
     "caveat": "",
     "key_papers": [
       {
-        "label": "Impact of moderate or severe left ventricular outflow tract calcification on cli…",
+        "label": "Impact of moderate or severe left ventricular outflow tract calcification on clinical outcomes of patients with severe aortic stenosis undergoing transcatheter aortic valve implantation with self- and balloon-expandable valves: a post hoc analysis from the SOLVE-TAVI trial",
         "citation": "Farhan S, et al. EuroIntervention. 2022.",
         "doi": "10.4244/EIJ-D-22-00156",
         "pmid": "35942626"
       },
       {
-        "label": "Impact of Anesthesia Strategy and Valve Type on Clinical Outcomes After Transcat…",
+        "label": "Impact of Anesthesia Strategy and Valve Type on Clinical Outcomes After Transcatheter Aortic Valve Replacement",
         "citation": "Feistritzer HJ, et al. J Am Coll Cardiol. 2021.",
         "doi": "10.1016/j.jacc.2021.03.007",
         "pmid": "33926657"
       },
       {
-        "label": "General Versus Local Anesthesia With Conscious Sedation in Transcatheter Aortic…",
+        "label": "General Versus Local Anesthesia With Conscious Sedation in Transcatheter Aortic Valve Implantation: The Randomized SOLVE-TAVI Trial",
         "citation": "Thiele H, et al. Circulation. 2020.",
         "doi": "10.1161/CIRCULATIONAHA.120.046451",
         "pmid": "32819145"
       },
       {
-        "label": "Fractal dimension of the aortic",
+        "label": "Fractal dimension of the aortic annulus: a novel predictor of paravalvular leak after transcatheter aortic valve implantation",
         "citation": "Stachel G, et al. Int J Cardiovasc Imaging. 2022.",
         "doi": "10.1007/s10554-022-02657-1",
         "pmid": "36434335"
@@ -2402,13 +2472,13 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Rationale and design of the SMall Annuli Randomized To Evolut or SAPIEN Trial (S…",
+        "label": "Rationale and design of the SMall Annuli Randomized To Evolut or SAPIEN Trial (SMART Trial)",
         "citation": "Herrmann HC, et al. Am Heart J. 2022.",
         "doi": "10.1016/j.ahj.2021.09.011",
         "pmid": "34587510"
       },
       {
-        "label": "Transcatheter Aortic Valve Implantation by",
+        "label": "Transcatheter Aortic Valve Implantation by Valve Type in Women With Small Annuli: Results From the SMART Randomized Clinical Trial",
         "citation": "Tchétché D, et al. JAMA Cardiol. 2024.",
         "doi": "10.1001/jamacardio.2024.3241",
         "pmid": "39382856"
@@ -2439,7 +2509,7 @@
     "population": "Severe symptomatic native AS for TAVI",
     "risk_group": "Mixed",
     "sample_size": "768",
-    "enrollment": "2020–2023",
+    "enrollment": "2021–2023",
     "follow_up": "30 days / 1 year",
     "trial_type": "Randomized, noninferiority",
     "valve": "Aortic",
@@ -2474,7 +2544,7 @@
     "guideline_esc": "Informs European/global device choice.",
     "fda_impact": "Not a U.S. registration trial.",
     "timeline": [
-      "Enrollment: 2020–2023",
+      "Enrollment: 2021–2023",
       "Published: Lancet 2024 (EuroPCR)"
     ],
     "authors": "Baumbach A, et al.",
@@ -2485,25 +2555,25 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "1-Year Outcomes of Novel Balloon-Expandable vs Contemporary Transcatheter Heart…",
+        "label": "1-Year Outcomes of Novel Balloon-Expandable vs Contemporary Transcatheter Heart Valves in Severe Aortic Stenosis: The LANDMARK Trial",
         "citation": "Serruys PW, et al. J Am Coll Cardiol. 2026.",
         "doi": "10.1016/j.jacc.2025.10.076",
         "pmid": "41384893"
       },
       {
-        "label": "Comparative 30-day echocardiographic outcomes of Myval vs. Sapien and Evolut THV…",
+        "label": "Comparative 30-day echocardiographic outcomes of Myval vs. Sapien and Evolut THVs: insights from LANDMARK trial",
         "citation": "Soliman O, et al. Eur Heart J Cardiovasc Imaging. 2026.",
         "doi": "10.1093/ehjci/jeaf245",
         "pmid": "40875489"
       },
       {
-        "label": "Early outcomes of the novel Myval THV series compared to SAPIEN THV series and E…",
+        "label": "Early outcomes of the novel Myval THV series compared to SAPIEN THV series and Evolut THV series in individuals with severe aortic stenosis",
         "citation": "Royen NV, et al. EuroIntervention. 2025.",
         "doi": "10.4244/EIJ-D-24-00951",
         "pmid": "39589296"
       },
       {
-        "label": "Rationale and design of a randomized clinical trial comparing safety and efficac…",
+        "label": "Rationale and design of a randomized clinical trial comparing safety and efficacy of myval transcatheter heart valve versus contemporary transcatheter heart valves in patients with severe symptomatic aortic valve stenosis: The LANDMARK trial",
         "citation": "Kawashima H, et al. Am Heart J. 2021.",
         "doi": "10.1016/j.ahj.2020.11.001",
         "pmid": "33160946"
@@ -2528,6 +2598,70 @@
       }
     ],
     "registry_results_posted": false
+  },
+  {
+    "acronym": "COMPARE-TAVI 1",
+    "full_name": "SAPIEN 3 versus Myval Transcatheter Heart Valves for TAVI",
+    "nct": "NCT04443023",
+    "category": "Platform Comparison",
+    "tags": [
+      "Myval vs SAPIEN 3",
+      "All-comers"
+    ],
+    "status": "published",
+    "signal": "positive",
+    "practice_changing": false,
+    "landmark": false,
+    "evidence_stars": 4,
+    "quick_summary": "In an all-comers Danish trial, Myval was noninferior to SAPIEN 3 for a 1-year composite of death, stroke, aortic regurgitation, or valve deterioration.",
+    "takeaway": "Myval held up against SAPIEN 3 head-to-head at 1 year; longer-term durability is still open.",
+    "device": "Meril Myval / Myval Octacor",
+    "intervention": "Transfemoral TAVI",
+    "comparator": "Edwards SAPIEN 3 / SAPIEN 3 Ultra",
+    "population": "All-comers eligible for transfemoral TAVI (median age 81.6)",
+    "risk_group": "All",
+    "sample_size": "1,031",
+    "enrollment": "2020–2023",
+    "follow_up": "1 year",
+    "trial_type": "Randomized, noninferiority",
+    "valve": "Aortic",
+    "disease": "Severe aortic stenosis or degenerated aortic bioprosthesis",
+    "procedure": "TAVI",
+    "inclusion": [
+      "Age ≥18",
+      "Scheduled for transfemoral TAVI",
+      "Eligible for either valve"
+    ],
+    "primary_endpoint": "Death, stroke, moderate/severe aortic regurgitation, or moderate/severe haemodynamic valve deterioration at 1 year.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Primary endpoint 14% (Myval) vs 13% (SAPIEN 3); noninferior (P=0.019, margin 5.3 points)"
+    ],
+    "why_matters": "Adds a head-to-head comparison with one contemporary valve to the mixed-comparator LANDMARK trial.",
+    "pearls": [
+      "Enrolled at three Danish university hospitals under an all-comers design."
+    ],
+    "limitations": [
+      "Three centres in one country",
+      "Enrollment paused twice for patent litigation",
+      "1-year follow-up"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Enrollment: June 2020–November 2023",
+      "Published: Lancet 2025"
+    ],
+    "authors": "Terkelsen CJ, Freeman P, Dahl JS, et al.",
+    "journal": "The Lancet",
+    "year": "2025",
+    "doi": "10.1016/S0140-6736(25)00106-0",
+    "pmid": "40187364",
+    "caveat": "",
+    "key_papers": [],
+    "registry_results_posted": false,
+    "related_ncts": []
   },
   {
     "acronym": "ACURATE IDE",
@@ -2600,7 +2734,7 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Valve Underexpansion and Clinical Outcomes",
+        "label": "Valve Underexpansion and Clinical Outcomes With ACURATE neo2: Findings From the ACURATE IDE Trial",
         "citation": "Makkar RR, et al. J Am Coll Cardiol. 2025.",
         "doi": "10.1016/j.jacc.2025.05.011",
         "pmid": "40406945"
@@ -2751,10 +2885,10 @@
     "year": "2016",
     "doi": "10.1016/j.jcin.2015.10.024",
     "pmid": "26892084",
-    "caveat": "NCT provisional — not confirmed against a ClinicalTrials.gov record.",
+    "caveat": "",
     "key_papers": [
       {
-        "label": "Predictors of Paravalvular Regurgitation After",
+        "label": "Predictors of Paravalvular Regurgitation After Implantation of the Fully Repositionable and Retrievable Lotus Transcatheter Aortic Valve (from the REPRISE II Trial Extended Cohort)",
         "citation": "Blackman DJ, et al. Am J Cardiol. 2017.",
         "doi": "10.1016/j.amjcard.2017.04.026",
         "pmid": "28535962"
@@ -2816,9 +2950,9 @@
       "QoL"
     ],
     "key_results": [
-      "Primary composite favoured early TAVR (26.8% vs surveillance)",
-      "Benefit driven largely by fewer unplanned CV hospitalizations",
-      "Most surveillance patients ultimately required valve replacement"
+      "Primary composite 26.8% (early TAVR) vs 45.3% (surveillance); HR 0.50 (95% CI 0.40–0.63, P<0.001)",
+      "Driven by unplanned CV hospitalization (20.9% vs 41.7%); death 8.4% vs 9.2%, stroke 4.2% vs 6.7%",
+      "87.0% of the surveillance group underwent aortic valve replacement during follow-up"
     ],
     "why_matters": "First large RCT to test intervention before symptoms in severe AS.",
     "pearls": [
@@ -2844,31 +2978,31 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Outcomes of Early vs Delayed Aortic Valve Replacement: Analysis of the EARLY TAV…",
+        "label": "Outcomes of Early vs Delayed Aortic Valve Replacement: Analysis of the EARLY TAVR Valve Implant Population",
         "citation": "Généreux P, et al. JACC Cardiovasc Interv. 2025.",
         "doi": "10.1016/j.jcin.2025.09.029",
         "pmid": "41297989"
       },
       {
-        "label": "Left Ventricular Health and TAVR Timing in Asymptomatic Severe Aortic Stenosis:…",
+        "label": "Left Ventricular Health and TAVR Timing in Asymptomatic Severe Aortic Stenosis: Analysis From the EARLY TAVR Trial",
         "citation": "Lindman BR, et al. J Am Coll Cardiol. 2026.",
         "doi": "10.1016/j.jacc.2025.08.071",
         "pmid": "41128701"
       },
       {
-        "label": "Cardiac Biomarkers in Patients With Asymptomatic Severe Aortic Stenosis: Analysi…",
+        "label": "Cardiac Biomarkers in Patients With Asymptomatic Severe Aortic Stenosis: Analysis From the EARLY TAVR Trial",
         "citation": "Lindman BR, et al. Circulation. 2025.",
         "doi": "10.1161/CIRCULATIONAHA.125.074425",
         "pmid": "40163596"
       },
       {
-        "label": "Design and rationale of the evaluation of transcatheter aortic valve replacement…",
+        "label": "Design and rationale of the evaluation of transcatheter aortic valve replacement compared to surveillance for patients with asymptomatic severe aortic stenosis: The EARLY TAVR trial",
         "citation": "Généreux P, et al. Am Heart J. 2024.",
         "doi": "10.1016/j.ahj.2023.11.019",
         "pmid": "38056546"
       },
       {
-        "label": "Age and Procedural Timing for",
+        "label": "Age and Procedural Timing for Asymptomatic Severe Aortic Stenosis: Analysis From the EARLY TAVR Trial",
         "citation": "Goel K, et al. Circ Cardiovasc Interv. 2026.",
         "doi": "10.1161/circinterventions.125.016370",
         "pmid": "42233211"
@@ -2957,13 +3091,13 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Myocardial Fibrosis and Early Intervention in Asymptomatic Patients With Severe…",
+        "label": "Myocardial Fibrosis and Early Intervention in Asymptomatic Patients With Severe Aortic Stenosis: Insights From the EVOLVED Randomized Clinical Trial",
         "citation": "Craig NJ, et al. JAMA Cardiol. 2026.",
         "doi": "10.1001/jamacardio.2026.0654",
         "pmid": "41984459"
       },
       {
-        "label": "Rationale and design of the randomized, controlled Early Valve Replacement Guide…",
+        "label": "Rationale and design of the randomized, controlled Early Valve Replacement Guided by Biomarkers of Left Ventricular Decompensation in Asymptomatic Patients with Severe Aortic Stenosis (EVOLVED) trial",
         "citation": "Bing R, et al. Am Heart J. 2019.",
         "doi": "10.1016/j.ahj.2019.02.018",
         "pmid": "30978556"
@@ -3040,13 +3174,13 @@
     "caveat": "Surgical AVR trial — included for timing context; NOT a TAVR study.",
     "key_papers": [
       {
-        "label": "Aortic valve replacement vs. conservative treatment in asymptomatic severe aorti…",
+        "label": "Aortic valve replacement vs. conservative treatment in asymptomatic severe aortic stenosis: long-term follow-up of the AVATAR trial",
         "citation": "Banovic M, et al. Eur Heart J. 2024.",
         "doi": "10.1093/eurheartj/ehae585",
         "pmid": "39217448"
       },
       {
-        "label": "Rationale and design of the Aortic Valve replAcemenT versus conservative treatme…",
+        "label": "Rationale and design of the Aortic Valve replAcemenT versus conservative treatment in Asymptomatic seveRe aortic stenosis (AVATAR trial): A randomized multicenter controlled event-driven trial",
         "citation": "Banovic M, et al. Am Heart J. 2016.",
         "doi": "10.1016/j.ahj.2016.02.001",
         "pmid": "26995381"
@@ -3079,7 +3213,7 @@
     "risk_group": "HFrEF (EF ≤40%)",
     "sample_size": "178",
     "enrollment": "2017–2022",
-    "follow_up": "~1 year",
+    "follow_up": "1-year primary analysis; median follow-up 23 months",
     "trial_type": "Randomized",
     "valve": "Aortic",
     "disease": "Moderate aortic stenosis + HFrEF",
@@ -3101,8 +3235,8 @@
     ],
     "why_matters": "Tests whether treating moderate AS early helps failing ventricles — it did not, yet.",
     "pearls": [
-      "Moderate AS remains a research space, not a routine TAVR indication.",
-      "Ongoing PROGRESS/EXPAND-type trials continue to explore moderate AS."
+      "UNLOAD alone does not support routine TAVR for moderate AS in HFrEF.",
+      "PROGRESS (NEJM 2026) later favoured TAVR in moderate AS with at-risk features, a broader population than HFrEF."
     ],
     "limitations": [
       "Small sample",
@@ -3124,13 +3258,81 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Rationale and design of the",
+        "label": "Rationale and design of the Transcatheter Aortic Valve Replacement to UNload the Left ventricle in patients with ADvanced heart failure (TAVR UNLOAD) trial",
         "citation": "Spitzer E, et al. Am Heart J. 2016.",
         "doi": "10.1016/j.ahj.2016.08.009",
         "pmid": "27914503"
       }
     ],
     "registry_results_posted": false
+  },
+  {
+    "acronym": "PROGRESS",
+    "full_name": "Management of Moderate Aortic Stenosis by Clinical Surveillance or TAVR",
+    "nct": "NCT04889872",
+    "category": "Moderate AS",
+    "tags": [
+      "Moderate AS",
+      "SAPIEN 3",
+      "vs surveillance"
+    ],
+    "status": "published",
+    "signal": "positive",
+    "practice_changing": false,
+    "landmark": true,
+    "evidence_stars": 4,
+    "quick_summary": "In moderate AS with at least one at-risk feature, TAVR lowered the 2-year rate of death or a heart-failure event compared with surveillance, driven by fewer heart-failure events.",
+    "takeaway": "A positive randomized trial of TAVR in moderate AS; the benefit was in heart-failure events, not survival.",
+    "device": "Edwards SAPIEN 3 family",
+    "intervention": "TAVR",
+    "comparator": "Clinical surveillance",
+    "population": "Moderate AS with symptoms or evidence of cardiac damage/dysfunction, age ≥65",
+    "risk_group": "All (45.6% low risk)",
+    "sample_size": "744",
+    "enrollment": "Started 2021",
+    "follow_up": "2 years primary",
+    "trial_type": "Randomized, open-label",
+    "valve": "Aortic",
+    "disease": "Moderate aortic stenosis",
+    "procedure": "TAVR",
+    "inclusion": [
+      "Moderate AS",
+      "Age ≥65",
+      "Symptoms or evidence of cardiac damage/dysfunction",
+      "Suitable transfemoral anatomy"
+    ],
+    "primary_endpoint": "All-cause death or a heart-failure event (with or without hospitalization) at 2 years.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Primary endpoint 16.7% (TAVR) vs 23.9% (surveillance); risk difference −7.2 points (95% CI −13.1 to −1.3, P=0.02)",
+      "Heart-failure events 10.8% vs 19.0%",
+      "All-cause death 8.4% vs 7.3%"
+    ],
+    "why_matters": "Tests whether at-risk features can identify patients who should be treated before AS becomes severe.",
+    "pearls": [
+      "Read alongside TAVR UNLOAD, which was neutral in moderate AS with HFrEF.",
+      "Mean valve area was 1.2 cm² and mean peak velocity 3.3 m/s."
+    ],
+    "limitations": [
+      "Open-label, with a heart-failure-driven composite",
+      "No mortality benefit at 2 years"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Started: October 2021",
+      "Published: NEJM 2026"
+    ],
+    "authors": "Généreux P, Makkar RR, Pibarot P, et al.",
+    "journal": "New England Journal of Medicine",
+    "year": "2026",
+    "doi": "10.1056/NEJMoa2607326",
+    "pmid": "42970708",
+    "caveat": "The registration lists a larger planned enrollment (2,250) and is still recruiting; the paper reports 744 randomized patients.",
+    "key_papers": [],
+    "registry_results_posted": false,
+    "related_ncts": []
   },
   {
     "acronym": "PARTNER 2 ViV",
@@ -3199,7 +3401,7 @@
     "caveat": "The 365-patient paper identifies parent registry NCT01314313. NCT03225001 is a separate PARTNER 2 valve-in-valve registry subset and should not be presented as the publication's registration.",
     "key_papers": [
       {
-        "label": "3-Year Outcomes After Valve-in-Valve Transcatheter Aortic Valve Replacement for…",
+        "label": "3-Year Outcomes After Valve-in-Valve Transcatheter Aortic Valve Replacement for Degenerated Bioprostheses: The PARTNER 2 Registry",
         "citation": "Webb JG, et al. J Am Coll Cardiol. 2019.",
         "doi": "10.1016/j.jacc.2019.03.483",
         "pmid": "31146808"
@@ -3211,7 +3413,7 @@
         "pmid": "35393102"
       },
       {
-        "label": "NeutrophiltoLymphocyte Ratios in Patients Undergoing",
+        "label": "Neutrophil-to-Lymphocyte Ratios in Patients Undergoing Aortic Valve Replacement: The PARTNER Trials and Registries",
         "citation": "Shahim B, et al. J Am Heart Assoc. 2022.",
         "doi": "10.1161/JAHA.121.024091",
         "pmid": "35656983"
@@ -3290,7 +3492,7 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Coronary Access Following Redo TAVR",
+        "label": "Coronary Access Following Redo TAVR: Impact of THV Design, Implant Technique, and Cell Misalignment",
         "citation": "Meier D, et al. JACC Cardiovasc Interv. 2022.",
         "doi": "10.1016/j.jcin.2022.05.005",
         "pmid": "35926919"
@@ -3364,19 +3566,19 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Mortality prediction after transcatheter treatment",
+        "label": "Mortality prediction after transcatheter treatment of failed bioprosthetic aortic valves utilizing various international scoring systems: Insights from the Valve-in-Valve International Data (VIVID)",
         "citation": "Aziz M, et al. Catheter Cardiovasc Interv. 2018.",
         "doi": "10.1002/ccd.27714",
         "pmid": "30079597"
       },
       {
-        "label": "Incidence predictors and clinical outcomes",
+        "label": "Incidence, predictors, and clinical outcomes of coronary obstruction following transcatheter aortic valve replacement for degenerative bioprosthetic surgical valves: insights from the VIVID registry",
         "citation": "Ribeiro HB, et al. Eur Heart J. 2018.",
         "doi": "10.1093/eurheartj/ehx455",
         "pmid": "29020413"
       },
       {
-        "label": "Matched Comparison of SelfExpanding Transcatheter",
+        "label": "Matched Comparison of Self-Expanding Transcatheter Heart Valves for the Treatment of Failed Aortic Surgical Bioprosthesis: Insights From the Valve-in-Valve International Data Registry (VIVID)",
         "citation": "Alnasser S, et al. Circ Cardiovasc Interv. 2017.",
         "doi": "10.1161/circinterventions.116.004392",
         "pmid": "28400461"
@@ -3513,7 +3715,7 @@
     "guideline_esc": "Case-by-case bicuspid decision.",
     "fda_impact": "Supportive descriptive evidence.",
     "timeline": [
-      "Published: JACC Cardiovasc Interv 2021 / 2024"
+      "30-day: JAMA Cardiology 2021; 3-year: JACC Cardiovasc Interv 2024"
     ],
     "authors": "Forrest JK, et al.",
     "journal": "JAMA Cardiology",
@@ -3610,49 +3812,49 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Impact of Calcified Raphe on TAVR in Bicuspid Patients: Predicting Redo-TAVR Fea…",
+        "label": "Impact of Calcified Raphe on TAVR in Bicuspid Patients: Predicting Redo-TAVR Feasibility and Virtual Planning Implications",
         "citation": "Reddy P, et al. Circ Cardiovasc Interv. 2025.",
         "doi": "10.1161/CIRCINTERVENTIONS.124.014802",
         "pmid": "40260550"
       },
       {
-        "label": "Transcatheter Aortic Valve Replacement and Impact of Subclinical Leaflet Thrombo…",
+        "label": "Transcatheter Aortic Valve Replacement and Impact of Subclinical Leaflet Thrombosis in Low-Risk Patients: LRT Trial 4-Year Outcomes",
         "citation": "Waksman R, et al. Circ Cardiovasc Interv. 2023.",
         "doi": "10.1161/CIRCINTERVENTIONS.122.012655",
         "pmid": "37192308"
       },
       {
-        "label": "Balloon-Expandable Valve Geometry After Transcatheter Aortic Valve Replacement i…",
+        "label": "Balloon-Expandable Valve Geometry After Transcatheter Aortic Valve Replacement in Low-Risk Patients With Bicuspid Versus Tricuspid Aortic Stenosis",
         "citation": "Medranda GA, et al. Cardiovasc Revasc Med. 2021.",
         "doi": "10.1016/j.carrev.2021.03.027",
         "pmid": "34078581"
       },
       {
-        "label": "Transcatheter aortic valve replacement in low-risk patients: 2-year results from…",
+        "label": "Transcatheter aortic valve replacement in low-risk patients: 2-year results from the LRT trial",
         "citation": "Waksman R, et al. Am Heart J. 2021.",
         "doi": "10.1016/j.ahj.2021.03.006",
         "pmid": "33713618"
       },
       {
-        "label": "Anatomical Characteristics Associated With Hypoattenuated Leaflet Thickening in…",
+        "label": "Anatomical Characteristics Associated With Hypoattenuated Leaflet Thickening in Low-Risk Patients Undergoing Transcatheter Aortic Valve Replacement",
         "citation": "Khan JM, et al. Cardiovasc Revasc Med. 2021.",
         "doi": "10.1016/j.carrev.2020.09.034",
         "pmid": "33129688"
       },
       {
-        "label": "Hemodynamics and Subclinical Leaflet Thrombosis in Low-Risk Patients Undergoing…",
+        "label": "Hemodynamics and Subclinical Leaflet Thrombosis in Low-Risk Patients Undergoing Transcatheter Aortic Valve Replacement",
         "citation": "Khan JM, et al. Circ Cardiovasc Imaging. 2019.",
         "doi": "10.1161/CIRCIMAGING.119.009608",
         "pmid": "31826675"
       },
       {
-        "label": "Transcatheter Aortic Valve Replacement in Low-Risk Patients With Symptomatic Sev…",
+        "label": "Transcatheter Aortic Valve Replacement in Low-Risk Patients With Symptomatic Severe Aortic Stenosis",
         "citation": "Waksman R, et al. J Am Coll Cardiol. 2018.",
         "doi": "10.1016/j.jacc.2018.08.1033",
         "pmid": "30170075"
       },
       {
-        "label": "Lifetime management of patients with",
+        "label": "Lifetime management of patients with symptomatic severe aortic stenosis: a computed tomography simulation study",
         "citation": "Medranda GA, et al. EuroIntervention. 2022.",
         "doi": "10.4244/eij-d-21-01091",
         "pmid": "35321859"
@@ -3705,7 +3907,8 @@
     "key_results": [
       "Met the 30-day safety goal (26.7% event rate)",
       "Met the 1-year efficacy goal (all-cause mortality 7.8%)",
-      "Permanent pacemaker ~24%"
+      "Permanent pacemaker ~24%",
+      "Extended experience (700 patients: 180 pivotal, 520 continued access): 1-year mortality 7.7%, 2-year mortality 13.3%, new pacemaker 21.6%"
     ],
     "why_matters": "Native AR lacks a leaflet calcium anchor; a dedicated clipping device solves the fixation problem standard TAVR valves cannot.",
     "pearls": [
@@ -3721,7 +3924,7 @@
     "fda_impact": "Supports approval pathway for a dedicated native-AR device.",
     "timeline": [
       "Published: Lancet 2024 (TCT 2023)",
-      "2-year follow-up: 2025 (ACC)"
+      "Extended cohort and 2-year follow-up: Lancet 2025"
     ],
     "authors": "Vahl TP, et al.",
     "journal": "The Lancet",
@@ -3731,13 +3934,80 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Transcatheter aortic valve implantation with the Trilogy valve for symptomatic n…",
+        "label": "Transcatheter aortic valve implantation with the Trilogy valve for symptomatic native aortic regurgitation (ALIGN-AR): a pivotal, multicentre, single-arm, investigational device exemption study",
         "citation": "Makkar RR, et al. Lancet. 2025.",
         "doi": "10.1016/S0140-6736(25)02215-9",
         "pmid": "41260228"
       }
     ],
     "registry_results_posted": false
+  },
+  {
+    "acronym": "SEASON-AR",
+    "full_name": "Transcatheter Self-Expandable Valve Implantation for Severe Native Aortic Regurgitation",
+    "nct": "NCT04864145",
+    "category": "Aortic Regurgitation",
+    "tags": [
+      "Pure AR",
+      "VitaFlow",
+      "vs medical therapy"
+    ],
+    "status": "published",
+    "signal": "positive",
+    "practice_changing": false,
+    "landmark": false,
+    "evidence_stars": 4,
+    "quick_summary": "In severe pure AR where surgery was difficult, unacceptable, or declined, transfemoral TAVR with VitaFlow lowered the 1-year composite of death, disabling stroke, or heart-failure rehospitalization compared with medical therapy.",
+    "takeaway": "Randomized evidence for TAVR over medical therapy in pure AR, driven by heart-failure rehospitalization and offset by more bleeding and pacemakers.",
+    "device": "MicroPort VitaFlow (self-expanding)",
+    "intervention": "Transfemoral TAVR + medical therapy",
+    "comparator": "Medical therapy alone",
+    "population": "Severe pure native AR; surgery difficult, unacceptable, or persistently declined",
+    "risk_group": "High risk or not surgical candidates",
+    "sample_size": "210 (109 TAVR; 101 medical therapy)",
+    "enrollment": "Started 2021",
+    "follow_up": "1 year",
+    "trial_type": "Randomized, open-label, investigator-initiated",
+    "valve": "Aortic",
+    "disease": "Severe native aortic regurgitation",
+    "procedure": "TAVR",
+    "inclusion": [
+      "Severe native AR, age ≥60",
+      "Surgery judged difficult or unacceptable, or persistently declined",
+      "Annular perimeter ≤85 mm"
+    ],
+    "primary_endpoint": "All-cause death, disabling stroke, or heart-failure rehospitalization at 1 year.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Primary endpoint 8.3% (TAVR) vs 24.8% (medical therapy); HR 0.31 (95% CI 0.14–0.66, P=0.001)",
+      "Heart-failure rehospitalization 3.7% vs 21.3% (HR 0.16, 95% CI 0.06–0.47)",
+      "More major or life-threatening bleeding and new pacemakers with TAVR, mostly within 30 days"
+    ],
+    "why_matters": "Dedicated AR devices have so far been supported by single-arm data; this trial adds a randomized comparison with medical therapy.",
+    "pearls": [
+      "The comparator was medical therapy, not surgery; ARTIST is testing Trilogy against surgery."
+    ],
+    "limitations": [
+      "Open-label, with a rehospitalization-driven composite",
+      "Conducted only in China with one device",
+      "1-year follow-up"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Started: May 2021",
+      "Published: Circulation 2026"
+    ],
+    "authors": "Gao XF, Wang Y, Jiang H, et al.",
+    "journal": "Circulation",
+    "year": "2026",
+    "doi": "10.1161/CIRCULATIONAHA.126.082827",
+    "pmid": "42965504",
+    "caveat": "",
+    "key_papers": [],
+    "registry_results_posted": false,
+    "related_ncts": []
   },
   {
     "acronym": "J-Valve JOURNEY",
@@ -3762,8 +4032,8 @@
     "comparator": "Performance goals (single-arm pivotal)",
     "population": "Native aortic regurgitation",
     "risk_group": "High risk (per protocol)",
-    "sample_size": "up to 194",
-    "enrollment": "2024–ongoing",
+    "sample_size": "194 estimated",
+    "enrollment": "Started 2024; no longer recruiting",
     "follow_up": "TBD",
     "trial_type": "Prospective pivotal",
     "valve": "Aortic",
@@ -3776,7 +4046,7 @@
     "primary_endpoint": "VARC-3 30-day early-safety composite.",
     "secondary_endpoints": [],
     "key_results": [
-      "Pending — enrollment underway (started Oct 2024)"
+      "Pending — enrollment closed, follow-up underway"
     ],
     "why_matters": "Broadens the dedicated-AR device pipeline beyond JenaValve.",
     "pearls": [
@@ -3790,8 +4060,8 @@
     "guideline_esc": "Pending.",
     "fda_impact": "Pending pivotal.",
     "timeline": [
-      "Started: Oct 2024",
-      "Status: ongoing"
+      "Started: October 2024",
+      "Status: active, not recruiting"
     ],
     "authors": "",
     "journal": "",
@@ -3813,22 +4083,22 @@
       "Early feasibility",
       "Ongoing"
     ],
-    "status": "ongoing",
-    "signal": "pending",
+    "status": "published",
+    "signal": "descriptive",
     "practice_changing": false,
     "landmark": false,
     "evidence_stars": 0,
-    "quick_summary": "Early feasibility study of the transfemoral J-Valve device for native aortic regurgitation.",
-    "takeaway": "Early-stage feasibility work supporting the J-Valve AR pivotal program.",
+    "quick_summary": "In 25 high-risk patients with symptomatic severe native AR, the transfemoral J-Valve was implanted successfully in 92%, with 4% all-cause mortality at 1 year.",
+    "takeaway": "Encouraging but very small early experience; the JOURNEY pivotal trial is the real test.",
     "device": "J-Valve transfemoral",
     "intervention": "TAVI for native AR",
     "comparator": "None (feasibility)",
-    "population": "Native aortic regurgitation",
+    "population": "Symptomatic severe native AR at high surgical risk",
     "risk_group": "Per protocol",
     "sample_size": "25 actual",
-    "enrollment": "Ongoing",
-    "follow_up": "TBD",
-    "trial_type": "Early feasibility",
+    "enrollment": "Started 2023",
+    "follow_up": "30 days, 6 months, 1 year",
+    "trial_type": "Prospective single-arm early feasibility",
     "valve": "Aortic",
     "disease": "Native aortic regurgitation",
     "procedure": "TAVR (dedicated AR device)",
@@ -3836,36 +4106,41 @@
       "Symptomatic native AR",
       "Suitable transfemoral anatomy"
     ],
-    "primary_endpoint": "Feasibility / early safety.",
+    "primary_endpoint": "All-cause death or disabling stroke at 30 days.",
     "secondary_endpoints": [],
     "key_results": [
-      "Pending — feasibility ongoing"
+      "Successful implantation in 23 of 25 (92%)",
+      "Primary endpoint in 2 patients (8.0%); all-cause mortality 4.0% at 30 days and 1 year",
+      "Two strokes (one disabling) and two new pacemakers within 30 days",
+      "At 1 year, AR was none/trace in 95.5% (21/22) and mild in 4.5%"
     ],
     "why_matters": "Feasibility precursor to the JOURNEY pivotal trial.",
     "pearls": [
       "Feasibility data shape the pivotal design."
     ],
     "limitations": [
-      "Not yet reporting"
+      "25 patients, single-arm",
+      "High-risk population only"
     ],
     "guideline_acc": "Pending.",
     "guideline_esc": "Pending.",
     "fda_impact": "Feasibility stage.",
     "timeline": [
-      "Status: ongoing"
+      "Started: October 2023",
+      "1-year results: JSCAI 2026"
     ],
-    "authors": "",
-    "journal": "",
-    "year": "",
-    "doi": "",
-    "pmid": "",
+    "authors": "Kereiakes DJ, Latib A, Garcia S, et al.",
+    "journal": "Journal of the Society for Cardiovascular Angiography & Interventions",
+    "year": "2026",
+    "doi": "10.1016/j.jscai.2026.105509",
+    "pmid": "42769951",
     "caveat": "",
     "key_papers": [],
     "registry_results_posted": false
   },
   {
     "acronym": "Trilogy vs SAVR (US IDE)",
-    "full_name": "JenaValve Trilogy vs Surgery — U.S. IDE Randomized Trial (AR)",
+    "full_name": "ARTIST: Aortic Regurgitation Trial Investigating Surgery Versus Trilogy (U.S. IDE)",
     "nct": "NCT06608823",
     "category": "Aortic Regurgitation",
     "tags": [
@@ -3887,7 +4162,7 @@
     "population": "Native aortic regurgitation",
     "risk_group": "Per protocol",
     "sample_size": "1,016 estimated",
-    "enrollment": "Ongoing",
+    "enrollment": "Started 2025; recruiting",
     "follow_up": "TBD",
     "trial_type": "Randomized (US IDE)",
     "valve": "Aortic",
@@ -3913,7 +4188,8 @@
     "guideline_esc": "Pending.",
     "fda_impact": "Pending U.S. IDE.",
     "timeline": [
-      "Status: ongoing"
+      "Started: June 2025",
+      "Status: recruiting"
     ],
     "authors": "",
     "journal": "",
@@ -3990,13 +4266,13 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "FiveYear Clinical and Hemodynamic Evaluation",
+        "label": "Five-Year Clinical and Hemodynamic Evaluation of the Hydra Self-Expanding Transcatheter Heart Valve in Patients With Severe Aortic Stenosis",
         "citation": "Bajoras V, et al. Catheter Cardiovasc Interv. 2026.",
         "doi": "10.1002/ccd.70536",
         "pmid": "41772370"
       },
       {
-        "label": "ThreeYear Clinical and Hemodynamic Evaluation",
+        "label": "Three-Year Clinical and Hemodynamic Evaluation of the Hydra Self-Expanding Transcatheter Aortic Valve in Patients With Severe Aortic Stenosis",
         "citation": "Bajoras V, et al. Catheter Cardiovasc Interv. 2025.",
         "doi": "10.1002/ccd.31285",
         "pmid": "39527003"
@@ -4099,7 +4375,7 @@
     "population": "Low/intermediate-risk severe AS",
     "risk_group": "Low / intermediate",
     "sample_size": "1,500 estimated",
-    "enrollment": "Ongoing",
+    "enrollment": "Started 2024; enrolling by invitation",
     "follow_up": "TBD (est. completion ~2036)",
     "trial_type": "Randomized (US IDE)",
     "valve": "Aortic",
@@ -4155,17 +4431,17 @@
     "practice_changing": false,
     "landmark": false,
     "evidence_stars": 0,
-    "quick_summary": "A biomimetic single-piece transcatheter valve in early feasibility, with a randomized PARADIGM program planned — aiming for surgery-like laminar flow.",
+    "quick_summary": "A biomimetic single-piece balloon-expandable valve. Early feasibility work is in follow-up, and the randomized PARADIGM trial against SAPIEN and Evolut valves is recruiting.",
     "takeaway": "A frontier device betting on biomimetic haemodynamics and durability.",
     "device": "Anteris DurAVR",
     "intervention": "TAVI (biomimetic single-piece)",
     "comparator": "Contemporary valves (PARADIGM RCT)",
     "population": "Severe AS",
     "risk_group": "Per protocol",
-    "sample_size": "15 actual",
-    "enrollment": "Ongoing",
-    "follow_up": "TBD",
-    "trial_type": "Prospective single-arm early feasibility study",
+    "sample_size": "15 (EFS); 1,650 estimated (PARADIGM)",
+    "enrollment": "EFS started 2023; PARADIGM started 2025, recruiting",
+    "follow_up": "1 year primary (PARADIGM)",
+    "trial_type": "Early feasibility study and randomized pivotal trial",
     "valve": "Aortic",
     "disease": "Severe aortic stenosis",
     "procedure": "TAVR",
@@ -4173,14 +4449,15 @@
       "Severe symptomatic AS",
       "TAVI candidate"
     ],
-    "primary_endpoint": "Feasibility / safety (EFS); comparative endpoints (PARADIGM RCT).",
+    "primary_endpoint": "PARADIGM: all-cause death, all stroke, and cardiovascular hospitalization at 1 year.",
     "secondary_endpoints": [
       "Effective orifice area / laminar flow",
       "PVL",
       "Durability signals"
     ],
     "key_results": [
-      "Pending — EFS ongoing; PARADIGM RCT planned"
+      "PARADIGM: pending",
+      "Pooled first-in-human and feasibility data in 100 patients with small annuli: 93% technical success, no deaths and 2% stroke at 30 days, mean gradient 8.2 mmHg"
     ],
     "why_matters": "Tests whether biomimetic single-piece design can improve flow and durability.",
     "pearls": [
@@ -4188,24 +4465,34 @@
       "PARADIGM RCT will be the real test."
     ],
     "limitations": [
-      "Very early stage",
-      "No comparative outcome data yet"
+      "No comparative outcome data yet",
+      "Pooled early data are single-arm with 30-day follow-up"
     ],
     "guideline_acc": "Pending.",
     "guideline_esc": "Pending.",
     "fda_impact": "Early feasibility stage.",
     "timeline": [
-      "EFS: ongoing (NCT05712161)",
-      "PARADIGM RCT: planned (NCT07194265)"
+      "EFS started: August 2023 (NCT05712161)",
+      "PARADIGM started: October 2025 (NCT07194265)"
     ],
     "authors": "",
     "journal": "",
     "year": "",
     "doi": "",
     "pmid": "",
-    "caveat": "Early-stage / ongoing device program (EFS NCT05712161; PARADIGM RCT NCT07194265).",
-    "key_papers": [],
-    "registry_results_posted": false
+    "caveat": "This card covers two registrations: the early feasibility study (NCT05712161) and the randomized PARADIGM trial (NCT07194265).",
+    "key_papers": [
+      {
+        "label": "30-day outcomes in small annuli (pooled)",
+        "citation": "Backer O, et al. EuroIntervention. 2026.",
+        "doi": "10.4244/EIJ-D-25-01106",
+        "pmid": "41251720"
+      }
+    ],
+    "registry_results_posted": false,
+    "related_ncts": [
+      "NCT07194265"
+    ]
   },
   {
     "acronym": "Cardioband CE",
@@ -4284,7 +4571,7 @@
     "caveat": "Primary registry ID NCT01841554 (NCT01533883 is an alias). Single-arm — no randomized comparator.",
     "key_papers": [
       {
-        "label": "Transcatheter Mitral Annuloplasty in Chronic Functional Mitral Regurgitation: 6-…",
+        "label": "Transcatheter Mitral Annuloplasty in Chronic Functional Mitral Regurgitation: 6-Month Results With the Cardioband Percutaneous Mitral Repair System",
         "citation": "Nickenig G, et al. JACC Cardiovasc Interv. 2016.",
         "doi": "10.1016/j.jcin.2016.07.005",
         "pmid": "27712741"
@@ -4518,13 +4805,13 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "A randomized doubleblind trial of",
+        "label": "A randomized double-blind trial of an interventional device treatment of functional mitral regurgitation in patients with symptomatic congestive heart failure-Trial design of the REDUCE FMR study",
         "citation": "Goldberg SL, et al. Am Heart J. 2017.",
         "doi": "10.1016/j.ahj.2017.02.032",
         "pmid": "28577672"
       },
       {
-        "label": "Functional outcomes with Carillon device",
+        "label": "Functional outcomes with Carillon device over 1 year in patients with functional mitral regurgitation of Grades 2+ to 4+: results from the REDUCE-FMR trial",
         "citation": "Khan MS, et al. ESC Heart Fail. 2021.",
         "doi": "10.1002/ehf2.13273",
         "pmid": "33619896"
@@ -4644,8 +4931,8 @@
       "NYHA / quality of life"
     ],
     "key_results": [
-      "Surgery more effective for the composite endpoint at 12 months",
-      "MitraClip had markedly lower early major adverse events",
+      "Primary efficacy endpoint 55% (MitraClip) vs 73% (surgery), P=0.007, driven by later surgery for valve dysfunction (20% vs 2%)",
+      "30-day major adverse events 15% (MitraClip) vs 48% (surgery), P<0.001",
       "5-year data: greater surgical durability but durable TEER safety"
     ],
     "why_matters": "Established the US pivotal TEER pathway and the high-risk primary-MR niche.",
@@ -4696,19 +4983,19 @@
         "pmid": "29535132"
       },
       {
-        "label": "Relationship between the magnitude of reduction in mitral regurgitation severity…",
+        "label": "Relationship between the magnitude of reduction in mitral regurgitation severity and left ventricular and left atrial reverse remodeling after MitraClip therapy",
         "citation": "Grayburn PA, et al. Circulation. 2013.",
         "doi": "10.1161/CIRCULATIONAHA.112.001039",
         "pmid": "24014834"
       },
       {
-        "label": "4-year results of a randomized controlled trial of percutaneous repair versus su…",
+        "label": "4-year results of a randomized controlled trial of percutaneous repair versus surgery for mitral regurgitation",
         "citation": "Mauri L, et al. J Am Coll Cardiol. 2013.",
         "doi": "10.1016/j.jacc.2013.04.030",
         "pmid": "23665364"
       },
       {
-        "label": "Percutaneous mitral valve repair in the initial EVEREST cohort: evidence of reve…",
+        "label": "Percutaneous mitral valve repair in the initial EVEREST cohort: evidence of reverse left ventricular remodeling",
         "citation": "Foster E, et al. Circ Cardiovasc Imaging. 2013.",
         "doi": "10.1161/CIRCIMAGING.112.000098",
         "pmid": "23633132"
@@ -4726,31 +5013,31 @@
         "pmid": "21422390"
       },
       {
-        "label": "The EVEREST II Trial: design and rationale for a randomized study of the evalve…",
+        "label": "The EVEREST II Trial: design and rationale for a randomized study of the evalve mitraclip system compared with mitral valve surgery for mitral regurgitation",
         "citation": "Mauri L, et al. Am Heart J. 2010.",
         "doi": "10.1016/j.ahj.2010.04.009",
         "pmid": "20598968"
       },
       {
-        "label": "Percutaneous mitral repair with the MitraClip system: safety and midterm durabil…",
+        "label": "Percutaneous mitral repair with the MitraClip system: safety and midterm durability in the initial EVEREST (Endovascular Valve Edge-to-Edge REpair Study) cohort",
         "citation": "Feldman T, et al. J Am Coll Cardiol. 2009.",
         "doi": "10.1016/j.jacc.2009.03.077",
         "pmid": "19679246"
       },
       {
-        "label": "EVEREST II randomized clinical trial",
+        "label": "EVEREST II randomized clinical trial: predictors of mitral valve replacement in de novo surgery or after the MitraClip procedure",
         "citation": "Glower D, et al. J Thorac Cardiovasc Surg. 2012.",
         "doi": "10.1016/j.jtcvs.2012.01.047",
         "pmid": "22423604"
       },
       {
-        "label": "Effects of atrial fibrillation on",
+        "label": "Effects of atrial fibrillation on treatment of mitral regurgitation in the EVEREST II (Endovascular Valve Edge-to-Edge Repair Study) randomized trial",
         "citation": "Herrmann HC, et al. J Am Coll Cardiol. 2012.",
         "doi": "10.1016/j.jacc.2011.12.023",
         "pmid": "22464260"
       },
       {
-        "label": "Surgical revision after percutaneous mitral",
+        "label": "Surgical revision after percutaneous mitral repair with the MitraClip device",
         "citation": "Argenziano M, et al. Ann Thorac Surg. 2010.",
         "doi": "10.1016/j.athoracsur.2009.08.063",
         "pmid": "20103209"
@@ -5005,13 +5292,13 @@
         "pmid": "36725171"
       },
       {
-        "label": "Echocardiographic Outcomes With Transcatheter Edge-to-Edge Repair for Degenerati…",
+        "label": "Echocardiographic Outcomes With Transcatheter Edge-to-Edge Repair for Degenerative Mitral Regurgitation in Prohibitive Surgical Risk Patients",
         "citation": "Marcoff L, et al. JACC Cardiovasc Imaging. 2024.",
         "doi": "10.1016/j.jcmg.2023.09.015",
         "pmid": "38099912"
       },
       {
-        "label": "Early outcomes from the CLASP",
+        "label": "Early outcomes from the CLASP IID trial roll-in cohort for prohibitive risk patients with degenerative mitral regurgitation",
         "citation": "Lim DS, et al. Catheter Cardiovasc Interv. 2021.",
         "doi": "10.1002/ccd.29749",
         "pmid": "34004077"
@@ -5056,7 +5343,7 @@
     "population": "Severe primary MR, moderate surgical risk",
     "risk_group": "Moderate surgical risk",
     "sample_size": "500 planned",
-    "enrollment": "ongoing",
+    "enrollment": "Started 2020; no longer recruiting",
     "follow_up": "multi-year",
     "trial_type": "Randomized",
     "valve": "Mitral",
@@ -5090,13 +5377,13 @@
     "caveat": "",
     "key_papers": [
       {
-        "label": "Percutaneous MitraClip Device or Surgical",
+        "label": "Percutaneous MitraClip Device or Surgical Mitral Valve Repair in Patients With Primary Mitral Regurgitation Who Are Candidates for Surgery: Design and Rationale of the REPAIR MR Trial",
         "citation": "McCarthy PM, et al. J Am Heart Assoc. 2023.",
         "doi": "10.1161/JAHA.122.027504",
         "pmid": "36752231"
       },
       {
-        "label": "Mitral Valve Surgery After Transcatheter",
+        "label": "Mitral Valve Surgery After Transcatheter Edge-to-Edge Repair: Mid-Term Outcomes From the CUTTING-EDGE International Registry",
         "citation": "Kaneko T, et al. JACC Cardiovasc Interv. 2021.",
         "doi": "10.1016/j.jcin.2021.07.029",
         "pmid": "34556275"
@@ -5148,8 +5435,8 @@
     ],
     "why_matters": "Practice-changing; underpinned 2019 FDA expansion to secondary MR and guideline upgrades.",
     "pearls": [
-      "Selection matters: proportionate MR (high EROA, less-dilated LV) predicts benefit.",
-      "Contrast with MITRA-FR explains the 'disproportionate MR' framework."
+      "Selection matters: COAPT enrolled larger EROA with less-dilated ventricles, the profile proposed as “disproportionate” MR and hypothesized to benefit most from TEER.",
+      "The proportionate/disproportionate framework is one proposed explanation for the different COAPT and MITRA-FR results; differences in medical therapy and procedural results may also contribute."
     ],
     "limitations": [
       "Highly selected population",
@@ -5177,7 +5464,7 @@
         "pmid": "36876756"
       },
       {
-        "label": "Predictors of clinical response",
+        "label": "Predictors of Clinical Response to Transcatheter Reduction of Secondary Mitral Regurgitation: The COAPT Trial",
         "citation": "Grayburn PA, et al. J Am Coll Cardiol. 2020.",
         "doi": "10.1016/j.jacc.2020.07.010",
         "pmid": "32854834"
@@ -5207,91 +5494,91 @@
         "pmid": "36357085"
       },
       {
-        "label": "Impact of Natriuretic Peptide and Prior Hospitalization in Patients With Severe…",
+        "label": "Impact of Natriuretic Peptide and Prior Hospitalization in Patients With Severe Mitral Regurgitation: COAPT Trial",
         "citation": "Goel SS, et al. Circ Cardiovasc Interv. 2025.",
         "doi": "10.1161/CIRCINTERVENTIONS.125.015192",
         "pmid": "40357542"
       },
       {
-        "label": "Left Atrial Improvement in Patients With Secondary Mitral Regurgitation and Hear…",
+        "label": "Left Atrial Improvement in Patients With Secondary Mitral Regurgitation and Heart Failure: The COAPT Trial",
         "citation": "Pio SM, et al. JACC Cardiovasc Imaging. 2024.",
         "doi": "10.1016/j.jcmg.2024.03.016",
         "pmid": "38795108"
       },
       {
-        "label": "Repeat Mitral Valve Interventions After Transcatheter Edge-to-Edge Repair: The C…",
+        "label": "Repeat Mitral Valve Interventions After Transcatheter Edge-to-Edge Repair: The COAPT Trial",
         "citation": "Shahim B, et al. Am J Cardiol. 2024.",
         "doi": "10.1016/j.amjcard.2024.05.025",
         "pmid": "38788821"
       },
       {
-        "label": "Regurgitant volume to LA volume ratio in patients with secondary MR: the COAPT t…",
+        "label": "Regurgitant volume to LA volume ratio in patients with secondary MR: the COAPT trial",
         "citation": "Coisne A, et al. Eur Heart J Cardiovasc Imaging. 2024.",
         "doi": "10.1093/ehjci/jead328",
         "pmid": "38060997"
       },
       {
-        "label": "Incidence, Predictors, and Outcomes Associated With Worsening Renal Function in…",
+        "label": "Incidence, Predictors, and Outcomes Associated With Worsening Renal Function in Patients With Heart Failure and Secondary Mitral Regurgitation: The COAPT Trial",
         "citation": "Kong J, et al. J Am Heart Assoc. 2023.",
         "doi": "10.1161/JAHA.123.029504",
         "pmid": "37421291"
       },
       {
-        "label": "Cerebrovascular Events After Transcatheter Edge-to-Edge Repair and Guideline-Dir…",
+        "label": "Cerebrovascular Events After Transcatheter Edge-to-Edge Repair and Guideline-Directed Medical Therapy in the COAPT Trial",
         "citation": "Vincent F, et al. JACC Cardiovasc Interv. 2023.",
         "doi": "10.1016/j.jcin.2023.03.023",
         "pmid": "37380226"
       },
       {
-        "label": "Impact of Malnutrition in Patients With Heart Failure and Secondary Mitral Regur…",
+        "label": "Impact of Malnutrition in Patients With Heart Failure and Secondary Mitral Regurgitation: The COAPT Trial",
         "citation": "Scotti A, et al. J Am Coll Cardiol. 2023.",
         "doi": "10.1016/j.jacc.2023.04.047",
         "pmid": "37306651"
       },
       {
-        "label": "Ventricular Remodeling and Outcomes After Mitral Transcatheter Edge-to-Edge Repa…",
+        "label": "Ventricular Remodeling and Outcomes After Mitral Transcatheter Edge-to-Edge Repair in Heart Failure: The COAPT Trial",
         "citation": "Lindman BR, et al. JACC Cardiovasc Interv. 2023.",
         "doi": "10.1016/j.jcin.2023.02.031",
         "pmid": "37225286"
       },
       {
-        "label": "Prognostic Importance of Health Status Versus Functional Status in Heart Failure…",
+        "label": "Prognostic Importance of Health Status Versus Functional Status in Heart Failure and Secondary Mitral Regurgitation",
         "citation": "Arnold SV, et al. JACC Heart Fail. 2021.",
         "doi": "10.1016/j.jchf.2021.04.012",
         "pmid": "34391740"
       },
       {
-        "label": "Impact of Diabetes on Outcomes After Transcatheter Mitral Valve Repair in Heart…",
+        "label": "Impact of Diabetes on Outcomes After Transcatheter Mitral Valve Repair in Heart Failure: COAPT Trial",
         "citation": "Shahim B, et al. JACC Heart Fail. 2021.",
         "doi": "10.1016/j.jchf.2021.03.011",
         "pmid": "34325886"
       },
       {
-        "label": "Implications of Atrial Fibrillation on the Mechanisms of Mitral Regurgitation an…",
+        "label": "Implications of Atrial Fibrillation on the Mechanisms of Mitral Regurgitation and Response to MitraClip in the COAPT Trial",
         "citation": "Gertz ZM, et al. Circ Cardiovasc Interv. 2021.",
         "doi": "10.1161/CIRCINTERVENTIONS.120.010300",
         "pmid": "33719505"
       },
       {
-        "label": "3-Year Outcomes of Transcatheter Mitral Valve Repair in Patients With Heart Fail…",
+        "label": "3-Year Outcomes of Transcatheter Mitral Valve Repair in Patients With Heart Failure",
         "citation": "Mack MJ, et al. J Am Coll Cardiol. 2021.",
         "doi": "10.1016/j.jacc.2020.12.047",
         "pmid": "33632476"
       },
       {
-        "label": "Impact of COPD on Outcomes After MitraClip for Secondary Mitral Regurgitation: T…",
+        "label": "Impact of COPD on Outcomes After MitraClip for Secondary Mitral Regurgitation: The COAPT Trial",
         "citation": "Saxon JT, et al. JACC Cardiovasc Interv. 2020.",
         "doi": "10.1016/j.jcin.2020.09.023",
         "pmid": "33303119"
       },
       {
-        "label": "Transcatheter Mitral Valve Repair in Patients With and Without Cardiac Resynchro…",
+        "label": "Transcatheter Mitral Valve Repair in Patients With and Without Cardiac Resynchronization Therapy: The COAPT Trial",
         "citation": "Kosmidou I, et al. Circ Heart Fail. 2020.",
         "doi": "10.1161/CIRCHEARTFAILURE.120.007293",
         "pmid": "33176460"
       },
       {
-        "label": "NYHA Functional Classification and Outcomes After Transcatheter Mitral Valve Rep…",
+        "label": "NYHA Functional Classification and Outcomes After Transcatheter Mitral Valve Repair in Heart Failure: The COAPT Trial",
         "citation": "Giustino G, et al. JACC Cardiovasc Interv. 2020.",
         "doi": "10.1016/j.jcin.2020.06.058",
         "pmid": "33092705"
@@ -5303,85 +5590,85 @@
         "pmid": "32912445"
       },
       {
-        "label": "Health Status Changes and Outcomes in Patients With Heart Failure and Mitral Reg…",
+        "label": "Health Status Changes and Outcomes in Patients With Heart Failure and Mitral Regurgitation: COAPT Trial",
         "citation": "Arnold SV, et al. J Am Coll Cardiol. 2020.",
         "doi": "10.1016/j.jacc.2020.03.002",
         "pmid": "32194195"
       },
       {
-        "label": "Echocardiographic Outcomes After Transcatheter Leaflet Approximation in Patients…",
+        "label": "Echocardiographic Outcomes After Transcatheter Leaflet Approximation in Patients With Secondary Mitral Regurgitation: The COAPT Trial",
         "citation": "Asch FM, et al. J Am Coll Cardiol. 2019.",
         "doi": "10.1016/j.jacc.2019.09.017",
         "pmid": "31574303"
       },
       {
-        "label": "Cost-Effectiveness of Transcatheter Mitral Valve Repair Versus Medical Therapy i…",
+        "label": "Cost-Effectiveness of Transcatheter Mitral Valve Repair Versus Medical Therapy in Patients With Heart Failure and Secondary Mitral Regurgitation: Results From the COAPT Trial",
         "citation": "Baron SJ, et al. Circulation. 2019.",
         "doi": "10.1161/CIRCULATIONAHA.119.043275",
         "pmid": "31564137"
       },
       {
-        "label": "Health Status After Transcatheter Mitral-Valve Repair in Heart Failure and Secon…",
+        "label": "Health Status After Transcatheter Mitral-Valve Repair in Heart Failure and Secondary Mitral Regurgitation: COAPT Trial",
         "citation": "Arnold SV, et al. J Am Coll Cardiol. 2019.",
         "doi": "10.1016/j.jacc.2019.02.010",
         "pmid": "30894288"
       },
       {
-        "label": "Cardiovascular Outcomes Assessment of the MitraClip in Patients with Heart Failu…",
+        "label": "Cardiovascular Outcomes Assessment of the MitraClip in Patients with Heart Failure and Secondary Mitral Regurgitation: Design and rationale of the COAPT trial",
         "citation": "Mack MJ, et al. Am Heart J. 2018.",
         "doi": "10.1016/j.ahj.2018.07.021",
         "pmid": "30134187"
       },
       {
-        "label": "Pulmonary Vein Systolic Flow Reversal and Outcomes in Patients From the Cardiova…",
+        "label": "Pulmonary Vein Systolic Flow Reversal and Outcomes in Patients From the Cardiovascular Outcomes Assessment of the MitraClip Percutaneous Therapy for Heart Failure Patients With Functional Mitral Regurgitation (COAPT) Trial",
         "citation": "Bohra C, et al. Struct Heart. 2024.",
         "doi": "10.1016/j.shj.2024.100333",
         "pmid": "39290680"
       },
       {
-        "label": "Changes in Left Ventricular Global",
+        "label": "Changes in Left Ventricular Global Longitudinal Strain in Patients With Heart Failure and Secondary Mitral Regurgitation: The COAPT Trial",
         "citation": "Pio SM, et al. J Am Heart Assoc. 2023.",
         "doi": "10.1161/JAHA.122.029956",
         "pmid": "37646214"
       },
       {
-        "label": "Impact of Peripheral Artery Disease",
+        "label": "Impact of Peripheral Artery Disease in Patients With Heart Failure Undergoing Transcatheter Mitral Valve Repair: The COAPT Trial",
         "citation": "Shahim B, et al. J Am Heart Assoc. 2023.",
         "doi": "10.1161/JAHA.122.028444",
         "pmid": "36752227"
       },
       {
-        "label": "Association of Effective Regurgitation Orifice",
+        "label": "Association of Effective Regurgitation Orifice Area to Left Ventricular End-Diastolic Volume Ratio With Transcatheter Mitral Valve Repair Outcomes: A Secondary Analysis of the COAPT Trial",
         "citation": "Lindenfeld J, et al. JAMA Cardiol. 2021.",
         "doi": "10.1001/jamacardio.2020.7200",
         "pmid": "33533873"
       },
       {
-        "label": "Transcatheter Mitral Valve Replacement Versus",
+        "label": "Transcatheter Mitral Valve Replacement Versus Medical Therapy for Secondary Mitral Regurgitation: A Propensity Score-Matched Comparison",
         "citation": "Ludwig S, et al. Circ Cardiovasc Interv. 2023.",
         "doi": "10.1161/circinterventions.123.013045",
         "pmid": "37194288"
       },
       {
-        "label": "Prognostic implications of mitral valve",
+        "label": "Prognostic implications of mitral valve geometry in patients with secondary mitral regurgitation: the COAPT trial",
         "citation": "Namazi F, et al. Eur Heart J Cardiovasc Imaging. 2022.",
         "doi": "10.1093/ehjci/jeab224",
         "pmid": "36265184"
       },
       {
-        "label": "Association between serum albumin and",
+        "label": "Association between serum albumin and outcomes in heart failure and secondary mitral regurgitation: the COAPT trial",
         "citation": "Feng KY, et al. Eur J Heart Fail. 2023.",
         "doi": "10.1002/ejhf.2809",
         "pmid": "36823954"
       },
       {
-        "label": "Phenotypic Diversity and Outcomes of",
+        "label": "Phenotypic Diversity and Outcomes of Transcatheter Mitral Repair for Secondary Mitral Regurgitation: Insights From the COAPT and MITRA-FR Trials",
         "citation": "Bonnet G, et al. JACC Cardiovasc Interv. 2026.",
         "doi": "10.1016/j.jcin.2026.02.030",
         "pmid": "42120116"
       },
       {
-        "label": "Impact of Race and Ethnicity",
+        "label": "Impact of Race and Ethnicity on Outcomes After Mitral Transcatheter Edge-to-Edge Repair: Analysis From the COAPT Trial",
         "citation": "Madhavan MV, et al. J Soc Cardiovasc Angiogr Interv. 2026.",
         "doi": "10.1016/j.jscai.2025.103822",
         "pmid": "42051896"
@@ -5432,7 +5719,7 @@
     ],
     "why_matters": "Framed the COAPT-vs-MITRA-FR selection debate central to modern SMR practice.",
     "pearls": [
-      "Enrolled more dilated ventricles / lower EROA than COAPT ('disproportionate' MR).",
+      "Enrolled more dilated ventricles and lower EROA than COAPT, the profile proposed as “proportionate” MR.",
       "Explains why patient selection dominates secondary-MR TEER decisions."
     ],
     "limitations": [
@@ -5461,43 +5748,43 @@
         "pmid": "31476260"
       },
       {
-        "label": "Impact of Mitral Regurgitation Severity and Left Ventricular Remodeling on Outco…",
+        "label": "Impact of Mitral Regurgitation Severity and Left Ventricular Remodeling on Outcome After MitraClip Implantation: Results From the Mitra-FR Trial",
         "citation": "Messika-Zeitoun D, et al. JACC Cardiovasc Imaging. 2021.",
         "doi": "10.1016/j.jcmg.2020.07.021",
         "pmid": "32950444"
       },
       {
-        "label": "Delayed hospitalisation for heart failure",
+        "label": "Delayed hospitalisation for heart failure after transcatheter repair or medical treatment for secondary mitral regurgitation: a landmark analysis of the MITRA-FR trial",
         "citation": "Leurent G, et al. EuroIntervention. 2022.",
         "doi": "10.4244/eij-d-21-00846",
         "pmid": "35611516"
       },
       {
-        "label": "The MITRAFR study design and",
+        "label": "The MITRA-FR study: design and rationale of a randomised study of percutaneous mitral valve repair compared with optimal medical management alone for severe secondary mitral regurgitation",
         "citation": "Obadia JF, et al. EuroIntervention. 2015.",
         "doi": "10.4244/eijv10i11a232",
         "pmid": "25798568"
       },
       {
-        "label": "Phenotypic Diversity and Outcomes of",
+        "label": "Phenotypic Diversity and Outcomes of Transcatheter Mitral Repair for Secondary Mitral Regurgitation: Insights From the COAPT and MITRA-FR Trials",
         "citation": "Bonnet G, et al. JACC Cardiovasc Interv. 2026.",
         "doi": "10.1016/j.jcin.2026.02.030",
         "pmid": "42120116"
       },
       {
-        "label": "Percutaneous repair of moderatetosevere or",
+        "label": "Percutaneous repair of moderate-to-severe or severe functional mitral regurgitation in patients with symptomatic heart failure: Baseline characteristics of patients in the RESHAPE-HF2 trial and comparison to COAPT and MITRA-FR trials",
         "citation": "Anker SD, et al. Eur J Heart Fail. 2024.",
         "doi": "10.1002/ejhf.3286",
         "pmid": "38847420"
       },
       {
-        "label": "Percutaneous mitral valve repair in",
+        "label": "Percutaneous mitral valve repair in severe secondary mitral regurgitation: Analysis of index hospitalization and economic evaluation based on the MITRA-FR trial",
         "citation": "Capelle A, et al. Arch Cardiovasc Dis. 2021.",
         "doi": "10.1016/j.acvd.2021.10.005",
         "pmid": "34802961"
       },
       {
-        "label": "Impact of procedural success on",
+        "label": "Impact of procedural success on clinical outcome after MitraClip: Results from the MITRA-FR trial",
         "citation": "Messika-Zeitoun D, et al. Arch Cardiovasc Dis. 2022.",
         "doi": "10.1016/j.acvd.2022.05.013",
         "pmid": "36244966"
@@ -5588,19 +5875,19 @@
         "pmid": "39320294"
       },
       {
-        "label": "Randomized investigation of the MitraClip",
+        "label": "Randomized investigation of the MitraClip device in heart failure: Design and rationale of the RESHAPE-HF2 trial design",
         "citation": "Anker SD, et al. Eur J Heart Fail. 2024.",
         "doi": "10.1002/ejhf.3247",
         "pmid": "38654139"
       },
       {
-        "label": "Mitral transcatheter edgetoedge repair and",
+        "label": "Mitral transcatheter edge-to-edge repair and outcomes according to baseline health status: the RESHAPE-HF2 trial",
         "citation": "Butler J, et al. Eur Heart J. 2026.",
         "doi": "10.1093/eurheartj/ehaf1035",
         "pmid": "41416702"
       },
       {
-        "label": "Hospitalization of Symptomatic Patients With",
+        "label": "Hospitalization of Symptomatic Patients With Heart Failure and Moderate to Severe Functional Mitral Regurgitation Treated With MitraClip: Insights From RESHAPE-HF2",
         "citation": "Ponikowski P, et al. J Am Coll Cardiol. 2024.",
         "doi": "10.1016/j.jacc.2024.08.027",
         "pmid": "39217574"
@@ -5700,7 +5987,7 @@
     "population": "Symptomatic functional MR on GDMT",
     "risk_group": "HFrEF on GDMT",
     "sample_size": "IIF cohort size not separately reported; CLASP II programme estimates 1,247 total",
-    "enrollment": "ongoing",
+    "enrollment": "Started 2018; no longer recruiting",
     "follow_up": "ongoing",
     "trial_type": "Randomized",
     "valve": "Mitral",
@@ -5771,8 +6058,8 @@
       "Reintervention"
     ],
     "key_results": [
-      "Feasible and safe; acute success supported CE-mark",
-      "Comparative durability remains uncertain"
+      "Acute procedural success in 26 of 30 (86.7%); 17 patients maintained MR ≤2+ at 30 days",
+      "Four patients with recurrent MR needed open repair within 30 days; results improved with experience"
     ],
     "why_matters": "CE-mark device; not routine US therapy.",
     "pearls": [
@@ -5787,7 +6074,7 @@
     "fda_impact": "Investigational in the US.",
     "timeline": [
       "Enrollment: early 2010s",
-      "Published: Eur J Cardiothorac Surg / registry"
+      "Published: JACC 2014"
     ],
     "authors": "Seeburger J, Rinaldi M, Nielsen SL, et al.",
     "journal": "Journal of the American College of Cardiology",
@@ -5834,7 +6121,7 @@
     "population": "Degenerative MR",
     "risk_group": "Selected",
     "sample_size": "126 enrolled",
-    "enrollment": "registry (ongoing)",
+    "enrollment": "2013–2016 (completed)",
     "follow_up": "longer term",
     "trial_type": "Post-market registry",
     "valve": "Mitral",
@@ -5858,7 +6145,8 @@
     "guideline_esc": "CE-mark experience.",
     "fda_impact": "Investigational in the US.",
     "timeline": [
-      "Status: ongoing registry"
+      "Started: March 2013",
+      "Status: completed; results posted 2018"
     ],
     "authors": "",
     "journal": "",
@@ -5872,7 +6160,7 @@
   {
     "acronym": "ReChord",
     "full_name": "Randomized Trial of NeoChord DS1000 vs Open Surgical Repair",
-    "nct": "NCT02829749",
+    "nct": "NCT02803957",
     "category": "Mitral Chordal Repair",
     "tags": [
       "NeoChord",
@@ -5880,30 +6168,30 @@
       "RCT",
       "Ongoing"
     ],
-    "status": "withdrawn",
+    "status": "ongoing",
     "signal": "pending",
     "practice_changing": false,
     "landmark": false,
     "evidence_stars": 0,
-    "quick_summary": "The planned randomized NeoChord-versus-surgery trial was withdrawn before enrollment.",
-    "takeaway": "No comparative outcomes are available because the trial never enrolled.",
+    "quick_summary": "A randomized trial comparing beating-heart NeoChord DS1000 chordal repair with open surgical repair in degenerative MR. It is no longer recruiting and has not reported results.",
+    "takeaway": "The randomized comparison with surgery that chordal repair still needs; results are pending.",
     "device": "NeoChord DS1000",
     "intervention": "Transapical chordal repair",
     "comparator": "Open surgical repair",
-    "population": "Degenerative MV disease",
+    "population": "Degenerative MR (grade III–IV) from A2/P2-segment prolapse, eligible for surgical repair",
     "risk_group": "Surgical candidates",
-    "sample_size": "0 enrolled",
-    "enrollment": "2016–ongoing",
-    "follow_up": "ongoing",
+    "sample_size": "585 estimated",
+    "enrollment": "Started 2016; no longer recruiting",
+    "follow_up": "30-day safety; 1-year effectiveness",
     "trial_type": "Randomized",
     "valve": "Mitral",
     "disease": "Degenerative mitral valve disease",
     "procedure": "Transapical chordal repair",
     "inclusion": [],
-    "primary_endpoint": "Safety/effectiveness vs surgery.",
+    "primary_endpoint": "Freedom from major adverse events at 30 days, and freedom from grade II–IV MR, valve replacement, or reintervention at 1 year.",
     "secondary_endpoints": [],
     "key_results": [
-      "ClinicalTrials.gov lists the study as withdrawn with 0 enrolled participants."
+      "Pending — no results posted or primary paper identified"
     ],
     "why_matters": "The key randomized chordal-repair study.",
     "pearls": [
@@ -5916,15 +6204,15 @@
     "guideline_esc": "Pending.",
     "fda_impact": "Could support US pathway.",
     "timeline": [
-      "Started: 2016",
-      "Status: ongoing"
+      "Started: November 2016",
+      "Status: active, not recruiting"
     ],
     "authors": "",
     "journal": "",
     "year": "",
     "doi": "",
     "pmid": "",
-    "caveat": "Withdrawn before enrollment; no efficacy results.",
+    "caveat": "Not to be confused with MITRACHORD (NCT02829749), a separate NeoChord-versus-surgery trial that was withdrawn with 0 patients enrolled.",
     "key_papers": [],
     "registry_results_posted": false
   },
@@ -5944,46 +6232,48 @@
     "practice_changing": false,
     "landmark": false,
     "evidence_stars": 0,
-    "quick_summary": "The CE-mark support study for the Harpoon system in severe degenerative MR (mainly posterior leaflet prolapse), evaluating 30-day performance and safety.",
-    "takeaway": "Important historically, but with limited mature trial-level publication.",
+    "quick_summary": "In 30 patients with severe degenerative MR, beating-heart ePTFE cord implantation met its 30-day endpoint in 90%, with some MR recurrence by 6 months.",
+    "takeaway": "Beating-heart cord implantation is feasible, but durability against surgical repair is unproven.",
     "device": "Harpoon Mitral Valve Repair System",
     "intervention": "Transventricular chordal repair",
     "comparator": "None (single-arm)",
     "population": "Severe DMR, mainly posterior-leaflet prolapse",
     "risk_group": "Selected",
-    "sample_size": "30 planned",
+    "sample_size": "30",
     "enrollment": "late 2010s",
-    "follow_up": "planned long-term",
+    "follow_up": "30 days and 6 months",
     "trial_type": "Prospective single-arm (CE)",
     "valve": "Mitral",
     "disease": "Severe degenerative MR",
     "procedure": "Transventricular chordal repair",
     "inclusion": [],
-    "primary_endpoint": "30-day performance and safety.",
+    "primary_endpoint": "Successful cord implantation with MR reduced to moderate or less at 30 days.",
     "secondary_endpoints": [],
     "key_results": [
-      "Protocol available; mature indexed primary outcomes incompletely retrieved"
+      "Primary endpoint met in 27 of 30 (90%)",
+      "At 1 month, MR was mild or less in 89% (24/27)",
+      "At 6 months, MR was mild or less in 85% (22/26), moderate in 8%, and severe in 8%"
     ],
     "why_matters": "Important CE-mark program for beating-heart chordal repair.",
     "pearls": [
       "Same platform as HARPOON EFS, CE-focused cohort."
     ],
     "limitations": [
-      "Publication incomplete in the source set"
+      "Small single-arm study",
+      "Short follow-up; no surgical comparator"
     ],
     "guideline_acc": "Investigational.",
     "guideline_esc": "CE-mark program.",
     "fda_impact": "US investigational.",
     "timeline": [
-      "Late 2010s",
-      "Publication incomplete"
+      "Published: JACC 2018"
     ],
     "authors": "Gammie JS, Bartus K, Gackowski A, et al.",
     "journal": "Journal of the American College of Cardiology",
     "year": "2018",
     "doi": "10.1016/j.jacc.2017.10.062",
     "pmid": "29102688",
-    "caveat": "Mature peer-reviewed primary TRACER outcomes incompletely retrieved.",
+    "caveat": "",
     "key_papers": [
       {
         "label": "1-year outcomes",
@@ -6017,7 +6307,7 @@
     "population": "Severe DMR",
     "risk_group": "Selected",
     "sample_size": "25 actual",
-    "enrollment": "2020–ongoing",
+    "enrollment": "Started 2020; no longer recruiting",
     "follow_up": "ongoing",
     "trial_type": "Single-arm",
     "valve": "Mitral",
@@ -6040,8 +6330,8 @@
     "guideline_esc": "Pending.",
     "fda_impact": "Could support US pathway.",
     "timeline": [
-      "Started: 2020",
-      "Status: ongoing"
+      "Started: December 2020",
+      "Status: active, not recruiting"
     ],
     "authors": "",
     "journal": "",
@@ -6122,7 +6412,7 @@
         "pmid": "30898200"
       },
       {
-        "label": "Fiveyear outcomes of transcatheter mitral",
+        "label": "Five-year outcomes of transcatheter mitral valve replacement in patients with severe symptomatic mitral regurgitation: results from the Tendyne Expanded Clinical Study",
         "citation": "Muller DWM, et al. ESC Heart Fail. 2026.",
         "doi": "10.1093/eschf/xvag175",
         "pmid": "42363737"
@@ -6244,7 +6534,8 @@
     "key_results": [
       "Technical success was 94.2% among 103 patients.",
       "Thirty-day mortality was 6.8%.",
-      "The published MAC cohort met its prespecified performance goal; randomized TEER-comparison outcomes are a separate cohort."
+      "The published MAC cohort met its prespecified performance goal; randomized TEER-comparison outcomes are a separate cohort.",
+      "Freedom from death and heart-failure hospitalization at 12 months: 60.4% vs a 43% performance goal (P=0.0002)"
     ],
     "why_matters": "Highest-profile Tendyne pivotal program.",
     "pearls": [
@@ -6262,15 +6553,15 @@
       "Tendyne FDA approval: 2025",
       "Status: ongoing/partially reported"
     ],
-    "authors": "Sorajja P, Thourani VH, Rogers JH",
-    "journal": "JACC",
+    "authors": "Sorajja P, Thourani VH, Rogers JH, et al.",
+    "journal": "Journal of the American College of Cardiology",
     "year": "2026",
     "doi": "10.1016/j.jacc.2025.10.025",
     "pmid": "41194751",
     "caveat": "The linked primary paper reports only the single-arm severe-MAC cohort. It does not establish comparative benefit versus TEER.",
     "key_papers": [
       {
-        "label": "Transapical Transcatheter Mitral Valve Replacement",
+        "label": "Transapical Transcatheter Mitral Valve Replacement After Failed Transcatheter Edge-to-Edge Repair: A Multicenter Experience",
         "citation": "Samim D, et al. JACC Cardiovasc Interv. 2025.",
         "doi": "10.1016/j.jcin.2024.10.018",
         "pmid": "39939035"
@@ -6390,7 +6681,7 @@
     "secondary_endpoints": [],
     "key_results": [
       "Sustained MR elimination and valve performance",
-      "Meaningful mortality in high-risk patients"
+      "All-cause mortality 13.1% at 30 days, 27.3% at 1 year, and 36.2% at 2 years"
     ],
     "why_matters": "Supports the longer-term durability concept for dedicated TMVR.",
     "pearls": [
@@ -6442,9 +6733,9 @@
     "comparator": "None (single-arm)",
     "population": "≥moderate-severe MR, high surgical risk",
     "risk_group": "High risk",
-    "sample_size": "33",
+    "sample_size": "15 in linked 30-day paper; 33 in 1-year follow-up",
     "enrollment": "2020–2022",
-    "follow_up": "1 year",
+    "follow_up": "30 days (primary paper); 1 year (follow-up)",
     "trial_type": "Prospective single-arm (EFS)",
     "valve": "Mitral",
     "disease": "Mitral regurgitation",
@@ -6457,8 +6748,8 @@
       "Mortality"
     ],
     "key_results": [
-      "31/33 implanted; no death or stroke at 30 days",
-      "1-year mortality 6.7%; near-complete MR elimination with good gradients"
+      "30-day paper: 14 of 15 implanted; no deaths, strokes, or reinterventions",
+      "1-year follow-up (33 patients, 31 implanted): mortality 6.7%, with near-complete MR elimination"
     ],
     "why_matters": "Major transseptal-transition milestone for TMVR.",
     "pearls": [
@@ -6479,7 +6770,7 @@
     "year": "2022",
     "doi": "10.1016/j.jcin.2021.10.018",
     "pmid": "34747699",
-    "caveat": "NCT not separately identified in the source set.",
+    "caveat": "The linked primary paper reports the first 15 patients at 30 days. The 33-patient, 1-year results come from the 2023 follow-up paper.",
     "key_papers": [
       {
         "label": "1-year outcomes",
@@ -6594,8 +6885,8 @@
     "guideline_esc": "Pending.",
     "fda_impact": "OUS expansion.",
     "timeline": [
-      "Started: 2022",
-      "Status: ongoing"
+      "Started: February 2023",
+      "Status: recruiting"
     ],
     "authors": "",
     "journal": "",
@@ -6766,7 +7057,7 @@
     "risk_group": "High risk",
     "sample_size": "30",
     "enrollment": "Early 2020s",
-    "follow_up": "30 days",
+    "follow_up": "1 year (2-year reported)",
     "trial_type": "Prospective single-arm",
     "valve": "Mitral",
     "disease": "Mitral regurgitation",
@@ -6782,7 +7073,8 @@
     "key_results": [
       "Implant success 90%",
       "30-day device success 83%",
-      "Demonstrated feasibility of a fully transseptal docking-ring TMVR system"
+      "Demonstrated feasibility of a fully transseptal docking-ring TMVR system",
+      "At 1 year, 5 of 30 patients (17%) had died; no implanted patient needed mitral reintervention"
     ],
     "why_matters": "One of the earliest successful transseptal dedicated TMVR platforms using a subannular docking ring for secure anchoring.",
     "pearls": [
@@ -6828,7 +7120,7 @@
       "Single-arm"
     ],
     "status": "results_posted",
-    "signal": "pending",
+    "signal": "descriptive",
     "practice_changing": false,
     "landmark": false,
     "evidence_stars": 0,
@@ -6840,7 +7132,7 @@
     "population": "Severe symptomatic MR, high surgical risk",
     "risk_group": "High risk",
     "sample_size": "27 enrolled",
-    "enrollment": "2015–ongoing",
+    "enrollment": "Started 2015; completed",
     "follow_up": "through 5 years (planned)",
     "trial_type": "Single-arm (EFS)",
     "valve": "Mitral",
@@ -6864,8 +7156,8 @@
     "guideline_esc": "Limited.",
     "fda_impact": "Investigational.",
     "timeline": [
-      "Enrollment: 2015–ongoing",
-      "Publication limited"
+      "Started: February 2015",
+      "Status: completed; registry results posted"
     ],
     "authors": "",
     "journal": "",
@@ -7252,13 +7544,13 @@
         "pmid": "33888231"
       },
       {
-        "label": "Transcatheter Mitral Valve Replacement inNativeMitral",
+        "label": "Transcatheter Mitral Valve Replacement in Native Mitral Valve Disease With Severe Mitral Annular Calcification: Results From the First Multicenter Global Registry",
         "citation": "Guerrero M, et al. JACC Cardiovasc Interv. 2016.",
         "doi": "10.1016/j.jcin.2016.04.022",
         "pmid": "27388824"
       },
       {
-        "label": "Transatrial implantation of a transcatheter",
+        "label": "Transatrial implantation of a transcatheter heart valve for severe mitral annular calcification",
         "citation": "Praz F, et al. J Thorac Cardiovasc Surg. 2018.",
         "doi": "10.1016/j.jtcvs.2018.03.016",
         "pmid": "29627180"
@@ -7326,10 +7618,10 @@
     "fda_impact": "Reinforces mitral ViV indication.",
     "timeline": [
       "Enrollment: 2018–2021",
-      "Published: Circulation 2024"
+      "Published: Circ Cardiovasc Interv 2024"
     ],
     "authors": "Malaisrie SC, et al.",
-    "journal": "Circulation",
+    "journal": "Circulation: Cardiovascular Interventions",
     "year": "2024",
     "doi": "10.1161/CIRCINTERVENTIONS.123.013782",
     "pmid": "39034924",
@@ -7370,8 +7662,8 @@
     "primary_endpoint": "Registry-based effectiveness (mortality, MR/gradient).",
     "secondary_endpoints": [],
     "key_results": [
-      "High technical success",
-      "Low 30-day and 1-year mortality"
+      "Technical success 96.8%",
+      "All-cause mortality 5.4% at 30 days and 16.7% at 1 year"
     ],
     "why_matters": "Reinforced real-world MViV adoption.",
     "pearls": [
@@ -7431,7 +7723,7 @@
     "population": "Severe symptomatic MAC, prohibitive surgical risk",
     "risk_group": "Prohibitive risk",
     "sample_size": "210 planned",
-    "enrollment": "2020–ongoing",
+    "enrollment": "Started 2021; recruiting",
     "follow_up": "ongoing",
     "trial_type": "Prospective nonrandomized parallel cohorts",
     "valve": "Mitral",
@@ -7454,8 +7746,8 @@
     "guideline_esc": "Pending.",
     "fda_impact": "Could define a ViMAC indication.",
     "timeline": [
-      "Started: 2020",
-      "Status: ongoing"
+      "Started: March 2021",
+      "Status: recruiting"
     ],
     "authors": "",
     "journal": "",
@@ -7511,7 +7803,8 @@
       "LVOT gradient"
     ],
     "key_results": [
-      "100% procedure survival; 30-day survival 93%; no strokes"
+      "Procedure survival 100%; 30-day survival 93%; no strokes",
+      "Composite primary success 73%, limited by procedures for paravalvular leak (10%) and high LVOT gradients"
     ],
     "why_matters": "Essential TMVR-enabling adjunctive study.",
     "pearls": [
@@ -7648,19 +7941,19 @@
         "pmid": "42300820"
       },
       {
-        "label": "Diastolic Function and Clinical Outcomes",
+        "label": "Diastolic Function and Clinical Outcomes After Transcatheter Aortic Valve Replacement: PARTNER 2 SAPIEN 3 Registry",
         "citation": "Ong G, et al. J Am Coll Cardiol. 2020.",
         "doi": "10.1016/j.jacc.2020.10.032",
         "pmid": "33334422"
       },
       {
-        "label": "Structural Deterioration of Transcatheter Versus",
+        "label": "Structural Deterioration of Transcatheter Versus Surgical Aortic Valve Bioprostheses in the PARTNER-2 Trial",
         "citation": "Pibarot P, et al. J Am Coll Cardiol. 2020.",
         "doi": "10.1016/j.jacc.2020.08.049",
         "pmid": "33059828"
       },
       {
-        "label": "Atrial Fibrillation Is Associated With",
+        "label": "Atrial Fibrillation Is Associated With Mortality in Intermediate Surgical Risk Patients With Severe Aortic Stenosis: Analyses From the PARTNER 2A and PARTNER S3i Trials",
         "citation": "Brener MI, et al. J Am Heart Assoc. 2021.",
         "doi": "10.1161/JAHA.120.019584",
         "pmid": "33754803"
@@ -7678,7 +7971,7 @@
         "pmid": "31525069"
       },
       {
-        "label": "Low and elevated Btype natriuretic",
+        "label": "Low and elevated B-type natriuretic peptide levels are associated with increased mortality in patients with preserved ejection fraction undergoing transcatheter aortic valve replacement: an analysis of the PARTNER II trial and registry",
         "citation": "Chen S, et al. Eur Heart J. 2020.",
         "doi": "10.1093/eurheartj/ehz892",
         "pmid": "31883339"

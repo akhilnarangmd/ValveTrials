@@ -142,7 +142,8 @@ def status_badge(t: Trial) -> str:
 def row_dates(t: Trial) -> str:
     bits = []
     if t.enrollment:
-        bits.append(f"<span class='d-enr'>Enrolled {e(t.enrollment)}</span>")
+        label = "Enrolled " if t.enrollment[:1].isdigit() else "Enrollment: "
+        bits.append(f"<span class='d-enr'>{label}{e(t.enrollment)}</span>")
     if t.year:
         prefix = "Results posted" if t.status == "results_posted" else "Published"
         bits.append(f"<span class='d-pub'>{prefix} {e(t.year)}</span>")

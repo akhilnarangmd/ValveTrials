@@ -17,9 +17,11 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 
-from pubmed_linker import PubMedClient, Trial, score_candidate
+from pubmed_linker import (PRIMARY_PUBTYPES, SECONDARY_PUBTYPES, PubMedClient, Trial,
+                           score_candidate)
 from proposer import route, apply_proposal, _load_all
 
 # Broad but targeted: valve + transcatheter context.  Tuned to favour trial reports.
@@ -95,6 +97,41 @@ def select(cands, store: dict, min_conf="HIGH") -> list:
     return keep
 
 
+def find_new_trials(cands, store: dict) -> list:
+    """Papers from registered trials that are not in the catalog at all.
+
+    These need a person to write the card, so they are reported rather than proposed as a PR.
+    They are found by registration, not score: with no stored trial to match against, even a
+    pivotal RCT cannot reach HIGH confidence.
+    """
+    known = known_pmids(store)
+    registered = {n.upper() for rows in store.values() for t in rows
+                  for n in [t.get("nct", ""), *t.get("related_ncts", [])] if n}
+    out = []
+    for c in cands:
+        ncts = [n.upper() for n in c.nct_accessions]
+        if not ncts or c.pmid in known or registered & set(ncts):
+            continue
+        pubtypes = set(c.pubtypes)
+        is_trial = bool(pubtypes & PRIMARY_PUBTYPES)
+        # PubMed often adds the trial publication type weeks after a paper appears.
+        randomized = bool(re.search(r"\brandom(?:ly|i[sz]ed|i[sz]ation)\b", c.abstract, re.I))
+        if (pubtypes & SECONDARY_PUBTYPES and not is_trial) or not (is_trial or randomized):
+            continue
+        out.append({"pmid": c.pmid, "nct": ncts[0], "title": c.title, "journal": c.journal,
+                    "year": c.year, "randomized": randomized})
+    out.sort(key=lambda r: not r["randomized"])          # randomized trials first
+    return out
+
+
+def report_new_trials(found: list) -> str:
+    lines = [f"### Registered trials not in the catalog ({len(found)})", ""]
+    lines += [f"- [{r['title']}](https://pubmed.ncbi.nlm.nih.gov/{r['pmid']}/) "
+              f"({r['journal']} {r['year']}, {r['nct']}{', randomized' if r['randomized'] else ''})"
+              for r in found]
+    return "\n".join(lines) + "\n"
+
+
 def _cli():
     import argparse
     ap = argparse.ArgumentParser(description="Monthly PubMed discovery of new valve-trial papers.")
@@ -102,7 +139,7 @@ def _cli():
     ap.add_argument("--files", nargs="*", default=["trials.json", "trials_tricuspid.json"])
     ap.add_argument("--query", default=DEFAULT_QUERY)
     ap.add_argument("--days", type=int, default=45, help="PubMed recency window")
-    ap.add_argument("--retmax", type=int, default=80)
+    ap.add_argument("--retmax", type=int, default=500)
     ap.add_argument("--min-confidence", default="HIGH", choices=["HIGH", "MEDIUM", "LOW"])
     ap.add_argument("--max", type=int, default=8, help="hard cap on proposals per run")
     ap.add_argument("--emit", help="write surviving PMIDs (one per line) to this file for CI")
@@ -117,12 +154,20 @@ def _cli():
     pmids = client.esearch(args.query, retmax=args.retmax, reldate=args.days, datetype="pdat")
     print(f"PubMed returned {len(pmids)} records in the last {args.days} days; scoring...")
     cands = client.efetch(pmids) if pmids else []
-    picks = select(cands, store, min_conf=args.min_confidence)[: args.max]
+    # REVIEW hits have no parent card to edit, so a PR for one would be empty; new trials are
+    # listed in the report below instead of using up the PR cap.
+    picks = [p for p in select(cands, store, min_conf=args.min_confidence)
+             if p["action"] != "REVIEW"][: args.max]
 
     print(f"\n{len(picks)} candidate(s) pass the filter (cap {args.max}):")
     for p in picks:
         print(f"  {p['confidence']:6s} {p['score']:5.1f} [{p['action']:12s}"
               + (f"->{p['parent']}" if p['parent'] else "") + f"] PMID {p['pmid']}  {p['title'][:70]}")
+    report = report_new_trials(find_new_trials(cands, store))
+    print("\n" + report)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):            # shown on the Actions run page
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
+            fh.write(report)
     if args.emit:
         with open(args.emit, "w") as fh:
             fh.writelines(p["pmid"] + "\n" for p in picks)
@@ -164,7 +209,20 @@ def _selftest() -> int:
     dropped_known = "36876753" not in {p["pmid"] for p in picks} and \
                     "40159089" not in {p["pmid"] for p in picks}
     dropped_review = "55550003" not in {p["pmid"] for p in picks}
-    ok = (got == want) and dropped_known and dropped_review
+    store["trials.json"][0]["related_ncts"] = ["NCT08880002"]
+    cands += [
+        # NEJM-style RCT, no acronym in the title and not yet tagged as an RCT -> reported
+        Candidate(pmid="55550004", title="TAVR in Patients with Moderate Aortic Stenosis",
+                  abstract="Patients were randomly assigned to TAVR or surveillance.",
+                  pubtypes=["journal article"], nct_accessions=["NCT08880003"]),
+        # registration already covered by a card's related_ncts -> not a new trial
+        Candidate(pmid="55550005", title="Pooled cohort", pubtypes=["clinical trial"],
+                  nct_accessions=["NCT08880002"]),
+    ]
+    new_trials = {r["pmid"] for r in find_new_trials(cands, store)}
+    new_ok = new_trials == {"55550001", "55550004"}
+    print(f"unlisted registered trials reported: {new_ok}")
+    ok = (got == want) and dropped_known and dropped_review and new_ok
     for p in picks:
         print(f"  kept {p['confidence']:6s} [{p['action']:12s}] PMID {p['pmid']}  {p['title'][:55]}")
     print(f"\nnew primary + subanalysis kept: {got == want}")
