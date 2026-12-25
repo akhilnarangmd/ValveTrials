@@ -3023,6 +3023,82 @@
     "registry_results_posted": false
   },
   {
+    "acronym": "RECOVERY",
+    "full_name": "Early Surgery Versus Conventional Treatment in Very Severe Aortic Stenosis",
+    "nct": "NCT01161732",
+    "category": "Asymptomatic / Timing",
+    "tags": [
+      "Asymptomatic very severe AS",
+      "Early SAVR",
+      "vs conservative care"
+    ],
+    "status": "published",
+    "signal": "positive",
+    "practice_changing": false,
+    "landmark": false,
+    "evidence_stars": 3,
+    "quick_summary": "In asymptomatic very severe AS, early surgery lowered operative or cardiovascular death compared with conservative care, and the difference persisted at 10 years.",
+    "takeaway": "Randomized support for early surgery in very severe asymptomatic AS, with lower all-cause mortality.",
+    "device": "Surgical aortic valve prosthesis",
+    "intervention": "Early surgical aortic valve replacement",
+    "comparator": "Conservative care",
+    "population": "Asymptomatic very severe AS",
+    "risk_group": "Surgical candidates",
+    "sample_size": "145 (73 early surgery; 72 conservative care)",
+    "enrollment": "Started 2010",
+    "follow_up": "10 years (extended report)",
+    "trial_type": "Randomized, multicenter (South Korea)",
+    "valve": "Aortic",
+    "disease": "Very severe aortic stenosis (asymptomatic)",
+    "procedure": "SAVR",
+    "inclusion": [
+      "Aortic valve area ≤0.75 cm²",
+      "Peak velocity ≥4.5 m/s or mean gradient ≥50 mmHg",
+      "No symptoms"
+    ],
+    "primary_endpoint": "Operative mortality (during or within 30 days after surgery) or cardiovascular death during follow-up.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Primary report: primary endpoint 1% (early surgery) vs 15% (conservative care); HR 0.09 (95% CI 0.01–0.67, P=0.003)",
+      "10-year report: primary endpoint 3% vs 24%; HR 0.10 (95% CI 0.02–0.43, P=0.002)",
+      "All-cause death in the 10-year report: 15% vs 32%; HR 0.42 (95% CI 0.21–0.86)"
+    ],
+    "why_matters": "Provides a randomized comparison of early surgery with conservative care in very severe asymptomatic AS.",
+    "pearls": [
+      "The intervention was surgery, not TAVR; EARLY TAVR tested the transcatheter strategy.",
+      "Patients had very severe AS, so results may not apply to less severe asymptomatic disease."
+    ],
+    "limitations": [
+      "Small trial with few events",
+      "Conducted only in South Korea",
+      "Surgical intervention only"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Started: July 2010",
+      "Published: NEJM 2020 (online 2019)",
+      "10-year results: NEJM 2026"
+    ],
+    "authors": "Kang DH, Park SJ, Lee SA, et al.",
+    "journal": "New England Journal of Medicine",
+    "year": "2020",
+    "doi": "10.1056/NEJMoa1912846",
+    "pmid": "31733181",
+    "caveat": "",
+    "key_papers": [
+      {
+        "label": "Early Surgery or Conservative Care for Asymptomatic Aortic Stenosis at 10 Years",
+        "citation": "Kang DH, et al. N Engl J Med. 2026.",
+        "doi": "10.1056/NEJMoa2511920",
+        "pmid": "41880613"
+      }
+    ],
+    "registry_results_posted": false,
+    "related_ncts": []
+  },
+  {
     "acronym": "EVOLVED",
     "full_name": "Early Valve Replacement Guided by Biomarkers of LV Decompensation in Asymptomatic Severe AS",
     "nct": "NCT03094143",
@@ -3335,6 +3411,137 @@
     "related_ncts": []
   },
   {
+    "acronym": "EXPAND TAVR II",
+    "full_name": "Evolut EXPAND TAVR II Pivotal Trial",
+    "nct": "NCT05149755",
+    "category": "Moderate AS",
+    "tags": [
+      "Moderate AS",
+      "Evolut",
+      "vs medical therapy",
+      "Ongoing"
+    ],
+    "status": "ongoing",
+    "signal": "pending",
+    "practice_changing": false,
+    "landmark": false,
+    "evidence_stars": 0,
+    "quick_summary": "Randomized pivotal trial testing whether Evolut TAVR plus medical therapy improves outcomes over medical therapy alone in moderate AS with at-risk features.",
+    "takeaway": "Will add self-expanding valve data to the moderate-AS question; no results yet.",
+    "device": "Medtronic Evolut PRO+ / FX",
+    "intervention": "TAVR + medical therapy",
+    "comparator": "Medical therapy alone",
+    "population": "Moderate AS with at least one at-risk feature",
+    "risk_group": "At-risk moderate AS",
+    "sample_size": "650 planned",
+    "enrollment": "Started 2022; no longer recruiting",
+    "follow_up": "2 years primary effectiveness",
+    "trial_type": "Randomized, open-label",
+    "valve": "Aortic",
+    "disease": "Moderate aortic stenosis",
+    "procedure": "TAVR",
+    "inclusion": [
+      "Moderate AS by core-lab echocardiography",
+      "At least one at-risk feature, such as symptoms, a heart-failure event, or elevated natriuretic peptide"
+    ],
+    "primary_endpoint": "Safety: 30-day composite including death, stroke, and major procedural complications. Effectiveness: all-cause death, heart-failure hospitalization or event, or medical instability leading to valve replacement or reintervention at 2 years.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Pending — trial ongoing"
+    ],
+    "why_matters": "Tests a self-expanding valve in a population also studied in PROGRESS and TAVR UNLOAD.",
+    "pearls": [],
+    "limitations": [
+      "Not yet reporting"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Started: April 2022",
+      "Status: active, not recruiting",
+      "Estimated primary completion: September 2027"
+    ],
+    "authors": "",
+    "journal": "",
+    "year": "",
+    "doi": "",
+    "pmid": "",
+    "caveat": "",
+    "key_papers": [],
+    "registry_results_posted": false,
+    "related_ncts": []
+  },
+  {
+    "acronym": "REBOOT-PARADOX",
+    "full_name": "TAVR or Medical Treatment for Paradoxical Low-Flow, Low-Gradient Aortic Stenosis",
+    "nct": "NCT03863132",
+    "category": "Low-Flow / Low-Gradient AS",
+    "tags": [
+      "Paradoxical LFLG AS",
+      "vs medical therapy",
+      "Stopped early"
+    ],
+    "status": "published",
+    "signal": "neutral",
+    "practice_changing": false,
+    "landmark": false,
+    "evidence_stars": 3,
+    "quick_summary": "In symptomatic paradoxical low-flow, low-gradient AS, TAVR did not significantly reduce mortality compared with medical therapy, but the trial stopped early and was underpowered.",
+    "takeaway": "The mortality question remains open; symptoms improved more with TAVR.",
+    "device": "TAVR system not specified in the abstract",
+    "intervention": "TAVR + optimal medical therapy",
+    "comparator": "Optimal medical therapy alone",
+    "population": "Symptomatic paradoxical low-flow, low-gradient AS with preserved ejection fraction",
+    "risk_group": "Median age 82",
+    "sample_size": "120 of 783 planned (80 TAVR; 40 medical therapy)",
+    "enrollment": "Started 2019; stopped early",
+    "follow_up": "Mortality reported to 5 years",
+    "trial_type": "Randomized 2:1, open-label, multicenter",
+    "valve": "Aortic",
+    "disease": "Paradoxical low-flow, low-gradient aortic stenosis",
+    "procedure": "TAVR",
+    "inclusion": [
+      "Aortic valve area ≤1.0 cm²",
+      "Mean gradient <40 mmHg",
+      "Stroke volume index <35 mL/m²",
+      "Ejection fraction ≥50%"
+    ],
+    "primary_endpoint": "All-cause death, assessed 2 years after enrollment of the last patient.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Primary endpoint 29.0% (TAVR) vs 37.1% (medical therapy); HR 0.83 (95% CI 0.41–1.66, P=0.60)",
+      "5-year mortality 44.9% vs 56.6%; HR 0.76 (95% CI 0.43–1.35, P=0.35)",
+      "NYHA class I/II at 1 year: 83.0% vs 59.0%"
+    ],
+    "why_matters": "A dedicated randomized comparison of TAVR with medical therapy in this AS subtype.",
+    "pearls": [
+      "19 of 40 patients assigned to medical therapy later crossed over to TAVR, which can dilute a treatment difference.",
+      "A nonsignificant result in an underpowered trial does not show that TAVR has no effect."
+    ],
+    "limitations": [
+      "Stopped early for slow recruitment, at 15% of planned enrollment",
+      "High crossover",
+      "Open-label"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Started: July 2019",
+      "Published: JACC 2026"
+    ],
+    "authors": "Mehilli J, Steffen J, Rudolph T, et al.",
+    "journal": "JACC",
+    "year": "2026",
+    "doi": "10.1016/j.jacc.2026.08.017",
+    "pmid": "42663358",
+    "caveat": "Enrollment stopped at 120 of 783 planned patients. The trial cannot confirm or exclude a mortality benefit.",
+    "key_papers": [],
+    "registry_results_posted": false,
+    "related_ncts": []
+  },
+  {
     "acronym": "PARTNER 2 ViV",
     "full_name": "PARTNER II Aortic Valve-in-Valve Registry",
     "nct": "NCT01314313",
@@ -3498,6 +3705,86 @@
         "pmid": "35926919"
       }
     ]
+  },
+  {
+    "acronym": "LYTEN",
+    "full_name": "Balloon- vs Self-Expanding Valves for Failed Small Surgical Aortic Bioprostheses",
+    "nct": "NCT03520101",
+    "category": "Valve-in-Valve / Redo",
+    "tags": [
+      "Valve-in-valve",
+      "SAPIEN vs Evolut",
+      "Small surgical valve"
+    ],
+    "status": "published",
+    "signal": "positive",
+    "practice_changing": false,
+    "landmark": false,
+    "evidence_stars": 3,
+    "quick_summary": "In valve-in-valve TAVR for failed small surgical valves, self-expanding Evolut valves had lower echocardiographic gradients than balloon-expandable SAPIEN valves, without a significant difference in clinical outcomes.",
+    "takeaway": "Better echo hemodynamics with a self-expanding valve through 3 years; no demonstrated clinical advantage.",
+    "device": "Medtronic Evolut R/PRO/PRO+ vs Edwards SAPIEN 3/Ultra",
+    "intervention": "Valve-in-valve TAVR (self-expanding)",
+    "comparator": "Valve-in-valve TAVR (balloon-expandable)",
+    "population": "Failed small (≤23 mm) surgical aortic bioprosthesis",
+    "risk_group": "Failed surgical bioprosthesis",
+    "sample_size": "102 randomized; 98 treated (46 SAPIEN; 52 Evolut)",
+    "enrollment": "Started 2017",
+    "follow_up": "30 days primary; 3 years reported",
+    "trial_type": "Randomized",
+    "valve": "Aortic",
+    "disease": "Failed surgical aortic bioprosthesis",
+    "procedure": "Valve-in-valve TAVR",
+    "inclusion": [
+      "Failed surgical aortic bioprosthesis",
+      "Surgical valve size ≤23 mm"
+    ],
+    "primary_endpoint": "Valve hemodynamics at 30 days by echocardiography: residual gradients, severe prosthesis–patient mismatch, or moderate–severe aortic regurgitation.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "30-day mean gradient 15 ± 8 mmHg (self-expanding) vs 23 ± 8 mmHg (balloon-expandable), P<0.001",
+      "Severe prosthesis–patient mismatch 44% vs 64% (P=0.07)",
+      "3-year mean gradient 13 ± 9 vs 20 ± 9 mmHg (P=0.002)",
+      "3-year death, stroke, or heart-failure hospitalization 25.5% vs 32.6% (P=0.489)"
+    ],
+    "why_matters": "Randomized comparison of valve platforms in a setting previously informed by retrospective studies.",
+    "pearls": [
+      "Invasive gradients measured during the procedure did not differ between valves, unlike the echo gradients."
+    ],
+    "limitations": [
+      "Small trial with a hemodynamic primary endpoint",
+      "Not powered for clinical outcomes"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Started: May 2017",
+      "Published: JACC 2022",
+      "3-year results: Circulation: Cardiovascular Interventions 2026"
+    ],
+    "authors": "Rodés-Cabau J, Abbas AE, Serra V, et al.",
+    "journal": "JACC",
+    "year": "2022",
+    "doi": "10.1016/j.jacc.2022.05.005",
+    "pmid": "35597385",
+    "caveat": "The positive result is for echocardiographic hemodynamics, not clinical outcomes.",
+    "key_papers": [
+      {
+        "label": "Balloon- vs Self-Expanding Transcatheter Valves for Failed Small Surgical Aortic Bioprostheses: 1-Year Results of the LYTEN Trial",
+        "citation": "Nuche J, et al. JACC Cardiovasc Interv. 2023.",
+        "doi": "10.1016/j.jcin.2023.10.028",
+        "pmid": "37902146"
+      },
+      {
+        "label": "Balloon- Versus Self-Expanding Transcatheter Valves for Failed Small Surgical Aortic Bioprostheses: 3-Year Results of the LYTEN Trial",
+        "citation": "Cepas-Guillén P, et al. Circ Cardiovasc Interv. 2026.",
+        "doi": "10.1161/CIRCINTERVENTIONS.125.016255",
+        "pmid": "41623058"
+      }
+    ],
+    "registry_results_posted": false,
+    "related_ncts": []
   },
   {
     "acronym": "VIVID",
@@ -5390,6 +5677,141 @@
       }
     ],
     "registry_results_posted": false
+  },
+  {
+    "acronym": "PRIMARY",
+    "full_name": "Percutaneous or Surgical Repair in Mitral Prolapse and Regurgitation",
+    "nct": "NCT05051033",
+    "category": "Mitral TEER — Primary / Degenerative MR",
+    "tags": [
+      "Primary MR",
+      "TEER vs surgery",
+      "Ongoing"
+    ],
+    "status": "ongoing",
+    "signal": "pending",
+    "practice_changing": false,
+    "landmark": false,
+    "evidence_stars": 0,
+    "quick_summary": "Randomized comparison of transcatheter edge-to-edge repair with surgical repair in patients aged 60 or older with primary MR, across the surgical-risk spectrum.",
+    "takeaway": "Tests TEER against surgical repair in primary MR; no results yet.",
+    "device": "Commercially approved TEER devices",
+    "intervention": "Transcatheter edge-to-edge repair",
+    "comparator": "Surgical mitral valve repair",
+    "population": "Primary degenerative MR (3+ or 4+), age ≥60",
+    "risk_group": "Low, intermediate, and high surgical risk",
+    "sample_size": "450",
+    "enrollment": "Started 2022; enrollment complete",
+    "follow_up": "At least 3 years",
+    "trial_type": "Randomized, open-label",
+    "valve": "Mitral",
+    "disease": "Severe primary mitral regurgitation",
+    "procedure": "Mitral TEER",
+    "inclusion": [
+      "Moderately severe or severe primary degenerative MR",
+      "Age ≥60",
+      "Suitable for both TEER and surgical repair"
+    ],
+    "primary_endpoint": "Composite score of all-cause death, valve reintervention, heart-failure hospitalization or urgent visit, or onset of ≥2+ MR, at 3 years.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Pending — trial ongoing"
+    ],
+    "why_matters": "Randomized evidence comparing TEER with surgery in primary MR is limited.",
+    "pearls": [
+      "Includes residual or recurrent MR of ≥2+ in the primary composite."
+    ],
+    "limitations": [
+      "Not yet reporting"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Started: February 2022",
+      "Status: active, not recruiting",
+      "Estimated primary completion: June 2029"
+    ],
+    "authors": "",
+    "journal": "",
+    "year": "",
+    "doi": "",
+    "pmid": "",
+    "caveat": "",
+    "key_papers": [],
+    "registry_results_posted": false,
+    "related_ncts": []
+  },
+  {
+    "acronym": "MITRA-HR",
+    "full_name": "MitraClip vs Surgery in Primary MR at High Surgical Risk",
+    "nct": "NCT03271762",
+    "category": "Mitral TEER — Primary / Degenerative MR",
+    "tags": [
+      "Primary MR",
+      "MitraClip vs surgery",
+      "High risk",
+      "Ongoing"
+    ],
+    "status": "ongoing",
+    "signal": "pending",
+    "practice_changing": false,
+    "landmark": false,
+    "evidence_stars": 0,
+    "quick_summary": "Randomized comparison of MitraClip with mitral surgery in patients with severe primary MR at high surgical risk.",
+    "takeaway": "Tests noninferior efficacy and superior safety for MitraClip against surgery; no results yet.",
+    "device": "Abbott MitraClip",
+    "intervention": "Transcatheter edge-to-edge repair",
+    "comparator": "Mitral surgery (repair, or replacement if repair is not feasible)",
+    "population": "Severe primary MR eligible for high-risk surgery",
+    "risk_group": "High surgical risk",
+    "sample_size": "330",
+    "enrollment": "Started 2018; enrollment complete",
+    "follow_up": "12 months primary",
+    "trial_type": "Randomized, open-label, multicenter",
+    "valve": "Mitral",
+    "disease": "Severe primary mitral regurgitation",
+    "procedure": "Mitral TEER",
+    "inclusion": [
+      "Primary MR grade 3+ or 4+",
+      "NYHA class II–IV",
+      "High surgical risk",
+      "Anatomy suitable for MitraClip and surgery"
+    ],
+    "primary_endpoint": "All-cause death, unplanned cardiovascular rehospitalization, or mitral reintervention at 12 months.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Pending — trial ongoing"
+    ],
+    "why_matters": "Tests MitraClip against surgery in high-risk patients who can still have an operation.",
+    "pearls": [],
+    "limitations": [
+      "Not yet reporting"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Started: March 2018",
+      "Status: active, not recruiting",
+      "Estimated primary completion: December 2026"
+    ],
+    "authors": "",
+    "journal": "",
+    "year": "",
+    "doi": "",
+    "pmid": "",
+    "caveat": "",
+    "key_papers": [
+      {
+        "label": "The MITRA-HR study: design and rationale of a randomised study of MitraClip transcatheter mitral valve repair in patients with severe primary mitral regurgitation eligible for high-risk surgery",
+        "citation": "Piriou N, et al. EuroIntervention. 2019.",
+        "doi": "10.4244/EIJ-D-18-01086",
+        "pmid": "30987963"
+      }
+    ],
+    "registry_results_posted": false,
+    "related_ncts": []
   },
   {
     "acronym": "COAPT",
@@ -7981,5 +8403,243 @@
       "NCT01314313"
     ],
     "registry_results_posted": true
+  },
+  {
+    "acronym": "NOTION-3",
+    "full_name": "Nordic Aortic Valve Intervention-3: PCI in Patients Undergoing TAVI",
+    "nct": "NCT03058627",
+    "category": "AS with Coronary Disease",
+    "tags": [
+      "Coronary disease",
+      "PCI + TAVI",
+      "vs conservative care"
+    ],
+    "status": "published",
+    "signal": "positive",
+    "practice_changing": false,
+    "landmark": true,
+    "evidence_stars": 4,
+    "quick_summary": "In patients with severe AS and significant coronary disease undergoing TAVI, PCI lowered death, myocardial infarction, or urgent revascularization compared with conservative treatment, with more bleeding.",
+    "takeaway": "PCI reduced ischemic events at the cost of more bleeding.",
+    "device": "TAVI and PCI devices at operator discretion",
+    "intervention": "PCI + TAVI",
+    "comparator": "Conservative coronary treatment + TAVI",
+    "population": "Severe symptomatic AS with FFR ≤0.80 or ≥90% coronary stenosis",
+    "risk_group": "Median STS 3%",
+    "sample_size": "455 (227 PCI; 228 conservative)",
+    "enrollment": "Started 2017",
+    "follow_up": "Median 2 years",
+    "trial_type": "Randomized, open-label, international",
+    "valve": "Aortic",
+    "disease": "Severe aortic stenosis with coronary disease",
+    "procedure": "TAVR + PCI",
+    "inclusion": [
+      "Severe symptomatic AS selected for TAVI",
+      "At least one coronary stenosis with FFR ≤0.80 or diameter stenosis ≥90%"
+    ],
+    "primary_endpoint": "All-cause death, myocardial infarction, or urgent revascularization.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Primary endpoint 26% (PCI) vs 36% (conservative); HR 0.71 (95% CI 0.51–0.99, P=0.04)",
+      "Any bleeding 28% vs 20%; HR 1.51 (95% CI 1.03–2.22)",
+      "PCI procedure-related complications in 3% of the PCI group"
+    ],
+    "why_matters": "Addresses whether to treat significant coronary lesions in patients having TAVI.",
+    "pearls": [
+      "Read with PRO-TAVI: that trial tested deferral, included major bleeding in its primary endpoint, and used different lesion criteria.",
+      "Left main and ostial LAD plus ostial circumflex disease were excluded."
+    ],
+    "limitations": [
+      "Open-label",
+      "Bleeding was not part of the primary composite"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Started: September 2017",
+      "Published: NEJM 2024"
+    ],
+    "authors": "Lønborg J, Jabbari R, Sabbah M, et al.",
+    "journal": "New England Journal of Medicine",
+    "year": "2024",
+    "doi": "10.1056/NEJMoa2401513",
+    "pmid": "39216095",
+    "caveat": "",
+    "key_papers": [
+      {
+        "label": "Fractional Flow Reserve to Guide Revascularization in Patients With Coronary Artery Disease Undergoing TAVR",
+        "citation": "Jørgensen TH, et al. JACC Cardiovasc Interv. 2025.",
+        "doi": "10.1016/j.jcin.2025.10.015",
+        "pmid": "41371788"
+      },
+      {
+        "label": "Percutaneous Coronary Intervention in Frail Patients Undergoing Transcatheter Aortic Valve Replacement: A NOTION-3 Substudy",
+        "citation": "Ratcovich H, et al. JACC Cardiovasc Interv. 2026.",
+        "doi": "10.1016/j.jcin.2025.12.028",
+        "pmid": "41986033"
+      },
+      {
+        "label": "Impact of Angina on Outcome After Percutaneous Coronary Intervention in Patients Undergoing Transcatheter Aortic Valve Implantation: Insights From the NOTION-3 Trial",
+        "citation": "Ferreira Zimmer C, et al. Circulation. 2026.",
+        "doi": "10.1161/CIRCULATIONAHA.125.078913",
+        "pmid": "42189952"
+      },
+      {
+        "label": "Impact of Coronary Diameter Stenosis and Proximal Lesion Location on Outcomes Following PCI in Patients Undergoing TAVI: Prespecified NOTION-3 Substudy",
+        "citation": "Riihiniemi M, et al. Circ Cardiovasc Interv. 2026.",
+        "doi": "10.1161/CIRCINTERVENTIONS.125.016286",
+        "pmid": "42495729"
+      }
+    ],
+    "registry_results_posted": false,
+    "related_ncts": []
+  },
+  {
+    "acronym": "PRO-TAVI",
+    "full_name": "Deferral of PCI in Patients Undergoing TAVI",
+    "nct": "NCT05078619",
+    "category": "AS with Coronary Disease",
+    "tags": [
+      "Coronary disease",
+      "PCI deferral",
+      "Noninferiority"
+    ],
+    "status": "published",
+    "signal": "positive",
+    "practice_changing": false,
+    "landmark": true,
+    "evidence_stars": 4,
+    "quick_summary": "Deferring PCI was noninferior to PCI before TAVI for the 1-year composite of death, myocardial infarction, stroke, and major bleeding.",
+    "takeaway": "An initial conservative coronary strategy can be appropriate in selected patients undergoing TAVI.",
+    "device": "Not device-specific",
+    "intervention": "TAVI with PCI deferred",
+    "comparator": "PCI before TAVI",
+    "population": "Patients with coronary disease undergoing TAVI",
+    "risk_group": "Median age 81",
+    "sample_size": "466 (233 per group)",
+    "enrollment": "2021–2024",
+    "follow_up": "1 year; longer follow-up ongoing",
+    "trial_type": "Randomized, open-label, noninferiority, 12 hospitals (Netherlands)",
+    "valve": "Aortic",
+    "disease": "Severe aortic stenosis with coronary disease",
+    "procedure": "TAVR ± PCI",
+    "inclusion": [
+      "Severe symptomatic AS selected for TAVI",
+      "Coronary stenosis 70–99%, or 40–70% with a positive hemodynamic assessment"
+    ],
+    "primary_endpoint": "All-cause death, myocardial infarction, stroke, or major bleeding at 1 year.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Primary endpoint 24% (deferral) vs 26% (PCI); difference −1.7 points (95% CI −9.5 to 6.2)",
+      "P=0.0008 for noninferiority (margin 11 points); P=0.68 for superiority",
+      "HR 0.89 (95% CI 0.62–1.28)"
+    ],
+    "why_matters": "Tests whether PCI before TAVI is needed routinely.",
+    "pearls": [
+      "Read with NOTION-3, which favored PCI for an ischemic composite that did not count bleeding.",
+      "In a post hoc substudy, deferral was associated with more ischemic events when SYNTAX score exceeded 17."
+    ],
+    "limitations": [
+      "Open-label",
+      "Wide noninferiority margin of 11 percentage points",
+      "Unprotected left main disease was excluded"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Enrollment: October 2021–November 2024",
+      "Published: The Lancet 2026"
+    ],
+    "authors": "Delewi R, Aarts HM, Broeze GM, et al.",
+    "journal": "The Lancet",
+    "year": "2026",
+    "doi": "10.1016/S0140-6736(26)00308-9",
+    "pmid": "41921523",
+    "caveat": "",
+    "key_papers": [
+      {
+        "label": "Deferral of routine percutaneous coronary intervention in patients undergoing transcatheter aortic valve implantation: Rationale and design of the PRO-TAVI trial",
+        "citation": "Aarts HM, et al. Am Heart J. 2025.",
+        "doi": "10.1016/j.ahj.2024.12.003",
+        "pmid": "39674524"
+      },
+      {
+        "label": "Impact of Extent of Coronary Artery Disease in Transcatheter Aortic Valve Replacement: A PRO-TAVI Substudy",
+        "citation": "Broeze GM, et al. JACC Cardiovasc Interv. 2026.",
+        "doi": "10.1016/j.jcin.2026.07.034",
+        "pmid": "42863875"
+      }
+    ],
+    "registry_results_posted": false,
+    "related_ncts": []
+  },
+  {
+    "acronym": "TCW",
+    "full_name": "TransCatheter Valve and Vessels Trial",
+    "nct": "NCT03424941",
+    "category": "AS with Coronary Disease",
+    "tags": [
+      "Coronary disease",
+      "FFR-guided PCI + TAVI",
+      "vs SAVR + CABG"
+    ],
+    "status": "published",
+    "signal": "positive",
+    "practice_changing": false,
+    "landmark": true,
+    "evidence_stars": 3,
+    "quick_summary": "In older patients with severe AS and complex or multivessel coronary disease, FFR-guided PCI plus TAVI had fewer primary events at 1 year than surgical valve replacement plus bypass.",
+    "takeaway": "A small randomized trial favoring a fully percutaneous strategy; larger confirmation is needed.",
+    "device": "Medtronic Evolut R / PRO",
+    "intervention": "FFR-guided PCI + TAVI",
+    "comparator": "SAVR + CABG",
+    "population": "Severe AS with complex or multivessel coronary disease, age ≥70",
+    "risk_group": "Eligible for both strategies",
+    "sample_size": "172 (91 PCI + TAVI; 81 SAVR + CABG)",
+    "enrollment": "2018–2023",
+    "follow_up": "1 year",
+    "trial_type": "Randomized, open-label, noninferiority, international",
+    "valve": "Aortic",
+    "disease": "Severe aortic stenosis with coronary disease",
+    "procedure": "TAVR + PCI",
+    "inclusion": [
+      "Symptomatic severe AS, age ≥70",
+      "At least two coronary lesions ≥50%, or one complex LAD lesion",
+      "Feasible for either strategy per the Heart Team"
+    ],
+    "primary_endpoint": "All-cause death, myocardial infarction, disabling stroke, clinically driven target-vessel revascularization, valve reintervention, or life-threatening or disabling bleeding at 1 year.",
+    "secondary_endpoints": [],
+    "key_results": [
+      "Primary endpoint 4% (4/91, PCI + TAVI) vs 23% (17/77, SAVR + CABG); HR 0.17 (95% CI 0.06–0.51)",
+      "P<0.001 for noninferiority and for superiority",
+      "All-cause death 0% vs 10% (P=0.0025); life-threatening bleeding 2% vs 12% (P=0.010)"
+    ],
+    "why_matters": "Compares complete percutaneous and complete surgical treatment of AS with coronary disease.",
+    "pearls": [
+      "Four of the 81 patients assigned to surgery are not in the reported outcome denominator (77)."
+    ],
+    "limitations": [
+      "Small, with few events",
+      "Open-label",
+      "1-year follow-up"
+    ],
+    "guideline_acc": "",
+    "guideline_esc": "",
+    "fda_impact": "",
+    "timeline": [
+      "Enrollment: May 2018–June 2023",
+      "Published: The Lancet 2025 (online 2024)"
+    ],
+    "authors": "Kedhi E, Hermanides RS, Dambrink JE, et al.",
+    "journal": "The Lancet",
+    "year": "2025",
+    "doi": "10.1016/S0140-6736(24)02100-7",
+    "pmid": "39644913",
+    "caveat": "",
+    "key_papers": [],
+    "registry_results_posted": false,
+    "related_ncts": []
   }
 ]

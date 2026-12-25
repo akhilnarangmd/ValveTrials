@@ -37,6 +37,8 @@ CATEGORY_HUE = {
     "Platform Comparison":        "#4A5D75",
     "Asymptomatic / Timing":      "#7A57C4",
     "Moderate AS":                "#0E7C86",
+    "Low-Flow / Low-Gradient AS": "#3F7D4E",
+    "AS with Coronary Disease":   "#9A5B13",
     "Valve-in-Valve / Redo":      "#A6572B",
     "Bicuspid":                   "#8E44AD",
     "Aortic Regurgitation":       "#B0344B",
@@ -59,6 +61,7 @@ VALVE_CATEGORIES = {
     "Aortic": [c for c in CATEGORIES if c in {
         "Inoperable / High-Risk AS", "Intermediate-Risk AS", "Low-Risk AS",
         "Platform Comparison", "Asymptomatic / Timing", "Moderate AS",
+        "Low-Flow / Low-Gradient AS", "AS with Coronary Disease",
         "Valve-in-Valve / Redo", "Bicuspid", "Aortic Regurgitation",
         "Frontier / Next-Gen Device"}],
     "Mitral": [c for c in CATEGORIES if c.startswith("Mitral") or c.startswith("Secondary MR")],

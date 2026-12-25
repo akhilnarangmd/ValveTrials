@@ -29,6 +29,8 @@ CATEGORIES = [
     "Platform Comparison",
     "Asymptomatic / Timing",
     "Moderate AS",
+    "Low-Flow / Low-Gradient AS",
+    "AS with Coronary Disease",
     "Valve-in-Valve / Redo",
     "Bicuspid",
     "Aortic Regurgitation",
