@@ -2659,7 +2659,14 @@
     "doi": "10.1016/S0140-6736(25)00106-0",
     "pmid": "40187364",
     "caveat": "",
-    "key_papers": [],
+    "key_papers": [
+      {
+        "label": "follow-up",
+        "citation": "Thim T, et al. Scandinavian cardiovascular journal : SCJ 2026;60(1):2704938.",
+        "doi": "10.1080/14017431.2026.2704938",
+        "pmid": "42757819"
+      }
+    ],
     "registry_results_posted": false,
     "related_ncts": []
   },
